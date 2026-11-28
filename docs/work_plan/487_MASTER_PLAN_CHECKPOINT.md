@@ -63,6 +63,11 @@ entradas sin pausa, el neto previsto/realizado a capital fijo fue
 es localizar en qué etapa del selector aparece ese optimismo; no ajustar
 un veto o subir el umbral a partir del retrospectivo.
 
+[500: diagnóstico por etapa completado](500_selector_stages/README.md).
+En 17.987 instantes la brecha media pasa de −0,03 a +25,54 USD al elegir
+lado y a +50,23 al elegir escala. En las 537 aperturas reproducidas es
++79,94 USD. No se modificaron el actor, la ventana ni las reglas.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |

@@ -18,8 +18,7 @@ from tools.role485_cash_wait import durations, NS_H
 from tools.audit498_fills import rebuild as independent_panel
 
 
-def one(args):
-    year,a=args
+def frozen_fold(year,a):
     assert 2020<=year<=2024
     ts,pred,_=load(a.root if year<2024 else a.aux,year)
     cutoff=pd.Timestamp(str(year),tz='UTC').value
@@ -42,6 +41,14 @@ def one(args):
     red=np.delete(x,[5,6],axis=1)
     score=ridge(x[tr],raw,x[ev])-cost
     r,kk=side_horizon(ridge(red[tr],raw,red[ev]),score)
+    return idx,data,costs,fees,ev,pnl,end,med,cost,score,r,kk
+
+
+def one(args):
+    year,a=args
+    idx,data,costs,fees,ev,pnl,end,med,cost,score,r,kk=frozen_fold(year,a)
+    t,op,_,_,_,atr,_,_,_,dead=data
+    _,spread,roll=costs
     base=idx[ev]; times=t[base]; cuts=dead[base]; bands=times//NS_H%24//6
     records=[]
     for arm in ('available','signal'):
