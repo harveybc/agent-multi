@@ -42,6 +42,11 @@ Retornos en % de cuenta salvo indicación; **pp** = puntos porcentuales, **pb** 
 
 ## 2. Cola del maestro y sus ramas
 
+Actualización 2026-11-28: [496, inventario y control prospectivo](496_prospective_pause/README.md)
+ejecuta el replay de archivo de 2/4 y reconstruye las 61 entradas del
+inventario 1 para 2025. La disponibilidad histórica de las excepciones
+del calendario y el fold de inferencia 3 deben verificarse antes de 5.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |
