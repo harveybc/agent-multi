@@ -1,5 +1,10 @@
 # 495. Causal weekly bias correction for short exits
 
+**Decision (2026-11-28): closed, not adopted.** Neither weekly correction
+outperformed the original actor. Keep the actor, its weights and its training
+window unchanged. No further recalibration runs or lookback sweeps are planned
+in this line. This closes experiment 495, not the SAC convergence investigation.
+
 Question: can the frozen 494 scores use newly settled counterfactual outcomes
 to correct their USD level without losing useful ranking? No actor or forest
 updates, no changes to training windows, no decisions after 2023.
