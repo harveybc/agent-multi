@@ -47,7 +47,12 @@ def train(root,bundle,task):
         x=torch.from_numpy(d['x']).cuda()
         ts=d['ts']; targets=d['y_'+task]
         tr,va,te=masks(ts,d['ok_'+task],6 if task=='short' else 48,*bounds,stop)
-    assert tr.any() and va.any() and te.any() and np.isfinite(targets[tr|va|te]).all()
+    blind=audit.get('inference_only_after_eval_start',False)
+    assert tr.any() and va.any() and np.isfinite(targets[tr|va|te]).all()
+    if blind:
+        assert not te.any() and np.isnan(targets[ts>=bounds[2]]).all()
+    else:
+        assert te.any()
     recipe=json.loads((bundle/'RECIPE.json').read_text())
     arch=json.loads((bundle/'MODEL_CONFIG.json').read_text())['architecture']
     enc=ThreeLogits(recipe,arch).encoder.cuda()
@@ -118,8 +123,8 @@ def train(root,bundle,task):
     np.testing.assert_array_equal(ts[take][te[take]],ts[te])
     result=dict(key=key,year=y,task=task,epoch=ep,best_epoch=bestep,
                 holdout_rows=int(te.sum()),stop='patience' if wait>=80 else 'cap',
-                mae=np.abs(targets[te]-pred[te[take]]).mean(0).tolist(),
-                persistence_mae=np.abs(targets[te]).mean(0).tolist(),
+                mae=None if blind else np.abs(targets[te]-pred[te[take]]).mean(0).tolist(),
+                persistence_mae=None if blind else np.abs(targets[te]).mean(0).tolist(),
                 predictions=sha(dest/'pred.npz'),checkpoint=sha(champ))
     tmp=dest/'done.tmp';tmp.write_text(json.dumps(result)+'\n');tmp.replace(dest/'done.json')
 
@@ -127,5 +132,6 @@ def train(root,bundle,task):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('root',type=Path);p.add_argument('bundle',type=Path)
+    p.add_argument('--task',choices=('short','long'))
     a=p.parse_args()
-    for task in ('short','long'):train(a.root,a.bundle,task)
+    for task in ((a.task,) if a.task else ('short','long')):train(a.root,a.bundle,task)

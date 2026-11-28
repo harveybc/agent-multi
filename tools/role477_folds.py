@@ -55,6 +55,22 @@ def prepare(a):
         active = (stamps >= start) & (stamps < stop)
         stamps = stamps[active]
         targets = {k:z[k][active] for k in ('y_short','y_long','ok_short','ok_long')}
+    blind = getattr(a,'blind',False)
+    if blind:
+        assert y==2025 and stamps[-1]<end
+        bt=bars.index+H
+        eligible=np.zeros(len(bt),bool)
+        for (_,op),(cl,_) in zip(closures,closures[1:]):
+            # All 13 decision instants (stride 2) inside the business mask.
+            eligible |= (bt>=pd.Timestamp(op)+36*H)&(bt<pd.Timestamp(cl)-12*H)
+        orig=bt[eligible & (bt>=end) & (bt<stop)]
+        assert len(orig) and bars.index.get_indexer(orig).min()>=0
+        stamps=stamps.append(orig)
+        for k,v in list(targets.items()):
+            if k.startswith('ok_'):
+                targets[k]=np.r_[v,np.zeros(len(orig),bool)]
+            else:
+                targets[k]=np.concatenate([v,np.full((len(orig),v.shape[1]),np.nan,dtype=v.dtype)])
     origins = bars.index.get_indexer(stamps-H)
     if np.any(origins < 24) or not stamps.is_unique or not stamps.is_monotonic_increasing:
         raise ValueError('origin coverage')
@@ -62,6 +78,8 @@ def prepare(a):
     ix = bars.index[np.unique(slots)]
     seam = src.timestamp.iloc[0]
     ix = ix[(ix<seam)|(ix>=src.timestamp.iloc[min(1024,len(src)-1)])]
+    if blind:
+        ix=ix[ix<end]
     actual, old = f.loc[ix,fixed], archive.loc[ix,fixed]
     parity = {}
     for c in fixed:
@@ -92,6 +110,8 @@ def prepare(a):
         excluded_from_archive_comparison='first 1024 bars after 2020 source boundary',
         producer_state=st,scaler=dict(columns=names,mean=mu.tolist(),std=sd.tolist()),
         fixed_feature_list_retrospective=True,old_encoder_allowed=False)
+    if blind:
+        report['inference_only_after_eval_start']=True
     a.out.mkdir(parents=True,exist_ok=True)
     write(a.out/'audit.json',report)
     if parity:
@@ -104,7 +124,10 @@ def prepare(a):
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('year',type=int,choices=range(2020,2024))
+    p.add_argument('year',type=int,choices=range(2020,2026))
+    p.add_argument('--blind',action='store_true')
     for k in ('snapshot','recipe','history','market','data','out'):
         p.add_argument(k,type=Path)
-    prepare(p.parse_args())
+    args=p.parse_args()
+    if args.year==2025 and not args.blind:p.error('2025 requires --blind')
+    prepare(args)
