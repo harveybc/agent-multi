@@ -57,6 +57,12 @@ relativo reproducidos. Ventaja económica no demostrada: dos pausas, cero
 intervenciones posibles del control aleatorio y pérdida neta del 25,64 %.
 No activar la tarea 7 ni el floating con este evaluador.
 
+[499: aperturas anteriores a 2025](499_opening_audit/README.md). En 537
+entradas sin pausa, el neto previsto/realizado a capital fijo fue
++77,87/−2,06 USD. BUY 48 h ya pierde en bruto. El siguiente diagnóstico
+es localizar en qué etapa del selector aparece ese optimismo; no ajustar
+un veto o subir el umbral a partir del retrospectivo.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |
