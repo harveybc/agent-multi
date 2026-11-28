@@ -5,6 +5,42 @@ busqueda de umbrales, de semillas, de duracion ni de costes. El objetivo
 es decidir si pausar ante una BUY rechazada identifica mejores momentos
 para no operar que permanecer disponible o pausar al azar.
 
+## Resultado sellado
+
+EURUSD 2025, 3.642 decisiones, una ranura, USD 10.000 al inicio, costes
+configurados identicos. No se reajusto la estrategia. DD realizado, no
+intrabar. Porcentajes de retorno respecto al capital inicial.
+
+| Brazo | Retorno neto | Saldo final USD | DD max. | BUY/SELL | Ganadas/total | Pausas | Horas expuestas |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Disponible | -26,29 % | 7.370,60 | 33,49 % | 34/71 | 51/105 | 0 | 3.585 |
+| Pausa por BUY rechazada | -25,64 % | 7.435,64 | 32,91 % | 34/70 | 51/104 | 2 | 3.561 |
+| Azar, cada una de las 1.024 trayectorias | -26,29 % | 7.370,60 | 33,49 % | 34/71 | 51/105 | 0 | 3.585 |
+
+La mejora relativa fue de USD 65,05 (+0,65 puntos porcentuales) y la
+perdida absoluta con la senal fue de USD 2.564,36. Las pausas fueron
+el 6 de febrero (05:00-01:00 del dia siguiente, UTC) y el 22 de agosto
+(04:00-09:00 UTC). Desplazaron dos entradas del brazo disponible; otra
+entrada exclusiva de la senal deja la diferencia en una operacion neta.
+Ambos brazos tuvieron cero semanas observadas sin apertura.
+
+**Dictamen mecanico: pasa a auditoria, no a demo.** La regla supera el P95
+y cumple los dos limites de DD, pero el placebo es identico a disponible:
+en las ultimas 13 semanas observables de 2024 hubo una pausa de referencia;
+durante 2025 hubo 28 combinaciones semana/franja con probabilidad positiva,
+pero en los unicos dos origenes denegados con la cuenta disponible esa
+probabilidad era cero. Ninguna semilla podia producir una pausa inicial
+en esos origenes. No es evidencia de superioridad sobre una politica
+competidora que realmente haya pausado, ni de rentabilidad. No retocar
+el control o la estrategia para repetir la calificacion sobre 2025.
+
+Los cuatro ajustes terminaron por paciencia en 179 epocas. Campeones de
+2025 (corto/largo): epocas 15/85; de 2024 (auxiliar): 43/23. Para 2025 se
+usaron 11.573/4.153 ejemplos de ajuste y 1.619/588 de monitor, corto/largo.
+[Congelacion](freeze.json), [dictamen sin redondear](result.json),
+[libros](books.csv), [pausas](pauses.csv), [controles](paths.csv.gz) y
+[solicitud independiente](AUDIT_REQUEST.md).
+
 ## Calendario
 
 Los avisos regionales de FXCM del

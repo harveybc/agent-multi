@@ -1,0 +1,52 @@
+{
+  "calendar": {
+    "grid_hours": 13176,
+    "different_admitted_hours": 0,
+    "different_deadlines": 0,
+    "published_vs_archived_close_differences": 2,
+    "regional_calendar": true
+  },
+  "parity_2023": 3516,
+  "folds": {
+    "2024_short": {
+      "pred": "d6425c1e3a23b065da9b89f5f8c7d0f11e238249d607745438daae6cd86a5939",
+      "champ": "7064081489aa85efac42ae96eb49a6073197a012d4369defc4c0b5b34d3972df",
+      "epoch": 179,
+      "best_epoch": 43,
+      "stop": "patience",
+      "last_train_label": "2023-06-30 08:00:00+00:00",
+      "last_monitor_label": "2023-12-29 08:00:00+00:00"
+    },
+    "2024_long": {
+      "pred": "d6db4f6192f020194e28a04aed737eaa51cb75070fa7c9d8213ad92c53b9c45a",
+      "champ": "f67a32b591f49f6ab16d86ec0aec841920baefd6444f54475f51d2e03d912c64",
+      "epoch": 179,
+      "best_epoch": 23,
+      "stop": "patience",
+      "last_train_label": "2023-06-30 08:00:00+00:00",
+      "last_monitor_label": "2023-12-22 08:00:00+00:00"
+    },
+    "2025_short": {
+      "pred": "74e00ec1b94dbe70b0a0e20b1188786965c6ae4006b3867693f5bd64b5c4e5db",
+      "champ": "55346ac17f402703f3088d7ea4ccf27085627245b7252d433ea553b920ff37ba",
+      "epoch": 179,
+      "best_epoch": 15,
+      "stop": "patience",
+      "last_train_label": "2024-06-28 08:00:00+00:00",
+      "last_monitor_label": "2024-12-20 09:00:00+00:00"
+    },
+    "2025_long": {
+      "pred": "c55fe9069ec31d574363a1bbe90ce481f054e4ae978a8a0ed37c2129e3911d42",
+      "champ": "b7ad3720ad46888a04847c2fb0c8d7a67698ca29b07baa34dd914ebd97e5e6b5",
+      "epoch": 179,
+      "best_epoch": 85,
+      "stop": "patience",
+      "last_train_label": "2024-06-28 08:00:00+00:00",
+      "last_monitor_label": "2024-12-20 09:00:00+00:00"
+    }
+  },
+  "cost_recipe": "96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021",
+  "protocol": "e21a86eb23b30d806e13b03a2a41a2f4e4008b34cfed02797c01c47c1b07e528",
+  "replay_code": "0b0483d5ed0b708b6b969c85cb0f637543d89b2e0e7a08bec79239241f063066",
+  "forward_code": "f41b8d6c67401de9be351e7610cec4468e91f969c615e4c22747349e654b57ce"
+}

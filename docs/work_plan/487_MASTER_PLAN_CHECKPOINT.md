@@ -47,6 +47,11 @@ ejecuta el replay de archivo de 2/4 y reconstruye las 61 entradas del
 inventario 1 para 2025. La disponibilidad histórica de las excepciones
 del calendario y el fold de inferencia 3 deben verificarse antes de 5.
 
+Actualización posterior: [497](497_forward_pause/README.md) completó 3–5.
+En 2025 pausa −25,64 %, disponible −26,29 %, los 1.024 controles no
+pausaron. El criterio relativo remite a auditoría (6), no a promoción;
+no se autoriza demo ni nueva optimización sobre ese año.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |
