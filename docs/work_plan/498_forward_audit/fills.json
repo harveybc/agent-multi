@@ -1,0 +1,47 @@
+{
+  "calendar": {
+    "hours": 13176,
+    "different_deadlines": 0,
+    "raw_hour_differences": [
+      "2024-12-24 19:00:00+00:00",
+      "2024-12-31 20:00:00+00:00"
+    ]
+  },
+  "parity_2023": 3516,
+  "origins_2025": 3642,
+  "fills": {
+    "available": {
+      "orders": 105,
+      "ending_usd": 7370.595461840533
+    },
+    "signal": {
+      "orders": 104,
+      "ending_usd": 7435.640890281897
+    }
+  },
+  "max_balance_error_usd": 4.9112713895738125e-11,
+  "exclusive_trade_pnl_usd": {
+    "available": {
+      "2025-02-06 06:00:00+00:00": 10.642106496645283,
+      "2025-08-22 05:00:00+00:00": -59.31017910044466
+    },
+    "signal": {
+      "2025-02-07 02:00:00+00:00": 28.386602622369537
+    }
+  },
+  "common_orders": 103,
+  "common_size_delta_usd": -12.009246784805327,
+  "difference_usd": 65.04542844136358,
+  "cpu_inference_contrast": {
+    "2024": {
+      "origins": 3627,
+      "different_side_or_horizon": 0,
+      "different_admission": 0
+    },
+    "2025": {
+      "origins": 3642,
+      "different_side_or_horizon": 0,
+      "different_admission": 0
+    }
+  }
+}

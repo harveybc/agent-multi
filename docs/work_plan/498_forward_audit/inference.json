@@ -1,0 +1,30 @@
+{
+  "2024_short": {
+    "origins": 5280,
+    "values": 31680,
+    "outside_original_tolerance": 0,
+    "max_abs": 3.646928936531374e-08,
+    "mean_abs": 4.398965068502373e-09
+  },
+  "2024_long": {
+    "origins": 5280,
+    "values": 10560,
+    "outside_original_tolerance": 193,
+    "max_abs": 2.0125693857633853e-07,
+    "mean_abs": 6.448211837100439e-08
+  },
+  "2025_short": {
+    "origins": 5429,
+    "values": 32574,
+    "outside_original_tolerance": 0,
+    "max_abs": 3.6582151219724524e-08,
+    "mean_abs": 4.422648307859187e-09
+  },
+  "2025_long": {
+    "origins": 5429,
+    "values": 10858,
+    "outside_original_tolerance": 0,
+    "max_abs": 9.042957412747077e-08,
+    "mean_abs": 2.5477957479888572e-08
+  }
+}

@@ -52,6 +52,11 @@ En 2025 pausa −25,64 %, disponible −26,29 %, los 1.024 controles no
 pausaron. El criterio relativo remite a auditoría (6), no a promoción;
 no se autoriza demo ni nueva optimización sobre ese año.
 
+[498: auditoría cerrada](498_forward_audit/README.md). Ejecución y criterio
+relativo reproducidos. Ventaja económica no demostrada: dos pausas, cero
+intervenciones posibles del control aleatorio y pérdida neta del 25,64 %.
+No activar la tarea 7 ni el floating con este evaluador.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |
