@@ -1,0 +1,93 @@
+[
+  {
+    "horizons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      24,
+      48
+    ],
+    "origins": 3627,
+    "trades": 415,
+    "buy": 234,
+    "wins": 146,
+    "wins_buy": 85,
+    "return_pct": -9.23902145373533,
+    "dd_close_pct": 23.354212184914612,
+    "reasons": {
+      "tp": 109,
+      "calendar": 37,
+      "sl": 243,
+      "early_sl": 19,
+      "sl_dual": 4,
+      "tp_gap": 1,
+      "sl_gap": 2
+    },
+    "wait_decisions": 0,
+    "early_harmful": 7,
+    "early_vs_hold_usd": -35.90820456387354,
+    "costs_usd": {
+      "spread_usd": 616.3524911701156,
+      "slippage_usd": 852.9184821887884,
+      "commission_usd": 1101.288623722441,
+      "swap_usd": -242.57972636076886
+    }
+  },
+  {
+    "horizons": [
+      6
+    ],
+    "origins": 3627,
+    "trades": 0,
+    "buy": 0,
+    "wins": 0,
+    "wins_buy": 0,
+    "return_pct": 0.0,
+    "dd_close_pct": 0.0,
+    "reasons": {},
+    "wait_decisions": 0,
+    "early_harmful": 0,
+    "early_vs_hold_usd": 0,
+    "costs_usd": {
+      "spread_usd": 0,
+      "slippage_usd": 0,
+      "commission_usd": 0,
+      "swap_usd": 0
+    }
+  },
+  {
+    "horizons": [
+      6,
+      24,
+      48
+    ],
+    "origins": 3627,
+    "trades": 415,
+    "buy": 234,
+    "wins": 146,
+    "wins_buy": 85,
+    "return_pct": -9.23902145373533,
+    "dd_close_pct": 23.354212184914612,
+    "reasons": {
+      "tp": 109,
+      "calendar": 37,
+      "sl": 243,
+      "early_sl": 19,
+      "sl_dual": 4,
+      "tp_gap": 1,
+      "sl_gap": 2
+    },
+    "wait_decisions": 0,
+    "early_harmful": 7,
+    "early_vs_hold_usd": -35.90820456387354,
+    "costs_usd": {
+      "spread_usd": 616.3524911701156,
+      "slippage_usd": 852.9184821887884,
+      "commission_usd": 1101.288623722441,
+      "swap_usd": -242.57972636076886
+    }
+  }
+]

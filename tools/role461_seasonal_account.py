@@ -83,6 +83,10 @@ def entry(path,raw,atr,cal,p):
     # Candidate exits at a favorable high (long) / low (short), with drawdown
     # only over the path up to that endpoint, not after the proposed exit.
     ids=np.flatnonzero(H>=p['first_long'])
+    if 'entry_hours' in p:  # Explicit reduced-horizon research variant; never infer from missing data.
+        hours=p['entry_hours']
+        if not hours or not set(hours).issubset(H[ids]):raise ValueError('invalid entry horizons')
+        ids=ids[np.isin(H[ids],hours)]
     if not np.isfinite(path[ids]).all() or not atr>0:return None
     winners=[]
     for side in (1,-1):

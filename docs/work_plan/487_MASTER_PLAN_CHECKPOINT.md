@@ -91,6 +91,11 @@ Herramienta offline de la rama 13, no promoción de 503: sincronización H1
 y arbitraje A/B/control de exposición verificados. Falta la cinta económica
 común de los cuatro activos; no hay retorno de cartera validado.
 
+[505: compatibilidad de los pronósticos](505_horizon_contract/README.md).
+Libro EURUSD 467 reproducido; el contrato original no admite H6 solo. La
+variante explícita H6 dio neto negativo en cuatro años con los modelos 477.
+Option 3 sólo ofrece 22 orígenes H48 en el monitor por par (mínimo 200).
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |

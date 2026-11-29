@@ -1,0 +1,194 @@
+[
+  {
+    "asset": "usdchf",
+    "h": 1,
+    "fit": 16409,
+    "monitor": 1056,
+    "hold": 2430,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdchf",
+    "h": 2,
+    "fit": 16064,
+    "monitor": 1034,
+    "hold": 2377,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdchf",
+    "h": 3,
+    "fit": 15719,
+    "monitor": 1012,
+    "hold": 2324,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdchf",
+    "h": 4,
+    "fit": 15374,
+    "monitor": 990,
+    "hold": 2271,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdchf",
+    "h": 5,
+    "fit": 15029,
+    "monitor": 968,
+    "hold": 2219,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdchf",
+    "h": 6,
+    "fit": 14684,
+    "monitor": 946,
+    "hold": 2167,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdchf",
+    "h": 24,
+    "fit": 8494,
+    "monitor": 550,
+    "hold": 1250,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdchf",
+    "h": 48,
+    "fit": 337,
+    "monitor": 22,
+    "hold": 50,
+    "clock_meets_min": false
+  },
+  {
+    "asset": "usdjpy",
+    "h": 1,
+    "fit": 16391,
+    "monitor": 1056,
+    "hold": 2405,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdjpy",
+    "h": 2,
+    "fit": 16046,
+    "monitor": 1034,
+    "hold": 2353,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdjpy",
+    "h": 3,
+    "fit": 15701,
+    "monitor": 1012,
+    "hold": 2301,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdjpy",
+    "h": 4,
+    "fit": 15356,
+    "monitor": 990,
+    "hold": 2249,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdjpy",
+    "h": 5,
+    "fit": 15011,
+    "monitor": 968,
+    "hold": 2197,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdjpy",
+    "h": 6,
+    "fit": 14666,
+    "monitor": 946,
+    "hold": 2145,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdjpy",
+    "h": 24,
+    "fit": 8485,
+    "monitor": 550,
+    "hold": 1217,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "usdjpy",
+    "h": 48,
+    "fit": 337,
+    "monitor": 22,
+    "hold": 48,
+    "clock_meets_min": false
+  },
+  {
+    "asset": "nzdusd",
+    "h": 1,
+    "fit": 16399,
+    "monitor": 1056,
+    "hold": 2422,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "nzdusd",
+    "h": 2,
+    "fit": 16054,
+    "monitor": 1034,
+    "hold": 2369,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "nzdusd",
+    "h": 3,
+    "fit": 15709,
+    "monitor": 1012,
+    "hold": 2316,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "nzdusd",
+    "h": 4,
+    "fit": 15364,
+    "monitor": 990,
+    "hold": 2263,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "nzdusd",
+    "h": 5,
+    "fit": 15019,
+    "monitor": 968,
+    "hold": 2210,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "nzdusd",
+    "h": 6,
+    "fit": 14674,
+    "monitor": 946,
+    "hold": 2158,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "nzdusd",
+    "h": 24,
+    "fit": 8485,
+    "monitor": 550,
+    "hold": 1240,
+    "clock_meets_min": true
+  },
+  {
+    "asset": "nzdusd",
+    "h": 48,
+    "fit": 337,
+    "monitor": 22,
+    "hold": 49,
+    "clock_meets_min": false
+  }
+]
