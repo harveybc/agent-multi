@@ -1,0 +1,13 @@
+{
+  "evidence": "CLOCK_AND_SIZING_ONLY_NOT_MODEL_RETURNS",
+  "bars": {
+    "EURUSD": 6243,
+    "NZDUSD": 6235,
+    "USDCHF": 6241,
+    "USDJPY": 6227
+  },
+  "common_hours": 6199,
+  "complete_tuesday_pairs": 51,
+  "size_only_admissions": 204,
+  "veto_admissions": 102
+}

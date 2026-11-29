@@ -86,6 +86,11 @@ En las mismas 39 semanas de 2023, neto local y ventaja de cuenta produjeron
 +0,25 y −0,40 USD, con ambos intervalos incluyendo cero. Ninguno pasa a
 prueba de cuenta secuencial, floating ni DEAP.
 
+[504: ensayo de cartera de cuatro pares](504_portfolio_veto/README.md).
+Herramienta offline de la rama 13, no promoción de 503: sincronización H1
+y arbitraje A/B/control de exposición verificados. Falta la cinta económica
+común de los cuatro activos; no hay retorno de cartera validado.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |
