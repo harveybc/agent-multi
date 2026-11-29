@@ -73,6 +73,13 @@ Manteniendo hora y lado en 537 aperturas: 175 victorias, 214 derrotas y
 148 empates al cierre obligatorio. Margen previsto +23,47 USD frente a
 −11,15 realizados. No se promueve un cambio de horizonte.
 
+**Decisión tras 501: línea de recalibración cerrada.** No ajustar márgenes,
+umbrales, selección de horizonte ni pausas con estos resultados. La
+recalibración semanal del cerrador (495) sigue cerrada por separado. Los
+pasos 1–6 se ejecutaron para esta hipótesis y no habilitaron 7, 9 ni 10.
+Siguiente trabajo de la rama 8: [502, validación de la etiqueta del abridor](502_open_target/README.md),
+sin modificar ningún actor ni usar 2025.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |
