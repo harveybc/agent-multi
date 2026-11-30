@@ -1,0 +1,7 @@
+# 513. Ranking fuera de muestra del valor SELL
+
+Antes de calcular resultados: no ajustar modelos, umbrales, máscaras o pesos. Usar puntuación SELL cruda de 511 (no la acción con signo) y cabezas walk-forward guardadas de 512. Siete semestres históricos agregados; separado el monitor de descubrimiento 2023H2. Nada de 2024.
+
+Primario: todas las oportunidades con cotización y horario de 512. Agrupar por semestre, grupo de hasta cuatro semanas anclado igual que en 512, día y hora UTC. En cada celda con al menos dos puntuaciones distintas, comparar el neto de vender en el máximo y en el mínimo del score. Promediar resultados empatados en cada extremo y ponderar cada celda por igual. Contrastar diferencia realizada, no solo diferencia predicha. Medida complementaria: en todos los pares de puntuaciones distintas, proporción cuya ordenación coincide con la de los netos (empate de netos: medio acierto).
+
+Sensibilidad: repetir solo en orígenes en que la ranura estaba libre según el libro cronológico original, antes de decidir. IC descriptivos por remuestreo de grupos de cuatro semanas dentro de cada semestre; no tratar como independientes las oportunidades horarias solapadas. Los máximos y mínimos son comparaciones retrospectivas del score, no una regla ejecutable. Conciliar acciones contra 512 y netos de ventas efectivas contra su libro. No optimizar el umbral ni invertir el signo a partir del contraste.

@@ -128,6 +128,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **512, [ventas USDJPY contra calendarios de igual exposición](512_timing/README.md):** 195 ventas históricas, diferencia −0,26 pb/venta frente al reloj semanal y +0,04 al igualar frecuencia por cuatro semanas. En las 52 ventas originales, +3,97 netos frente a +5,94 del reloj semanal. No promover la señal por timing.
 
+**513, [ranking bruto de oportunidades SELL](513_rank/README.md):** 4.766 orígenes históricos comparables. Ventaja predicha alto−bajo +19,27 pb; realizada −2,33 pb, concordancia 48,13 %. Con ranura libre, −3,24 pb. No priorizar aperturas con este score ni invertirlo.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 
