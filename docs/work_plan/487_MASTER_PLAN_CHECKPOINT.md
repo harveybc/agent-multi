@@ -113,6 +113,12 @@ Reloj verificado por épocas históricas; tres paquetes de desarrollo nuevos,
 46.817 ejemplos H6 válidos, sin evaluar 2024. Clasificar por linaje la
 entrega de Retsu antes de compararla con una reselección/refit v2.
 
+[509: reselección, refit y ejecución H6 propios](509_refit/README.md).
+Tres campeones v2 restaurados; mejora de MAE vs persistencia de 12,14 %
+en USDCHF, 0,98 % en USDJPY y 11,22 % en NZDUSD. En el libro de una
+posición por par las señales fuertes pierden en los tres. Conservar pesos
+para diagnosticar errores de decisión, sin habilitar cartera dinámica.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |

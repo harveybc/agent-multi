@@ -1,0 +1,7 @@
+version,invalid_quote_minutes,asset,predictions,session,calendar,no_roll,missing,evaluated
+v1,63,USDCHF,1078,849,849,585,24,561
+v2,63,USDCHF,1078,946,946,682,24,658
+v1,0,USDJPY,1078,849,849,585,14,571
+v2,0,USDJPY,1078,946,946,682,14,668
+v1,1,NZDUSD,1078,849,849,585,20,565
+v2,1,NZDUSD,1078,946,946,682,20,662

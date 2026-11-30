@@ -1,0 +1,30 @@
+# 509. Reselección y refit H6 en reloj físico
+
+**Dictamen:** tres modelos completados, pesos restaurados y verificados. La precisión estacional mejoró sobre persistencia en los tres monitores; la regla de apertura basada en el signo H6 **no** superó a esperar al imponer una posición por par y costes. No usar estos resultados para asignar pesos dinámicos ni pasar a demo.
+
+| Par | Columnas | Épocas total / campeón | MAE campeón / persistencia | Reducción MAE | Semanas a favor | Órdenes fuertes no solapadas BUY/SELL | Neto medio, pb |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| USDCHF | 109 | 443 / 363 | 0,001029 / 0,001171 | 12,14 % | 18/22 | 27/18 | −5,86 |
+| USDJPY | 29 | 179 / 35 | 0,232250 / 0,234541 | 0,98 % | 10/22 | 6/43 | −3,87 |
+| NZDUSD | 109 | 211 / 131 | 0,001033 / 0,001163 | 11,22 % | 18/22 | 17/16 | −1,59 |
+
+Los tres pararon por paciencia. Sobre **todas** las oportunidades admisibles, conociendo retrospectivamente el signo del target estacional, la misma regla obtuvo +3,94 / +5,83 / +6,71 pb respectivamente; usando el signo estimado obtuvo −4,52 / −5,62 / −3,02. Para USDCHF y NZDUSD la predicción acertó la dirección estacional en 65,05 % y 66,77 %, pero el sentido del **precio negociado** sólo en 50,15 % y 52,72 %. USDJPY no mostró siquiera una ventaja consistente sobre la dirección estacional. El MAE de un incremento no valora en dinero los errores de signo.
+
+En horas comunes a v1 y v2, las fuertes pasaron de +3,51 a −0,28 pb en USDCHF; de −9,95 a −3,18 en USDJPY; de −3,93 a +1,82 en NZDUSD. No se impuso igualdad de órdenes: podrían abstenerse en horas diferentes. En el soporte propio v2, NZDUSD fuerte dio +2,52 pb (IC descriptivo −5,35 a +10,41), pero sólo 33 operaciones fueron posibles en secuencia. El replay de una sola posición usa nominal unitario, no capital compuesto. No reabre en el tick de cierre; una entrada sin cotización al minuto siguiente no se ejecuta. Una salida sin cotización se habría retrasado sin cancelar retrospectivamente la entrada. En estos tres libros no hubo retrasos de salida. Los huecos de las cotizaciones sí impidieron entradas.
+
+Evidencia: [MAE e intervalos semanales](predictive.csv), [curvas por época](refit.png), [comparación v1/v2](economic.csv), [oráculos](oracle.csv), [una posición por par](slot.csv), [libro de operaciones](slot_ledger.csv), [identidades y columnas](lineage.json). Siguiente contraste acotado: distinguir en TRAIN, con pronósticos fuera de muestra, los errores de signo en los movimientos caros frente a los aciertos en movimientos pequeños. Comparar una referencia aprendida directamente sobre el movimiento de precio neto con persistencia/NOP y la señal H6 congelada; publicar por separado acierto de signo, neto por decisión y libro sin solapamiento. No retocar el cuantil sobre H2 2023.
+
+Experimento propio, offline, sobre los tres paquetes de desarrollo 508. No cambia el presupuesto de cartera, no ejecuta órdenes ni usa resultados de una corrida externa. Se excluye 2024 por construcción. Cada par se entrena por separado, semilla de encoder 7.
+
+| Etapa | Datos | Entrenamiento / referencia |
+|---|---|---|
+| Preparación | 2016–junio 2022; monitor julio–diciembre 2022 | Encoder congelado; ajustar cabeza lineal sobre las 114 columnas. |
+| Ida/vuelta | Enero–junio de 2023, 301 etiquetas por par | Siete bloques de familias; evaluar cada retirada y posible reinserción con el mismo modelo congelado; puntuación MAE de persistencia menos MAE del modelo. No es una ablación por columna individual. |
+| Refit | Desde 2016 hasta junio 2023; 946 etiquetas por par en H2 2023 | Modelo nuevo con las columnas elegidas, encoder entero y cabeza lineal entrenables. L1, AdamW, lote 256, weight decay 0,004, LR cabeza 3e-4, encoder 3e-6. |
+| Parada | MAE del monitor | Máximo 2.000 épocas, paciencia 80 desde época 100, mejora mínima 1e-8. Reducción LR por 0,2 con gracia y paciencia 20, suelo 4,8e-7. Igual que el control de referencia, reduce LR **sin** rebobinar en cada reducción; al final sí restaura los pesos del mejor MAE, los guarda y verifica la inferencia. |
+
+Implementaciones reutilizadas sin modificar: predictor commit `eeeef704e7692b8a45d26d4b151c308cbd37aa3d` (drivers Option 3 y pasos 3/4), feature_selector `bc96a894da44c79ee0b1d4eeae520e4e316ff16d` (TwoPassGreedy). En cada paquete se valida el hash de 508 y que ninguna etiqueta atraviese la frontera temporal. La identidad vinculante de los datos es el SHA-256 real del NPZ, no el nombre de la receta heredada. La inferencia usa `input_ok`, no disponibilidad futura de etiqueta.
+
+**Lectura de los resultados.** Persistencia pronostica incremento estacional cero, no precio plano. El intervalo de la diferencia de error se calcula remuestreando 5.000 veces las semanas del mismo monitor que eligió el campeón: descriptivo, no prueba independiente. En el diagnóstico 506 se conserva el cierre a seis horas, spread observado y comisión adicional de 2 pb por pata, sin retocar umbrales. Mostrar todos y fuertes con soporte propio y en las horas comunes de v1/v2 (cuantil determinado por la historia propia anterior, antes de intersectar). La media es por oportunidad tomada, con solapamiento, no retorno de cuenta. Cambiaron entrenamiento y selección, no es atribución de efecto exclusivamente al reloj. Los controles de signo estacional ideal y signo del movimiento mid ideal conocen la etiqueta futura: sólo diagnostican cuánto se pierde entre target, señal y precio.
+
+**Reproducción.** Por activo, ejecutar `tools/role509_refit.py SRC_VENDORED BUNDLE_508 JOB_DIR ASSET` en el entorno CUDA del encoder. SRC contiene los tres archivos Python de entrenamiento, OPTION3_SELECT_PLAN.md y el paquete feature_selector. El runner original de test no se invoca. `tools/role509_collect.py` recoge el checkpoint, verifica identidad y calcula v1/v2; `tools/role509_report.py` genera el informe con el CSV de predicciones y PNG de curvas. Salida persistente para pesos y curvas completas: `~/.local/share/agent-multi/experiments/509-refit-v2/`.
