@@ -1,0 +1,56 @@
+{
+  "schema": "option3.h6.corrected_clock.v2",
+  "assets": [
+    {
+      "asset": "usdchf",
+      "rows": 29818,
+      "cols": 114,
+      "valid": 15618,
+      "forecast_origins": 17827,
+      "monitor": 946,
+      "removed_vs_v1": 1607,
+      "added_vs_v1": 1595,
+      "common": 14023,
+      "unverified_rows": 52,
+      "unverified_weeks": [
+        "2023-07-09"
+      ],
+      "file_sha256": "cd68715b25df2f7da903535c2bb8161619fd9ca1ec526426e8ecac7fea29d80f",
+      "legacy_sha256": "4c7b4c1f1afc0107fca8a74df8523cb8d9e00aa3ec53a2328333b959693c1d56"
+    },
+    {
+      "asset": "usdjpy",
+      "rows": 29820,
+      "cols": 114,
+      "valid": 15600,
+      "forecast_origins": 17809,
+      "monitor": 946,
+      "removed_vs_v1": 1607,
+      "added_vs_v1": 1595,
+      "common": 14005,
+      "unverified_rows": 52,
+      "unverified_weeks": [
+        "2023-07-09"
+      ],
+      "file_sha256": "a52d43b2821e227cd8a99461a2f12a8f49e64b64072e7db206a285753ed95ba9",
+      "legacy_sha256": "bd6eba0315d55904661d6b65662208c9ae94e9b8523340444bc0c7b8ac68a7bd"
+    },
+    {
+      "asset": "nzdusd",
+      "rows": 29823,
+      "cols": 114,
+      "valid": 15599,
+      "forecast_origins": 17814,
+      "monitor": 946,
+      "removed_vs_v1": 1611,
+      "added_vs_v1": 1590,
+      "common": 14009,
+      "unverified_rows": 51,
+      "unverified_weeks": [
+        "2023-07-09"
+      ],
+      "file_sha256": "4f96e0f65e7b6ac67c002ed26ef23fed7a909c9703f27b5ec568b7f6cd7d18e5",
+      "legacy_sha256": "88558cc5376c7835d8c40dfac94f6c4a4e74bce686ee4112b64105976a3458ac"
+    }
+  ]
+}
