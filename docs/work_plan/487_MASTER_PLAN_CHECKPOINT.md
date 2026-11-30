@@ -102,6 +102,12 @@ pierde tras costes en los cuatro pares. Señales fuertes: EURUSD +1,52 y
 USDCHF +3,51 pb por oportunidad tomada, ambos intervalos incluyen cero;
 NZDUSD y USDJPY negativos. No habilita asignación dinámica ni demo.
 
+[507: disponibilidad de las entradas Option 3](507_prefix/README.md).
+3.559.556 valores reproducidos exactamente. Corrección espectral causal
+verificada en 28.908 valores. La máscara anterior al escalado usó el reloj
+nominal: 97/1.078 orígenes por par fuera de la sesión corregida. Reconciliar
+la historia antes de generar las propuestas comunes para comparar presupuestos.
+
 **Orden operativo propuesto, no trabajos lanzados.** Primero 1 y 2 en paralelo; después 3 y 4 cuando tengan sus insumos; 5 → 6 → 7 son barreras comunes. Las líneas 8–13 son condicionales o delegadas, no motivos para ocupar GPU repitiendo una búsqueda rechazada. Gamma: 5090 y 5070 Ti; Omega: CPU y 4070. No contar con Dragon para este carril.
 
 | N | Rama / tarea | Entregable o criterio verificable | Requiere | Dónde / qué puede ir en paralelo |

@@ -1,0 +1,13 @@
+asset,family,columns,origins,endpoint_checks,endpoint_failures,changed_columns,sha256
+nzdusd,technical,54,1078,21,0,,f630947bd37d6810a7cd4ad12b4024a6e06a785906462c50679ca709510bd8b6
+nzdusd,wavelet,17,1078,21,0,,409b5ac862ac338db9911a2b67ff4dca5ab0e3d5953eafcf8785a0496762b117
+nzdusd,emd,4,1078,21,0,,4f2a5c8eb5832937089b6f15b66391e7908cef4868a081b566a2db35cb04ac52
+nzdusd,fracdiff,3,1078,21,0,,6340b3878e2c0d77ea21c267803262c61ba52efe1c1b5e639d1de257d062b3ba
+nzdusd,multitaper,9,1078,21,11,mt_dominant_freq;mt_psd_0.05;mt_psd_0.10;mt_psd_0.15;mt_psd_0.20;mt_psd_0.30;mt_psd_0.40;mt_spec_entropy;mt_spectral_centroid,82168c0253cdb1f919bd561636f18d8455baa7ced1fad7ba434de5c93eabe6b8
+usdchf,technical,54,1078,20,0,,39363503809524320a5b77df0864b5136ed7ad9362fa5976d6c931c657836d01
+usdchf,statistical,22,1078,20,0,,62d980aea22a8d0353a0a2f9874437db848f67ee747345cab2e459b3dd4ce180
+usdchf,fracdiff,3,1078,20,0,,25453eb9efad44cbe539692c30872edbcb249c805bbd47f175713d11850074d9
+usdjpy,technical,54,1078,22,0,,02d58e78c60be49f0c4943d23baec064f846f766d685279b9d8adcc1334fea5e
+usdjpy,statistical,22,1078,22,0,,226540f44b9e20f5e62432c0d543fb53e59aa7e5abfe4cd41fb28b231941e9b4
+usdjpy,fracdiff,3,1078,22,0,,7d023aec9f99ded0335afcd827f5f2cc9f93cef2df48dce7c3ea92e9ee31fe18
+usdjpy,multitaper,9,1078,22,12,mt_dominant_freq;mt_psd_0.05;mt_psd_0.10;mt_psd_0.15;mt_psd_0.20;mt_psd_0.30;mt_psd_0.40;mt_spec_entropy;mt_spectral_centroid,f95a1505f409ce3c3ea59bd6bd3750e787f8fa724a2f9042beead5f62e415254
