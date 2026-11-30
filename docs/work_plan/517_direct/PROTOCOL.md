@@ -1,0 +1,5 @@
+# 517. Acceso directo a technical.return_1
+
+Siete cortes cronológicos de USDJPY H6 de 516, sin 2023-H2 ni 2024. Modelo control: los 208 valores del encoder. Intervención única: concatenar un escalar, el último valor disponible de technical.return_1 en la ventana cerrada, sin añadir la etiqueta ni el término plantado. La estandarización de la cabeza ridge usa solo TRAIN. Se conserva su penalización, el encoder y todos los períodos, filas y costes.
+
+Dos intensidades ya declaradas: A=0 (objetivo de mercado neto) y A=20 (objetivo artificial return_1 de 516, con normalización TRAIN y recorte a ±3). Para el control técnico rige el criterio triple de 516. Para la lectura económica usar las cabezas entrenadas con A=0, evaluar el diferencial alto−bajo neto fuera de muestra de 513 y su cambio pareado entre arquitecturas. Reportar si el diferencial es positivo y si el IC descriptivo del cambio excluye cero por arriba. No confundir mejor ordenación con ganancia absoluta, ni usar las puntuaciones de A=20 como estrategia de mercado. No ajustar umbrales.
