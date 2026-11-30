@@ -1,0 +1,9 @@
+# 512. Fecha de entrada de las ventas fuertes de USDJPY
+
+Protocolo anterior al cálculo de resultados. Referencia: operaciones efectivamente abiertas por el brazo económico fuerte de 511, no todas las señales SELL. Reconciliar las entradas, costes y netos originales. Separar H2 2023 (origen de la hipótesis) de los bloques históricos 2020-H1 a 2023-H1, sin abrir 2024.
+
+En los bloques anteriores preparar una única máscara por el procedimiento 509: ajuste anterior a 2019, parada en H1 2019 y selección de familias en H2 2019, purgando seis horas en los cortes. Congelarla y reajustar exclusivamente la cabeza económica 511 con todas las filas anteriores al inicio de cada semestre y con salida anterior al corte. Misma semilla, estimador, costes, reloj, ejecución de una sola posición y filtro fuerte causal. No elegir el semestre ganador.
+
+Condicionar al libro real de compras, que ocupa la ranura. Permutar las agendas semanales de ventas dentro de grupos de hasta cuatro semanas consecutivas en cada semestre. Cada venta conserva lado, nominal, día y hora UTC de origen, duración ejecutada y costes según las cotizaciones de su fecha alternativa. Exigir ventana disponible y entrada ejecutable, respetar cierres y rollover y no solapar operaciones. Enumerar todas las permutaciones válidas, incluida la identidad, sin seleccionar por P&L. Primario: conservar además el número de ventas de cada semana. Sensibilidad: conservar el número de ventas por grupo de cuatro semanas. Publicar cuántas ventas pueden realmente moverse: una agenda que no puede moverse no aporta evidencia a favor del modelo.
+
+Comparar pb netos por venta y diferencia respecto de la media del reloj. Publicar el contraste agregado de los siete bloques históricos separado de H2 2023, intervalo por grupos de semanas y distribución de aleatorización condicional. Es un diagnóstico retrospectivo de oportunidad, no un algoritmo de calendario desplegable.
