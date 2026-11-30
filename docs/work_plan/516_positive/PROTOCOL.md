@@ -1,0 +1,9 @@
+# 516. Control positivo causal del ranking SELL USDJPY H6
+
+Contrato previo a ejecutar. Siete ajustes expansivos completos de 512/514, encoder congelado, ridge de dos salidas, penalización 0,01, mismo calendario, costes y oportunidades que en 513; sin 2023H2 ni 2024. No agregar la señal a las entradas. En copias de las etiquetas netas BUY/SELL restar/sumar A*s tanto en TRAIN como en la evaluación artificial; las ventanas y los netos reales se conservan. No modificar ni promover checkpoints de producción.
+
+Fuentes fijadas sin consultar los resultados: (1) proyección lineal del embedding actual sobre un vector normal unitario generado con NumPy default_rng(516), sin usar etiquetas; (2) último valor de technical.return_1 en la ventana ya cerrada. Para cada fuente y corte, restar la media de esa fuente en TRAIN, dividir por su desviación poblacional en TRAIN y limitar a [−3,3]; reutilizar esas constantes en el semestre posterior. A = 0, 5, 10 y 20 pb por unidad, principal 20. No desplazar la señal al pasado para etiquetar una fila anterior.
+
+Evaluar fuera de muestra el ranking intrahorario de 513 sobre el neto artificial. Registrar también resultados sobre netos reales sin añadir señal, y la correlación entre el incremento en la predicción SELL respecto a A=0 y el incremento conocido de la etiqueta. Control de alcance: el oracle conoce s pero no el neto real. Exigir paridad de A=0 con 512/513/514 en soporte completo (no con la submuestra de semanas emparejadas de 515).
+
+Criterio por fuente en A=20: diferencial alto−bajo positivo en al menos seis de siete semestres; límite inferior del IC descriptivo agregado por bloques temporales de 513 mayor que cero; mediana de las siete correlaciones incrementales ≥0,80. Publicar cada criterio por separado sin redefinirlo. Este control prueba instrumentación y sensibilidad a estas señales concretas, no existencia de ventaja financiera.
