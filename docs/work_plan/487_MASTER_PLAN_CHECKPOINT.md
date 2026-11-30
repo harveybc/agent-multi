@@ -136,6 +136,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **516, [control positivo de señal causal](516_positive/README.md):** a 20 pb la señal latente pasa (7/7, correlación 0,960); return_1 pasa el ranking en 7/7 pero no el mínimo de correlación (0,782 < 0,80). Ningún resultado artificial justifica promover el SELL real.
 
+**517, [acceso directo a return_1](517_direct/README.md):** corrige la fidelidad artificial (0,782 → 0,958), pero en el ranking real solo cambia +0,20 pb [−0,27; +0,71] y el diferencial queda negativo. No promover ni modificar exposición.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 
