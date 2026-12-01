@@ -72,10 +72,10 @@ def prepare(a,path):
 
 
 def train(args):
-    tag,path,out=args
+    tag,path,out,seed,shuffle=args
     torch.set_num_threads(1);torch.use_deterministic_algorithms(True)
-    seed=int(tag.split("_")[0]);torch.manual_seed(seed)
-    rng=np.random.default_rng(20261123)
+    torch.manual_seed(seed)
+    rng=np.random.default_rng(shuffle)
     with np.load(path) as a:
         x={k:torch.from_numpy(a[k]) for k in SPLITS}
         y={k:a[k+"_y"].astype(float) for k in SPLITS}
@@ -83,6 +83,7 @@ def train(args):
     target=torch.tensor((y["fit"]-mu)/sd,dtype=torch.float32)
     h=torch.nn.Linear(208,1)
     torch.nn.init.normal_(h.weight,std=.05);torch.nn.init.zeros_(h.bias)
+    initial=hashlib.sha256(b"".join(p.detach().numpy().tobytes() for p in h.parameters())).hexdigest()
     opt=torch.optim.AdamW(h.parameters(),lr=3e-4,weight_decay=.004)
     def pred(k):
         with torch.no_grad():
@@ -92,6 +93,8 @@ def train(args):
     best=np.inf;wait=lrwait=reductions=0;lr=3e-4;history=[]
     for epoch in range(1,2001):
         order=rng.permutation(len(target))
+        if epoch==1:
+            first_order=hashlib.sha256(order.tobytes()).hexdigest()
         for j in range(0,len(order),256):
             i=order[j:j+256]
             opt.zero_grad(set_to_none=True)
@@ -116,8 +119,24 @@ def train(args):
     predictions={k:pred(k) for k in SPLITS}
     w=np.r_[h.weight.detach().numpy().ravel(),h.bias.detach().numpy()]
     np.savez(out/f"head_{tag}.npz",weight=w[:-1].reshape(1,-1),bias=w[-1:])
-    return (dict(run=tag,seed=seed,epoch=epoch,champion=champ,stop="patience" if wait>=80 else "cap",
+    return (dict(run=tag,seed=seed,shuffle=shuffle,initial_sha256=initial,first_order_sha256=first_order,
+                 epoch=epoch,champion=champ,stop="patience" if wait>=80 else "cap",
                  wait=wait,lr=lr,reductions=reductions,**{k:err(k) for k in SPLITS}),history,predictions,w)
+
+
+def verify_anchor(result,prior,cache):
+    row,hist,pred,w=result
+    with np.load(prior/"head_123.npz") as saved:
+        np.testing.assert_array_equal(w,np.r_[saved["weight"].ravel(),saved["bias"]])
+    curves=pd.read_csv(prior/"epochs.csv.gz",float_precision="round_trip",dtype={"run":str})
+    expected=curves[curves.run=="123"].drop(columns="run").reset_index(drop=True)
+    pd.testing.assert_frame_equal(pd.DataFrame(hist),expected,check_exact=True)
+    with np.load(cache) as data:
+        for k in SPLITS:
+            f=pd.read_csv(prior/f"pred_{k}.csv.gz",float_precision="round_trip")
+            np.testing.assert_array_equal(f.t_ns,data[k+"_t"])
+            np.testing.assert_array_equal(f.actual.to_numpy(dtype=np.float32),data[k+"_y"])
+            np.testing.assert_array_equal(pred[k],f["123"])
 
 
 def run(a):
@@ -126,35 +145,54 @@ def run(a):
     import matplotlib.pyplot as plt
     torch.set_num_threads(1)
     a.out.mkdir(parents=True,exist_ok=True)
+    prior=getattr(a,"order_control",None)
+    tags=RUNS if prior is None else ("20261123",*RUNS)
+    unique_tags=RUNS[:-1]
+    if prior is not None and a.out.resolve()==prior.resolve():
+        raise ValueError("cannot write into the control archive")
     with tempfile.TemporaryDirectory() as tmp:
         path=Path(tmp)/"cache.npz"
         meta=prepare(a,path)
+        def job(tag):
+            variable=int(tag.split("_")[0])
+            return tag,path,a.out,variable if prior is None else 123,20261123 if prior is None else variable
+        anchor=[]
+        if prior is not None:
+            previous=json.loads((prior/"audit.json").read_text())
+            for key,value in meta.items():
+                assert value==previous[key], key
+            anchor=[train(job(tags[0]))]
+            verify_anchor(anchor[0],prior,path)
+            meta["control_524_exact"]=True
         with ProcessPoolExecutor(max_workers=3,mp_context=multiprocessing.get_context("spawn")) as pool:
-            results=list(pool.map(train,[(s,path,a.out) for s in RUNS]))
+            results=anchor+list(pool.map(train,[job(s) for s in RUNS]))
         with np.load(path) as data:
             for k in SPLITS:
                 pd.DataFrame({"t_ns":data[k+"_t"],"actual":data[k+"_y"],
-                              **{s:p[k] for s,(_,_,p,_) in zip(RUNS,results)}}).to_csv(a.out/f"pred_{k}.csv.gz",index=False)
-    first,rep=results[3],results[-1]
+                              **{s:p[k] for s,(_,_,p,_) in zip(tags,results,strict=True)}}).to_csv(a.out/f"pred_{k}.csv.gz",index=False)
+    first,rep=results[tags.index("123")],results[-1]
     assert first[1]==rep[1] and np.array_equal(first[3],rep[3])
     assert all(np.array_equal(first[2][k],rep[2][k]) for k in SPLITS)
     frame=pd.DataFrame([row for row,*_ in results]);frame.to_csv(a.out/"runs.csv",index=False)
-    unique=frame.iloc[:-1]
+    unique=frame[frame.run.isin(unique_tags)]
+    if prior is not None:
+        assert frame.initial_sha256.nunique()==1 and frame.iloc[:-1].first_order_sha256.nunique()==len(tags)-1
+        assert first[0]["first_order_sha256"]==rep[0]["first_order_sha256"]
     meta["duplicate_exact"]=True
     for field in ["naive","baseline"]:
         meta["both_better_than_"+field]=int(np.logical_and.reduce(
             [unique[k]<meta["splits"][k][field] for k in SPLITS[1:]]).sum())
     pairs=[]
     for i,j in combinations(range(5),2):
-        p,q=results[i],results[j]
+        p,q=results[tags.index(unique_tags[i])],results[tags.index(unique_tags[j])]
         pairs.append(dict(a=RUNS[i],b=RUNS[j],weight_l2=float(np.linalg.norm(p[3]-q[3])),
                     **{k:float(abs(p[2][k]-q[2][k]).mean()) for k in SPLITS}))
     pd.DataFrame(pairs).to_csv(a.out/"pairs.csv",index=False)
-    curves=pd.concat([pd.DataFrame(hist).assign(run=s) for s,(_,hist,_,_) in zip(RUNS,results)])
+    curves=pd.concat([pd.DataFrame(hist).assign(run=s) for s,(_,hist,_,_) in zip(tags,results,strict=True)])
     curves.to_csv(a.out/"epochs.csv.gz",index=False)
     fig,axes=plt.subplots(1,2,figsize=(9,3.5))
     for ax,k in zip(axes,["train","monitor"]):
-        for s in RUNS[:-1]:
+        for s in unique_tags:
             g=curves[curves.run==s];ax.plot(g.epoch,g[k],label=s,lw=1)
         ax.set(xlabel="Epoch",ylabel="MAE H6",title=k);ax.legend(fontsize=7)
     fig.tight_layout();fig.savefig(a.out/"curves.png",dpi=130);plt.close(fig)
@@ -163,6 +201,7 @@ def run(a):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--order-control",type=lambda s:Path(s).resolve(),help="524 archive for the 525 fixed-initialization batch-order contrast")
     for k in ("src","data","jobs","models","export","out"):
         p.add_argument(k,type=lambda s:Path(s).resolve())
     run(p.parse_args())
