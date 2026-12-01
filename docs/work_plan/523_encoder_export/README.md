@@ -1,0 +1,18 @@
+# 523. Paridad de pesos al compactar las familias seleccionadas
+
+**USDJPY, receta 512.** La selección evaluó cuatro familias en un encoder de siete familias: ceros en los 48 canales retirados de 114. Construir después un encoder nuevo para los 66 canales conservados, incluso con la misma semilla 7, no implementa la misma función. El preparatorio original congelaba el encoder desde la inicialización y ajustaba la cabeza; su campeón (época 127 de 207) contiene la cabeza, no un banco de pesos aprendidos del encoder. Se verificaron los hashes de código preparatorio, datos, receta y campeón. En las 1.104 filas del monitor, el padre sin máscara reprodujo el MAE de referencia (0,10357969 CPU frente a 0,10357999 archivado).
+
+| Ventanas, H6 USDJPY | N | Persistencia | Padre enmascarado | Compacto nuevo | Pesos transferidos sin aporte constante | Export recargado completo |
+|---|---:|---:|---:|---:|---:|---:|
+| Monitor interno, 2019-H1 | 1.104 | 0,106176 | 0,102789 | 0,142522 | 0,103142 | 0,102789 |
+| Selección de familias, 2019-H2 | 1.080 | 0,109100 | 0,106077 | 0,148628 | 0,106690 | 0,106077 |
+
+MAE del incremento estacional a seis horas en unidades del precio cotizado, no puntos básicos de trading. Misma cabeza lineal, escala de embedding y normalización del target; no se reajustó ningún parámetro. H2 participó en la selección: no es un test nuevo.
+
+**Cómo se preserva la función.** Se copian por identidad de familia sus ramas TCN completas, los canales correspondientes de la fusión y su sesgo, la atención y el núcleo. Una rama con entrada cero puede emitir una secuencia no nula debido a sus sesgos y al padding causal. Se evalúa una vez por rama eliminada y se suma su proyección al buffer fijo *antes* de la activación de fusión, conservando también el offset anterior. No se requiere alimentar esas características, ni conocer precios futuros, ni añadir estado de posición. La máxima magnitud del offset fue 0,04677. En los dos cortes la diferencia máxima respecto al padre fue 4,18e-7 en la representación y 2,91e-8 en la predicción después de guardar y recargar. Omitir el offset llevó esa última diferencia hasta 0,00959.
+
+**Uso y límites.** El [estado del encoder compacto](encoder66.pt) pertenece a la receta con el hash de [result.json](result.json); es un state dict del encoder, no del actor ni de una cabeza económica. Cargar estrictamente en la arquitectura correspondiente con su buffer fijo; si el consumidor usa parámetros funcionales independientes, cargar también en el banco que realmente usa la inferencia y volver a probar paridad de salida. No combinar a ciegas con una cabeza económica entrenada sobre el compacto nuevo. La evidencia 512–522 sigue describiendo las representaciones efectivamente evaluadas. Este control identifica una causa concreta de pérdida de paridad, no una causa demostrada de todas las pérdidas o de falta de convergencia.
+
+**Decisión para fase 2:** antes de un refit o de evaluar otra máscara, exigir en las mismas ventanas paridad del encoder exportado y predicción con la cabeza fija contra el padre enmascarado (tolerancia absoluta 2e-6 aquí). Un modelo inicializado de nuevo puede ser un control separado, nunca un sustituto silencioso del campeón. El siguiente contraste informativo es comparar estabilidad entre semillas del **ajuste de la cabeza con entrada congelada idéntica**, no repetir la regla de ventas rechazada.
+
+**Reproducción en CPU:** `python -m tools.role523_export SRC509 BUNDLE/usdjpy.npz JOBS509 MODELS512 OUT`. Requiere el entorno de 512. Se usan solo los dos cortes archivados de 2019, sin recalibración, cálculo de P&L ni acceso a servicios de ejecución.

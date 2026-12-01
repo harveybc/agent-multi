@@ -148,6 +148,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **522, [archivo de decisiones independiente de la ejecución](522_decision_archive/README.md):** 31.828 señales para 7.957 orígenes, incluidos los cuatro scores ausentes del testigo de julio de 2021. Los 19.336 scores ya conocidos se reprodujeron; los precios faltantes y salidas tardías quedan en otro registro. Sin P&L nuevo ni reapertura del SELL H6.
 
+**523, [paridad del encoder de selección al compactar](523_encoder_export/README.md):** con cabeza fija, MAE 2019-H2 0,106077 en el padre enmascarado frente a 0,148628 inicializando de nuevo con la misma semilla; el export de 66 entradas recupera 0,106077. Pesos guardados y verificados en 2.184 ventanas. No sustituir en evaluaciones anteriores ni atribuir rentabilidad a esta corrección.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 
