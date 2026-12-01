@@ -1,0 +1,39 @@
+{
+  "splits": {
+    "fit": {
+      "n": 5504,
+      "baseline": 0.1699783519364982,
+      "naive": 0.17530761270674933,
+      "first_utc": "2016-07-14 14:00:00+00:00",
+      "last_utc": "2018-12-28 03:00:00+00:00",
+      "embedding_sha256": "20cc56a4fdfd9790a8a8f4a89dd06c8440d002cd4a01172da1def8b1402ddaf6"
+    },
+    "early_stop": {
+      "n": 1104,
+      "baseline": 0.1027894870805216,
+      "naive": 0.10617626288574789,
+      "first_utc": "2019-01-02 23:00:00+00:00",
+      "last_utc": "2019-06-28 03:00:00+00:00",
+      "embedding_sha256": "5d1536862df2af9ea0c0fd0524e65fb8559c761dcf48c571b387e142bb1ffd05"
+    },
+    "family_selection": {
+      "n": 1080,
+      "baseline": 0.10607695189715399,
+      "naive": 0.10910044800714752,
+      "first_utc": "2019-07-03 09:00:00+00:00",
+      "last_utc": "2019-12-27 03:00:00+00:00",
+      "embedding_sha256": "efb4f6ffdebe7342ec908d0e14ab27aa41b0f147353596fd4e8c4b5316af1a9e"
+    }
+  },
+  "encoder_sha256": "2266fc68ea7e6d155bc6506aebc0d400298413ecdfa7a2fc5d9c954355dbdae6",
+  "dataset_sha256": "a52d43b2821e227cd8a99461a2f12a8f49e64b64072e7db206a285753ed95ba9",
+  "target_mean": -0.00087420002091676,
+  "target_std": 0.24404585361480713,
+  "embedding_scale": 0.8371406234642995,
+  "torch": "2.13.0+cu130",
+  "numpy": "2.5.1",
+  "torch_threads": 1,
+  "duplicate_exact": true,
+  "both_better_than_naive": 5,
+  "both_better_than_baseline": 5
+}
