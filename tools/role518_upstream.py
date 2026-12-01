@@ -31,14 +31,11 @@ def pca(train,forward,width):
     return z@basis,((forward-mu)/sd)@basis,float(eig[-width:].sum()/eig.sum())
 
 
-def run(a):
+def score_blocks(a):
     fits,time,x,y,df,model,step,windows,ts=load_fit_archive(a)
     origins=pd.read_csv(a.report/"512_timing/forecasts.csv.gz")
-    monitor=pd.read_csv(a.report/"513_rank/opportunities.csv.gz")
-    ref=pd.read_csv(a.report/"514_fit_rank/fit_vs_forward.csv").set_index(["head","scope"])
     it=ts.get_indexer(time)
     assert (it>=0).all() and windows.shape[1:]==(13,66)
-    rows=[];scores=[]
     for k,r in fits.iterrows():
         start=pd.Timestamp(int(k[:4]),1 if k.endswith("H1") else 7,1,tz="UTC")
         use=time+pd.Timedelta(hours=6)<start
@@ -51,28 +48,51 @@ def run(a):
         assert (j>=0).all() and time[use].max()+pd.Timedelta(hours=6)<ts[j].min()
         emb=np.concatenate([step.embed(model,model.loss.actor_network_params,
             torch.from_numpy(windows[j[i:i+256]])).numpy() for i in range(0,len(j),256)]).astype(float)
-        m=monitor.query("block==@k").reset_index(drop=True)
-        idx=pd.Index(f.t).get_indexer(m.t)
-        assert (idx>=0).all()
         tr_last,tr_full=raw_views(windows[it[use]])
-        fw_last,fw_full=raw_views(windows[j[idx]])
+        fw_last,fw_full=raw_views(windows[j])
         tr_pca,fw_pca,retained=pca(tr_full,fw_full,emb.shape[1])
         ic=cell_index(df[use].reset_index(drop=True))
-        for arm,tr,fw in [("encoder",x[use],emb[idx]),("raw_full",tr_full,fw_full),
+        for arm,tr,fw in [("encoder",x[use],emb),("raw_full",tr_full,fw_full),
                           ("pca208",tr_pca,fw_pca),("last",tr_last,fw_last)]:
             pred,st=fit(tr,y[use],fw)
             in_fit=((tr-st["mean"])/st["sd"])@st["w"]+st["intercept"]
             train_gap=spread(ic,in_fit[:,1:2],y[use,1:2])[0]
-            g=m[["block","cluster","hour","t","net"]].assign(score=pred[:,1],arm=arm)
-            s=summarize(cells(g),g)
             if arm=="encoder":
                 np.testing.assert_allclose(in_fit,archived,atol=1e-8)
-                np.testing.assert_allclose(g.score,m.score,rtol=1e-8,atol=1e-8)
-                np.testing.assert_allclose([train_gap,s["delta"]],ref.loc[[(k,"fit"),(k,"forward")],"delta"],atol=1e-8)
-            rows.append(dict(head=k,arm=arm,width=tr.shape[1],rows_fit=len(tr),rows_monitor=len(fw),
-                retained_variance=retained if arm=="pca208" else np.nan,train_gap=train_gap,**s))
-            scores.append(g)
-        print(k,"matched",flush=True)
+            signals=f[["block","t"]].assign(arm=arm,score=pred[:,1])
+            yield signals, dict(head=k,arm=arm,width=tr.shape[1],rows_fit=len(tr),
+                retained_variance=retained if arm=="pca208" else np.nan,train_gap=train_gap)
+
+
+def run(a):
+    signals=[]; metadata=[]
+    for frame, info in score_blocks(a):
+        signals.append(frame); metadata.append(info)
+    archive=pd.concat(signals,ignore_index=True)
+    origins=pd.read_csv(a.report/"512_timing/forecasts.csv.gz",usecols=["block","t"])
+    expected=origins.loc[origins.block<="2023H1",["block","t"]].sort_values("t")
+    assert set(archive.arm)=={"encoder","raw_full","pca208","last"} and np.isfinite(archive.score).all()
+    for _,frame in archive.groupby("arm"):
+        pd.testing.assert_frame_equal(frame.sort_values("t")[["block","t"]].reset_index(drop=True),
+                                      expected.reset_index(drop=True))
+    a.out.mkdir(parents=True,exist_ok=True)
+    archive.to_csv(a.out/"signals.csv.gz",index=False)
+    if a.signals_only:
+        return
+    monitor=pd.read_csv(a.report/"513_rank/opportunities.csv.gz")
+    ref=pd.read_csv(a.report/"514_fit_rank/fit_vs_forward.csv").set_index(["head","scope"])
+    rows=[];scores=[]
+    for frame,info in zip(signals,metadata,strict=True):
+        k=info["head"];arm=info["arm"]
+        m=monitor.query("block==@k").reset_index(drop=True)
+        g=m[["block","cluster","hour","t","net"]].merge(frame,on=["block","t"],how="left",validate="one_to_one")
+        assert g.score.notna().all()
+        s=summarize(cells(g),g)
+        if arm=="encoder":
+            np.testing.assert_allclose(g.score,m.score,rtol=1e-8,atol=1e-8)
+            np.testing.assert_allclose([info["train_gap"],s["delta"]],ref.loc[[(k,"fit"),(k,"forward")],"delta"],atol=1e-8)
+        rows.append(dict(**info,rows_monitor=len(g),**s))
+        scores.append(g)
     a.out.mkdir(parents=True,exist_ok=True)
     by=pd.DataFrame(rows);opps=pd.concat(scores,ignore_index=True)
     control=cells(opps.query("arm=='encoder'"))
@@ -90,6 +110,7 @@ def run(a):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--signals-only",action="store_true")
     for name in ("src","jobs","bundle","cache","closures","report","models","out"):
         p.add_argument(name,type=lambda v:Path(v).resolve())
     run(p.parse_args())
