@@ -140,6 +140,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **518, [historial completo vs. encoder](518_upstream/README.md):** la ventana directa mejora +5,05 pb y PCA208 +5,77 pb frente al encoder en ranking real; ambos positivos en 6/7 semestres pero sus mejores ventas rinden −3,08 y −2,78 pb netos. Conservar como controles de representación, sin promoción.
 
+**519, [costes sobre los mismos extremos de 518](519_costs/README.md):** el encoder pierde ya en bruto (−1,82 pb). Ventana y PCA conservan +0,92 y +1,22 pb tras spread/conversión; la comisión simulada de 4 pb supera ambos márgenes. Los intervalos del bruto incluyen cero. Sin promoción.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 
