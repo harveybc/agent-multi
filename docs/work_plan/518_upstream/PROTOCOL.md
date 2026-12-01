@@ -1,0 +1,7 @@
+# 518. ¿Dónde se pierde el ranking real de USDJPY H6?
+
+Prueba diagnóstica, no despliegue. Siete cortes expansivos completos de 512, mismas 66 columnas elegidas antes de 2020, ventanas con 13 observaciones y stride 2, mismos objetivos BUY/SELL netos, ridge 0,01 estandarizado con TRAIN y mismas oportunidades. Solo datos reales. Sin 2023-H2 ni 2024.
+
+Control: salida de 208 valores del encoder congelado, con paridad contra 513 y 514. Primario: leer directamente la ventana completa aplanada (13×66=858). Controles explicativos: última observación sola (66); ventana completa reducida a 208 componentes principales (centrado, escalado y PCA calculados exclusivamente en el TRAIN correspondiente, sin usar etiquetas). El PCA iguala el ancho de la cabeza, no la clase de representaciones. Sin seleccionar regularización, características ni componente según los resultados.
+
+Métrica primaria fuera de muestra: cambio pareado en el diferencial SELL alto−bajo de 513 entre ventana completa y encoder; publicar IC descriptivo del 95 % por los mismos bloques temporales. Publicar diferencial absoluto, neto absoluto del grupo superior, concordancia, signos por semestre, y diferencial en ajuste. Solo considerar otra confirmación económica si la mejora pareada tiene límite inferior positivo, el diferencial absoluto fuera de muestra es positivo en el agregado y al menos cinco de siete semestres, y el grupo superior es neto positivo. Ni los controles secundarios ni el ranking retrospectivo pueden promoverse a estrategia por este resultado.
