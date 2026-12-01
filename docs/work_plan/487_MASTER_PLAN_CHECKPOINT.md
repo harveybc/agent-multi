@@ -144,6 +144,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **520, [sensibilidad USDJPY al contrato de ejecución](520_broker_cost/README.md):** con spread FXCM fijo y tarifa Core publicada (0,80 pb por ida y vuelta), ventana y PCA pasan a +0,12 y +0,42 pb; ambos intervalos incluyen cero. El puente no acredita costes efectivos USDJPY de la demo. Verificación de cuenta delegada en el documento para Retsu; no promover.
 
+**521, [replay de ventas cronológico](521_chrono/README.md):** un score ausente por elegibilidad dependiente de la salida impide puntuar el primario. Variante con margen horario fijado antes del P&L: 4.411 orígenes completos, PCA208 −0,83 pb/venta (310 ventas), ventana −0,14 (311); ninguno supera NOP o el percentil 95 del reloj. Cerrar esta regla; no promover.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 
