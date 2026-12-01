@@ -1,0 +1,7 @@
+# 525. Sensibilidad al orden de lotes con pesos iniciales idénticos
+
+Un único cambio respecto a la corrida 123 de 524: semilla de la permutación de TRAIN. Fijar inicialización torch 123, encoder/offset 523, 66 columnas, activaciones, etiquetas, escalas, lotes de 256, AdamW, scheduler con restauración, paciencia y monitor de 524. Mismas 5.504/1.104/1.080 ventanas; H2 no decide la parada ni la semilla. No tocar estrategia, floating, TP/SL ni producción.
+
+Primero reproducir el orden original 20261123 y contrastar con 524: pesos finales, trayectoria y predicciones completas por origen en los tres cortes deben coincidir exactamente. Después ejecutar cinco órdenes nuevos (7,31,71,123,251) y repetir el orden 123. Exigir una misma huella de parámetros iniciales y distintas huellas de permutación inicial para los órdenes distintos; réplica exacta del nuevo 123. Las cinco corridas nuevas, sin control ni réplica, forman el denominador.
+
+Informar MAE de cada campeón en los tres cortes, media, desviación muestral y rango, épocas mejor/final, parada, reducciones y LR realmente usado. Comparar contra persistencia y cabeza fija 523 y describir dispersión frente a inicializaciones de 524, sin atribuir toda la varianza a un solo factor ni elegir la mejor permutación. Mismo criterio que 524: solo llamar estable la ventaja sobre persistencia en estos cortes si 5/5 la superan en ambos y pasan los controles de identidad. Persistir pesos, predicciones, parámetros y curvas. No es validación económica ni un período nuevo.
