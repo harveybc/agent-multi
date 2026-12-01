@@ -154,6 +154,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **525, [orden de lotes con inicialización fija](525_batch_order/README.md):** 5/5 órdenes nuevos superan persistencia y cabeza 523 en ambos cortes; MAE H2 0,104756 ± 0,000213. Campeones en cinco épocas distintas (341–445), control 524 y réplica nueva exactos. Siguiente contraste: cabezas congeladas en un tramo posterior, no otro barrido de semillas.
 
+**526, [transferencia congelada a 2020-H1](526_frozen_forward/README.md):** 5/5 superan ambos controles en 1.080 orígenes USDJPY H6. MAE medio 0,145426 vs 0,154618 persistencia y 0,150020 cabeza 523. Preservadas 156 señales sin etiqueta H6. Siguiente control de fase 2: estabilidad pareada de la ablación en desarrollo, sin seleccionar con 2020-H1.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 
