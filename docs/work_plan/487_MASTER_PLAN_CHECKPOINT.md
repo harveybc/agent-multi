@@ -158,6 +158,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **527, [ablación pareada de technical.return_1](527_paired_ablation/README.md):** 5/5 empeoran sin el canal en selección 2019-H2 (+0,000028 MAE), 5/5 mejoran en monitor H1 (−0,000147); ambos IC semanales incluyen cero. Máscara vacía exacta. Mantener las 66 entradas; probar interacción con su log-retorno antes de interpretar redundancia.
 
+**528, [factorial retorno simple × log-retorno](528_return_pair/README.md):** en H2 quitar ambos da +0,00007957 MAE; interacción +0,00001026, ambos IC semanales incluyen cero. En H1 la retirada conjunta mejora la media. No se acredita sustitución estable; mantener la receta de 66 entradas.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 

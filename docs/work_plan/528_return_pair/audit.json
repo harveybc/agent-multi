@@ -1,0 +1,39 @@
+{
+  "splits": {
+    "early_stop": {
+      "n": 1104,
+      "weeks": 26,
+      "parity_527_exact": true,
+      "last_lag_corr": 0.9999876629583618,
+      "prediction_interaction_mean_abs": 0.000543138185451114,
+      "arm_mae": {
+        "B": 0.09997437678579707,
+        "R": 0.09982756733331964,
+        "L": 0.09989838507985851,
+        "RL": 0.09988293366299211
+      }
+    },
+    "family_selection": {
+      "n": 1080,
+      "weeks": 26,
+      "parity_527_exact": true,
+      "last_lag_corr": 0.9999992556705055,
+      "prediction_interaction_mean_abs": 6.499593955959988e-05,
+      "arm_mae": {
+        "B": 0.10475591321441738,
+        "R": 0.10478439466222127,
+        "L": 0.10479673386318208,
+        "RL": 0.10483547929036019
+      }
+    }
+  },
+  "heads_sha256": {
+    "7": "8844b4f360e48e4e6731bfeab79e8b6410cc1a1fa8addd76710d2dd8f2673ffa",
+    "31": "97f6667aeadc97b1eff9b1bee2994d141837b317d9a46d9d6c43e5f2eaa0e98a",
+    "71": "b682bca089d7d0a23ec2cabd956476545fa1b7a81830d2e0bbd88303cd929797",
+    "123": "df295e00934595873f405e13f231ac88c42d62b8ab6ebb94f578a9a287666433",
+    "251": "f7d05ea9e34247a50230f487c187a7fa1267cadc66962a2669fbfd949663c2f8"
+  },
+  "encoder_sha256": "2266fc68ea7e6d155bc6506aebc0d400298413ecdfa7a2fc5d9c954355dbdae6",
+  "dataset_sha256": "a52d43b2821e227cd8a99461a2f12a8f49e64b64072e7db206a285753ed95ba9"
+}
