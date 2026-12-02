@@ -160,6 +160,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **528, [factorial retorno simple × log-retorno](528_return_pair/README.md):** en H2 quitar ambos da +0,00007957 MAE; interacción +0,00001026, ambos IC semanales incluyen cero. En H1 la retirada conjunta mejora la media. No se acredita sustitución estable; mantener la receta de 66 entradas.
 
+**529, [reajuste emparejado 66 frente a 65](529_paired_refit/README.md):** retirada física del retorno simple con paridad exacta; diez cabezas entrenadas. El monitor favorece a 65 en 5/5, pero en H2 solo 2/5; delta MAE +0,000024158, intervalo semanal cruza cero. Conservar 66 y cerrar este contraste sin evaluar 2020.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 

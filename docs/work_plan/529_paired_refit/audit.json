@@ -1,0 +1,58 @@
+{
+  "parity": {
+    "fit": {
+      "embedding_max": 0.0,
+      "n": 5504
+    },
+    "early_stop": {
+      "embedding_max": 0.0,
+      "n": 1104,
+      "prediction_max_vs_527": 0.0
+    },
+    "family_selection": {
+      "embedding_max": 0.0,
+      "n": 1080,
+      "prediction_max_vs_527": 0.0
+    }
+  },
+  "encoder65": "baa26a998456f24943856d7d84831a9aa725fc70f6f8d68bef572da0f4d50cff",
+  "encoder66": "2266fc68ea7e6d155bc6506aebc0d400298413ecdfa7a2fc5d9c954355dbdae6",
+  "recipe65": "1fb60b4123b5f3fd9917be7d5cf390bf7d771f063aa4166e505078442b96012d",
+  "dataset": "a52d43b2821e227cd8a99461a2f12a8f49e64b64072e7db206a285753ed95ba9",
+  "target_mean": -0.00087420002091676,
+  "target_std": 0.24404585361480713,
+  "embedding_scale": 0.8371406234642995,
+  "control525_exact": true,
+  "checks": {
+    "fit": {
+      "weeks": 129,
+      "delta": -0.00014205968057252815,
+      "no_worse": 3,
+      "ci": [
+        -0.00023596348960958373,
+        -2.863005119852061e-05
+      ],
+      "exact_tie": false
+    },
+    "early_stop": {
+      "weeks": 26,
+      "delta": -0.00015649161493429034,
+      "no_worse": 5,
+      "ci": [
+        -0.0003014131488667223,
+        -3.2408696327589704e-05
+      ],
+      "exact_tie": false
+    },
+    "family_selection": {
+      "weeks": 26,
+      "delta": 2.4157894923778172e-05,
+      "no_worse": 2,
+      "ci": [
+        -9.282642937235151e-05,
+        0.00014642990056196422
+      ],
+      "exact_tie": false
+    }
+  }
+}

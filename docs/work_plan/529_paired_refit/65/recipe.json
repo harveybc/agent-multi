@@ -1,0 +1,1331 @@
+{
+  "schema": "expert_guided_consumer_recipe.v2",
+  "scientific_release": false,
+  "scope": "Synthetic seven-family recipe for one admitted pair. The trainer applies expanding z and does not use this scaler.",
+  "store": {
+    "file": "usdjpy_1h_seven_families",
+    "sha256": "aff092a68a7b6cabfeadc65e41f8375632968f7a72fb6e1ffc5795746b28338a",
+    "manifest_sha256": "07fe27b96df6a4230cebc6bf26b7e0e387c5f367c51bc040393314b30b6dcb40"
+  },
+  "list": {
+    "columns": [
+      "technical.log_return_1",
+      "technical.return_5",
+      "technical.log_return_5",
+      "technical.return_10",
+      "technical.log_return_10",
+      "technical.return_20",
+      "technical.log_return_20",
+      "technical.return_60",
+      "technical.log_return_60",
+      "technical.sma_10",
+      "technical.ema_10",
+      "technical.close_sma_ratio_10",
+      "technical.sma_20",
+      "technical.ema_20",
+      "technical.close_sma_ratio_20",
+      "technical.sma_50",
+      "technical.ema_50",
+      "technical.close_sma_ratio_50",
+      "technical.sma_100",
+      "technical.ema_100",
+      "technical.close_sma_ratio_100",
+      "technical.sma_200",
+      "technical.ema_200",
+      "technical.close_sma_ratio_200",
+      "technical.macd",
+      "technical.macd_signal",
+      "technical.macd_hist",
+      "technical.rsi_7",
+      "technical.rsi_14",
+      "technical.rsi_21",
+      "technical.stoch_k",
+      "technical.stoch_d",
+      "technical.williams_r_14",
+      "technical.cci_14",
+      "technical.roc_10",
+      "technical.roc_20",
+      "technical.roc_60",
+      "technical.mom_10",
+      "technical.mom_20",
+      "technical.bb_upper",
+      "technical.bb_middle",
+      "technical.bb_lower",
+      "technical.bb_pct_b",
+      "technical.bb_width",
+      "technical.atr_14",
+      "technical.natr_14",
+      "technical.hist_vol_10",
+      "technical.hist_vol_20",
+      "technical.hist_vol_60",
+      "technical.ema_cross_10_50",
+      "technical.ema_cross_20_100",
+      "technical.trend_slope_50",
+      "technical.trend_strength_50",
+      "emd.emd_imf_1",
+      "emd.emd_imf_2",
+      "emd.emd_imf_3",
+      "emd.emd_residue",
+      "fracdiff.fracdiff_d_0.4",
+      "fracdiff.fracdiff_d_0.6",
+      "fracdiff.fracdiff_d_0.8",
+      "hilbert.ht_amplitude",
+      "hilbert.ht_phase",
+      "hilbert.ht_inst_freq",
+      "hilbert.ht_phase_difference",
+      "hilbert.ht_amplitude_zscore_100"
+    ],
+    "n": 65,
+    "sha256": "19e99489398711d797ae3a7774a9218faa045d8fd2bd7c6f262ccb85f4c738c0",
+    "file": "columns-from-npz"
+  },
+  "tensor": {
+    "columns": [
+      {
+        "store_column": "technical.log_return_1",
+        "tensor_name": "technical.log_return_1",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.log_return_1",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.return_5",
+        "tensor_name": "technical.return_5",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.return_5",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.log_return_5",
+        "tensor_name": "technical.log_return_5",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.log_return_5",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.return_10",
+        "tensor_name": "technical.return_10",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.return_10",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.log_return_10",
+        "tensor_name": "technical.log_return_10",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.log_return_10",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.return_20",
+        "tensor_name": "technical.return_20",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.return_20",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.log_return_20",
+        "tensor_name": "technical.log_return_20",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.log_return_20",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.return_60",
+        "tensor_name": "technical.return_60",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.return_60",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.log_return_60",
+        "tensor_name": "technical.log_return_60",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.log_return_60",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.sma_10",
+        "tensor_name": "technical.sma_10",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.sma_10",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.ema_10",
+        "tensor_name": "technical.ema_10",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.ema_10",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.close_sma_ratio_10",
+        "tensor_name": "technical.close_sma_ratio_10",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.close_sma_ratio_10",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.sma_20",
+        "tensor_name": "technical.sma_20",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.sma_20",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.ema_20",
+        "tensor_name": "technical.ema_20",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.ema_20",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.close_sma_ratio_20",
+        "tensor_name": "technical.close_sma_ratio_20",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.close_sma_ratio_20",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.sma_50",
+        "tensor_name": "technical.sma_50",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.sma_50",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.ema_50",
+        "tensor_name": "technical.ema_50",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.ema_50",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.close_sma_ratio_50",
+        "tensor_name": "technical.close_sma_ratio_50",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.close_sma_ratio_50",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.sma_100",
+        "tensor_name": "technical.sma_100",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.sma_100",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.ema_100",
+        "tensor_name": "technical.ema_100",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.ema_100",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.close_sma_ratio_100",
+        "tensor_name": "technical.close_sma_ratio_100",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.close_sma_ratio_100",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.sma_200",
+        "tensor_name": "technical.sma_200",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.sma_200",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.ema_200",
+        "tensor_name": "technical.ema_200",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.ema_200",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.close_sma_ratio_200",
+        "tensor_name": "technical.close_sma_ratio_200",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.close_sma_ratio_200",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.macd",
+        "tensor_name": "technical.macd",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.macd",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.macd_signal",
+        "tensor_name": "technical.macd_signal",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.macd_signal",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.macd_hist",
+        "tensor_name": "technical.macd_hist",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.macd_hist",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.rsi_7",
+        "tensor_name": "technical.rsi_7",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.rsi_7",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.rsi_14",
+        "tensor_name": "technical.rsi_14",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.rsi_14",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.rsi_21",
+        "tensor_name": "technical.rsi_21",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.rsi_21",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.stoch_k",
+        "tensor_name": "technical.stoch_k",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.stoch_k",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.stoch_d",
+        "tensor_name": "technical.stoch_d",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.stoch_d",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.williams_r_14",
+        "tensor_name": "technical.williams_r_14",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.williams_r_14",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.cci_14",
+        "tensor_name": "technical.cci_14",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.cci_14",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.roc_10",
+        "tensor_name": "technical.roc_10",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.roc_10",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.roc_20",
+        "tensor_name": "technical.roc_20",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.roc_20",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.roc_60",
+        "tensor_name": "technical.roc_60",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.roc_60",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.mom_10",
+        "tensor_name": "technical.mom_10",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.mom_10",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.mom_20",
+        "tensor_name": "technical.mom_20",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.mom_20",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.bb_upper",
+        "tensor_name": "technical.bb_upper",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.bb_upper",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.bb_middle",
+        "tensor_name": "technical.bb_middle",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.bb_middle",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.bb_lower",
+        "tensor_name": "technical.bb_lower",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.bb_lower",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.bb_pct_b",
+        "tensor_name": "technical.bb_pct_b",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.bb_pct_b",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.bb_width",
+        "tensor_name": "technical.bb_width",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.bb_width",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.atr_14",
+        "tensor_name": "technical.atr_14",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.atr_14",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.natr_14",
+        "tensor_name": "technical.natr_14",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.natr_14",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.hist_vol_10",
+        "tensor_name": "technical.hist_vol_10",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.hist_vol_10",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.hist_vol_20",
+        "tensor_name": "technical.hist_vol_20",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.hist_vol_20",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.hist_vol_60",
+        "tensor_name": "technical.hist_vol_60",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.hist_vol_60",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.ema_cross_10_50",
+        "tensor_name": "technical.ema_cross_10_50",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.ema_cross_10_50",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.ema_cross_20_100",
+        "tensor_name": "technical.ema_cross_20_100",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.ema_cross_20_100",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.trend_slope_50",
+        "tensor_name": "technical.trend_slope_50",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.trend_slope_50",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "technical.trend_strength_50",
+        "tensor_name": "technical.trend_strength_50",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "technical.trend_strength_50",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "emd.emd_imf_1",
+        "tensor_name": "emd.emd_imf_1",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "emd.emd_imf_1",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "emd.emd_imf_2",
+        "tensor_name": "emd.emd_imf_2",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "emd.emd_imf_2",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "emd.emd_imf_3",
+        "tensor_name": "emd.emd_imf_3",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "emd.emd_imf_3",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "emd.emd_residue",
+        "tensor_name": "emd.emd_residue",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "emd.emd_residue",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "fracdiff.fracdiff_d_0.4",
+        "tensor_name": "fracdiff.fracdiff_d_0.4",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "fracdiff.fracdiff_d_0.4",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "fracdiff.fracdiff_d_0.6",
+        "tensor_name": "fracdiff.fracdiff_d_0.6",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "fracdiff.fracdiff_d_0.6",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "fracdiff.fracdiff_d_0.8",
+        "tensor_name": "fracdiff.fracdiff_d_0.8",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "fracdiff.fracdiff_d_0.8",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "hilbert.ht_amplitude",
+        "tensor_name": "hilbert.ht_amplitude",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "hilbert.ht_amplitude",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "hilbert.ht_phase",
+        "tensor_name": "hilbert.ht_phase",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "hilbert.ht_phase",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "hilbert.ht_inst_freq",
+        "tensor_name": "hilbert.ht_inst_freq",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "hilbert.ht_inst_freq",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "hilbert.ht_phase_difference",
+        "tensor_name": "hilbert.ht_phase_difference",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "hilbert.ht_phase_difference",
+          "suffix": null
+        }
+      },
+      {
+        "store_column": "hilbert.ht_amplitude_zscore_100",
+        "tensor_name": "hilbert.ht_amplitude_zscore_100",
+        "consumer_ops": [],
+        "then": "identity scaler; the trainer applies expanding z",
+        "upstream": {
+          "applied_in_store": false,
+          "decision": "NONE",
+          "store_column": "hilbert.ht_amplitude_zscore_100",
+          "suffix": null
+        }
+      }
+    ],
+    "window": {
+      "observations": 13,
+      "stride_rows": 2,
+      "includes_current_completed_bar": true,
+      "slot_offsets_rows": [
+        -24,
+        -22,
+        -20,
+        -18,
+        -16,
+        -14,
+        -12,
+        -10,
+        -8,
+        -6,
+        -4,
+        -2,
+        0
+      ]
+    }
+  },
+  "scaler": {
+    "policy": "fixed_train",
+    "features": [
+      "technical.log_return_1",
+      "technical.return_5",
+      "technical.log_return_5",
+      "technical.return_10",
+      "technical.log_return_10",
+      "technical.return_20",
+      "technical.log_return_20",
+      "technical.return_60",
+      "technical.log_return_60",
+      "technical.sma_10",
+      "technical.ema_10",
+      "technical.close_sma_ratio_10",
+      "technical.sma_20",
+      "technical.ema_20",
+      "technical.close_sma_ratio_20",
+      "technical.sma_50",
+      "technical.ema_50",
+      "technical.close_sma_ratio_50",
+      "technical.sma_100",
+      "technical.ema_100",
+      "technical.close_sma_ratio_100",
+      "technical.sma_200",
+      "technical.ema_200",
+      "technical.close_sma_ratio_200",
+      "technical.macd",
+      "technical.macd_signal",
+      "technical.macd_hist",
+      "technical.rsi_7",
+      "technical.rsi_14",
+      "technical.rsi_21",
+      "technical.stoch_k",
+      "technical.stoch_d",
+      "technical.williams_r_14",
+      "technical.cci_14",
+      "technical.roc_10",
+      "technical.roc_20",
+      "technical.roc_60",
+      "technical.mom_10",
+      "technical.mom_20",
+      "technical.bb_upper",
+      "technical.bb_middle",
+      "technical.bb_lower",
+      "technical.bb_pct_b",
+      "technical.bb_width",
+      "technical.atr_14",
+      "technical.natr_14",
+      "technical.hist_vol_10",
+      "technical.hist_vol_20",
+      "technical.hist_vol_60",
+      "technical.ema_cross_10_50",
+      "technical.ema_cross_20_100",
+      "technical.trend_slope_50",
+      "technical.trend_strength_50",
+      "emd.emd_imf_1",
+      "emd.emd_imf_2",
+      "emd.emd_imf_3",
+      "emd.emd_residue",
+      "fracdiff.fracdiff_d_0.4",
+      "fracdiff.fracdiff_d_0.6",
+      "fracdiff.fracdiff_d_0.8",
+      "hilbert.ht_amplitude",
+      "hilbert.ht_phase",
+      "hilbert.ht_inst_freq",
+      "hilbert.ht_phase_difference",
+      "hilbert.ht_amplitude_zscore_100"
+    ],
+    "mean": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "std": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ddof": 0,
+    "constant_columns": [],
+    "fit_period": [
+      "2016-01-01",
+      "2023-07-01"
+    ],
+    "derivation": {
+      "parent_scaler_sha256": "b72dac982735da37efc6e45c3d1a52c6297832e92751b6926004ceeba75dac20",
+      "fit": "projected_without_refit"
+    }
+  },
+  "representation": {
+    "resolved": {
+      "names": [
+        "technical",
+        "emd",
+        "fracdiff",
+        "hilbert"
+      ],
+      "indices": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        [
+          53,
+          54,
+          55,
+          56
+        ],
+        [
+          57,
+          58,
+          59
+        ],
+        [
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      ],
+      "units": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "kinds": [
+        "conv",
+        "conv",
+        "conv",
+        "conv"
+      ]
+    },
+    "groups": {
+      "name": "structural_subset",
+      "groups": {
+        "technical": [
+          "technical.log_return_1",
+          "technical.return_5",
+          "technical.log_return_5",
+          "technical.return_10",
+          "technical.log_return_10",
+          "technical.return_20",
+          "technical.log_return_20",
+          "technical.return_60",
+          "technical.log_return_60",
+          "technical.sma_10",
+          "technical.ema_10",
+          "technical.close_sma_ratio_10",
+          "technical.sma_20",
+          "technical.ema_20",
+          "technical.close_sma_ratio_20",
+          "technical.sma_50",
+          "technical.ema_50",
+          "technical.close_sma_ratio_50",
+          "technical.sma_100",
+          "technical.ema_100",
+          "technical.close_sma_ratio_100",
+          "technical.sma_200",
+          "technical.ema_200",
+          "technical.close_sma_ratio_200",
+          "technical.macd",
+          "technical.macd_signal",
+          "technical.macd_hist",
+          "technical.rsi_7",
+          "technical.rsi_14",
+          "technical.rsi_21",
+          "technical.stoch_k",
+          "technical.stoch_d",
+          "technical.williams_r_14",
+          "technical.cci_14",
+          "technical.roc_10",
+          "technical.roc_20",
+          "technical.roc_60",
+          "technical.mom_10",
+          "technical.mom_20",
+          "technical.bb_upper",
+          "technical.bb_middle",
+          "technical.bb_lower",
+          "technical.bb_pct_b",
+          "technical.bb_width",
+          "technical.atr_14",
+          "technical.natr_14",
+          "technical.hist_vol_10",
+          "technical.hist_vol_20",
+          "technical.hist_vol_60",
+          "technical.ema_cross_10_50",
+          "technical.ema_cross_20_100",
+          "technical.trend_slope_50",
+          "technical.trend_strength_50"
+        ],
+        "emd": [
+          "emd.emd_imf_1",
+          "emd.emd_imf_2",
+          "emd.emd_imf_3",
+          "emd.emd_residue"
+        ],
+        "fracdiff": [
+          "fracdiff.fracdiff_d_0.4",
+          "fracdiff.fracdiff_d_0.6",
+          "fracdiff.fracdiff_d_0.8"
+        ],
+        "hilbert": [
+          "hilbert.ht_amplitude",
+          "hilbert.ht_phase",
+          "hilbert.ht_inst_freq",
+          "hilbert.ht_phase_difference",
+          "hilbert.ht_amplitude_zscore_100"
+        ]
+      },
+      "units": {
+        "technical": 2,
+        "emd": 2,
+        "fracdiff": 2,
+        "hilbert": 2
+      },
+      "kinds": {
+        "technical": "conv",
+        "emd": "conv",
+        "fracdiff": "conv",
+        "hilbert": "conv"
+      }
+    }
+  },
+  "regularization": {
+    "dropout": 0.0,
+    "wd": 0.004,
+    "source": "option3 actor dropout 0"
+  },
+  "split": {
+    "periods": {
+      "TRAIN": [
+        "2016-01-01",
+        "2023-07-01"
+      ],
+      "VALIDATION": [
+        "2023-07-01",
+        "2024-01-01"
+      ]
+    },
+    "test_closed_from": "2025-01-01",
+    "status": "option3_inner_cuts",
+    "support_status": "seven_shared_families"
+  },
+  "business": {
+    "agent_state": "none: no agent feedback in the observation"
+  },
+  "labels": {
+    "expert_used": false,
+    "inherited_metadata_not_consumed": true,
+    "mode": "none"
+  },
+  "provenance": {
+    "parent_recipe_identity": "recipe_fe55dbf89706df74",
+    "derivation": "structural_subset; paired full-parent support; fresh policy required"
+  },
+  "identity_covers": [
+    "store",
+    "list",
+    "tensor",
+    "scaler",
+    "representation",
+    "regularization",
+    "split",
+    "business",
+    "labels"
+  ],
+  "identity": "recipe_5e29e6f08795b7b7"
+}
