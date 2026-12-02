@@ -36,7 +36,7 @@ def intervals(g):
                   lo=float(ci[0,j]),hi=float(ci[1,j])) for j,key in enumerate(["vs_naive","vs_old"])})
 
 
-def run(a):
+def load_frozen(a):
     sys.path.insert(0,str(a.src))
     import train_phase2_step3 as step
     audit=json.loads((a.prior/"audit.json").read_text())
@@ -64,6 +64,11 @@ def run(a):
         hashes[k]=sha(p)
         with np.load(p) as w:
             heads[k].load_state_dict({n:torch.from_numpy(w[n]) for n in ("weight","bias")})
+    return model,enc,sd,heads,audit,mask,export,hashes
+
+
+def run(a):
+    model,enc,sd,heads,audit,mask,export,hashes=load_frozen(a)
     parity={}
     a.out.mkdir(parents=True,exist_ok=True)
     with np.load(a.data) as data, model.loss.actor_network_params.to_module(model.actor), torch.inference_mode():
