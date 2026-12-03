@@ -1,0 +1,11 @@
+arm,sample,seed,buy,sell,nop
+economic,monitor,7,107,750,547
+economic,monitor,31,120,723,561
+economic,monitor,71,130,714,560
+economic,monitor,123,121,715,568
+economic,monitor,251,136,696,572
+economic,clock09,7,11,52,40
+economic,clock09,31,11,51,41
+economic,clock09,71,11,48,44
+economic,clock09,123,11,48,44
+economic,clock09,251,11,48,44

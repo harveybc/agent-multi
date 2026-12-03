@@ -69,12 +69,12 @@ def side(p):
     return np.select([(a>0)&(a>b),(b>0)&(b>a)],[1,-1],default=0)
 
 
-def fit_pair(args, *, arms=ARMS, out=OUT):
+def fit_pair(args, *, arms=ARMS, out=OUT, init_seed=None, order_seed=None, trace=False):
     seed,z,y,n,m,zpost = args
     torch.set_num_threads(1)
     torch.use_deterministic_algorithms(True)
     z = torch.from_numpy(z)
-    torch.manual_seed(seed)
+    torch.manual_seed(seed if init_seed is None else init_seed)
     init = torch.randn(1,208)*.05
     curves,records,forecasts = [],[],{}
     for k in arms:
@@ -86,10 +86,15 @@ def fit_pair(args, *, arms=ARMS, out=OUT):
         with torch.no_grad():
             head.weight.copy_(torch.cat([init,-init]));head.bias.zero_()
         opt = torch.optim.AdamW(head.parameters(),lr=3e-4,weight_decay=.004)
-        rng = np.random.default_rng(seed)
+        rng = np.random.default_rng(seed if order_seed is None else order_seed)
+        if trace:
+            initial_sha=hashlib.sha256(b"".join(p.detach().numpy().tobytes() for p in head.parameters())).hexdigest()
+            orders=[]
         best,lr,wait,lwait,reductions = np.inf,3e-4,0,0,0
         for ep in range(1,2001):
             order = rng.permutation(n)
+            if trace:
+                orders.append(hashlib.sha256(order.tobytes()).hexdigest())
             for i in range(0,n,256):
                 ix = order[i:i+256]
                 opt.zero_grad(set_to_none=True)
@@ -113,6 +118,8 @@ def fit_pair(args, *, arms=ARMS, out=OUT):
             if wait>=80: break
         head.load_state_dict(state)
         fname = out/f"head_{seed}_{k}.npz"
+        if trace:
+            (out/f"trace_{seed}_{k}.json").write_text(json.dumps(dict(initial_sha=initial_sha,orders=orders))+"\n")
         np.savez(fname,w=state["weight"].numpy(),b=state["bias"].numpy(),mu=mu,sd=sd)
         with torch.no_grad():
             assert float((head(z[n:])-target[n:]).abs().mean())==best

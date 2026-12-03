@@ -89,3 +89,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Estabilidad de 539 en validación:** [540](540_vote_geometry/README.md) encontró 750/1.404 ventanas con BUY y SELL económicos simultáneos y 220 con desacuerdo exclusivamente de umbral. No cambiar la unanimidad; separar variación de encoder y ajuste de cabeza antes de cambiar la estrategia.
 
 **Encoder común:** [541](541_shared_encoder/README.md) reprodujo la cabeza 7 y ajustó las cinco sobre los mismos embeddings. Aún hubo 718/1.404 ventanas con votos activos opuestos (−2,28 puntos frente a 540; IC incluye cero). Siguiente aislamiento: inicialización vs orden de lotes de la cabeza, sin reabrir la política.
+
+**Inicialización frente a lotes:** [542](542_init_order/README.md) aisló 683/1.404 conflictos al cambiar solo el inicio y 0/1.404 al cambiar solo los lotes con inicio 7 (delta +48,65 puntos). Las dos réplicas 7/7 reprodujeron 541. Priorizar arranque de la cabeza; no inferir rentabilidad de votos estables.
