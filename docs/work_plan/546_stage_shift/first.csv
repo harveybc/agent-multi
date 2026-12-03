@@ -1,0 +1,14 @@
+reference_end,year,population,first_hit,count,n
+2020,2021,all,none,949,1420
+2020,2021,all,input,434,1420
+2020,2021,all,extractor,27,1420
+2020,2021,all,fusion,9,1420
+2020,2021,all,core.2,1,1420
+2020,2021,final_raw_out,input,37,38
+2020,2021,final_raw_out,core.2,1,38
+2020,2022,all,input,1404,1404
+2020,2022,final_raw_out,input,1022,1022
+2021,2022,all,input,1378,1404
+2021,2022,all,none,26,1404
+2021,2022,final_raw_out,input,1000,1000
+2021,2022,final_545_pc_out,input,1063,1063
