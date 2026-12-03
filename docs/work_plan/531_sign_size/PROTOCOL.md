@@ -1,0 +1,7 @@
+# 531. Separar dirección y magnitud sin tocar pesos
+
+Usar predicciones archivadas 529 (65 y 66 en 2019) y 526/530 (solo 66 en 2020), todas las filas evaluables y las cinco cabezas con pesos iguales en la media de pérdidas. Sin nuevos pronósticos, tuning, P&L ni elección del mes. En 2019 separar delta 65 menos 66 en (i) diferencia de magnitudes absolutas y (ii) penalización adicional por signo opuesto, 2 min(|y|,|p|). Desglosar (i) en exceso y defecto. Los ceros no son signos opuestos.
+
+Control primario de magnitud: sign(p) por la mediana de |y| en las 5.504 filas de ajuste de 529. Segundo control: la mejor magnitud constante no negativa bajo MAE para los signos de esa cabeza en TRAIN, max(0, mediana(y sign(p))) entre p no cero. Las dos referencias usan exclusivamente TRAIN; sin signo, el pronóstico sigue en cero. Comparar con p continuo y persistencia cero por semestre y mes. No usar el resultado para ajustar constantes.
+
+Para contrastes semestrales usar diferencias de pérdida por origen (media de las cinco cabezas), IC descriptivo 95 % por remuestreo de semanas UTC de lunes a domingo, ponderando por filas, 10.000 réplicas con semilla 531. Medir 65 menos 66 solo en 2019, fijo menos continuo por brazo (positivo favorece continuo). Registrar signos acertados entre pares no nulos; esto es dirección del incremento estacional, no de una operación. Verificar identidad de pérdidas por fila, MAE contra archivos previos, ventanas, maduración y separación cronológica de TRAIN.
