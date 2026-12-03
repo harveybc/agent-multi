@@ -67,7 +67,7 @@ def load_frozen(a):
     return model,enc,sd,heads,audit,mask,export,hashes
 
 
-def run(a):
+def run(a, start=START, stop=STOP):
     model,enc,sd,heads,audit,mask,export,hashes=load_frozen(a)
     parity={}
     a.out.mkdir(parents=True,exist_ok=True)
@@ -88,17 +88,17 @@ def run(a):
             ref=pd.read_csv(a.prior/f"pred_{split}.csv.gz",float_precision="round_trip")
             pos=np.searchsorted(ts,ref.t_ns)
             np.testing.assert_array_equal(ts[pos],ref.t_ns)
-            assert (ts[pos]+H6<START).all()
+            assert (ts[pos]+H6<start).all()
             estimates=forecast(pos)
             delta=(estimates[list(HEADS)]-ref[list(HEADS)]).abs().to_numpy()
             np.testing.assert_allclose(delta,0,atol=2e-7,rtol=0)
             parity[split]=dict(origins=len(pos),max_abs=float(delta.max()))
-        in_period=(ts>=START)&(ts<STOP)
+        in_period=(ts>=start)&(ts<stop)
         pos=np.flatnonzero(in_period & data["input_ok"])
         f=forecast(pos)
         f.to_csv(a.out/"signals.csv.gz",index=False)
         actual=data["y"][pos].reshape(-1).astype(float)
-        mature=ts[pos]+H6<STOP
+        mature=ts[pos]+H6<stop
         ok=data["valid"][pos] & mature & np.isfinite(actual)
         g=f[ok].assign(actual=actual[ok]).copy()
         coverage=dict(rows_in_period=int(in_period.sum()),input_ok=len(f),scored=len(g),
@@ -124,4 +124,9 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("src","data","jobs","models","export","prior","out"):
         p.add_argument(k,type=lambda s:Path(s).resolve())
-    run(p.parse_args())
+    p.add_argument("--semester",choices=["2020-H1","2020-H2"],default="2020-H1")
+    a=p.parse_args()
+    if a.semester=="2020-H2":
+        run(a,STOP,pd.Timestamp("2021-01-01",tz="UTC").value)
+    else:
+        run(a)
