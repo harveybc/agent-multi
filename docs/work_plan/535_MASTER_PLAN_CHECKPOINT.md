@@ -79,3 +79,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Lectura del orden:** comenzar por 1 en CPU. No se necesita GPU para probar los dos cruces recíprocos porque ya existen ambas predicciones. La selección de entradas para pronóstico, la demostración de rentabilidad de una regla y la puesta en demo son decisiones diferentes; el éxito en una no libera automáticamente la siguiente.
 
 **Actualización posterior al corte:** tareas 1 y 2 ejecutadas en [536](536_sign_magnitude_cross/README.md). El híbrido signo completo/magnitud fija pasó exploración en 2021-S1, pero no confirmó ventaja sobre ambos originales en 2021-S2. No se promueve ni se repite en otro semestre para buscar una victoria. La tarea 3 sigue delegada; la siguiente decisión propia es definir la hipótesis distinta y los controles de la tarea 4.
+
+**Tarea 4, primer contraste:** [537](537_consensus_open/README.md) examinó aperturas por unanimidad BUY/SELL en 2022. No superó el reloj de exposición equivalente ni tuvo neto positivo en ambos semestres; regla cerrada. No se libera floating, DEAP ni demo por este resultado.
