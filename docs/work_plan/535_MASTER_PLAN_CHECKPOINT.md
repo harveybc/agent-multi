@@ -81,3 +81,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Actualización posterior al corte:** tareas 1 y 2 ejecutadas en [536](536_sign_magnitude_cross/README.md). El híbrido signo completo/magnitud fija pasó exploración en 2021-S1, pero no confirmó ventaja sobre ambos originales en 2021-S2. No se promueve ni se repite en otro semestre para buscar una victoria. La tarea 3 sigue delegada; la siguiente decisión propia es definir la hipótesis distinta y los controles de la tarea 4.
 
 **Tarea 4, primer contraste:** [537](537_consensus_open/README.md) examinó aperturas por unanimidad BUY/SELL en 2022. No superó el reloj de exposición equivalente ni tuvo neto positivo en ambos semestres; regla cerrada. No se libera floating, DEAP ni demo por este resultado.
+
+**Atribución de la misma regla:** [538](538_direction_bridge/README.md) separó signo estacional, dirección del precio, spread y comisión en las mismas 58 aperturas. Solo 25 aciertos de precio antes de costes (control de lado: mediana 29); los costes redujeron los ganadores a 23. No se reabre 537.
