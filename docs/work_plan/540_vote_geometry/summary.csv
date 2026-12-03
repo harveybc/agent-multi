@@ -1,0 +1,5 @@
+arm,sample,n,all_active,all_nop,opposed,active_nop,threshold_only,hidden_pref_split,opposed_gt_fee,threshold_beyond_fee
+season,monitor,1404,695,0,709,0,0,0,,
+season,clock09,103,50,0,53,0,0,0,,
+economic,monitor,1404,69,29,750,556,220,336,520.0,97.0
+economic,clock09,103,8,1,49,45,12,33,30.0,6.0

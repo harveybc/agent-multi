@@ -85,3 +85,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Atribución de la misma regla:** [538](538_direction_bridge/README.md) separó signo estacional, dirección del precio, spread y comisión en las mismas 58 aperturas. Solo 25 aciertos de precio antes de costes (control de lado: mediana 29); los costes redujeron los ganadores a 23. No se reabre 537.
 
 **Contraste de objetivo 539:** [dos cabezas sobre el mismo encoder](539_target_pair/README.md), cinco pares y cuatro años de ajuste. En los 58 horarios de 2023 con ventana válida: económica +45,18 USD (3 órdenes), estacional −199,59 (32); IC semanal del delta incluye cero. No califica para demo ni para desbloquear selección económica.
+
+**Estabilidad de 539 en validación:** [540](540_vote_geometry/README.md) encontró 750/1.404 ventanas con BUY y SELL económicos simultáneos y 220 con desacuerdo exclusivamente de umbral. No cambiar la unanimidad; separar variación de encoder y ajuste de cabeza antes de cambiar la estrategia.
