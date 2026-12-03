@@ -69,7 +69,8 @@ def side(p):
     return np.select([(a>0)&(a>b),(b>0)&(b>a)],[1,-1],default=0)
 
 
-def fit_pair(args, *, arms=ARMS, out=OUT, init_seed=None, order_seed=None, trace=False):
+def fit_pair(args, *, arms=ARMS, out=OUT, init_seed=None, order_seed=None, trace=False,
+             zero_init=False, observe=None):
     seed,z,y,n,m,zpost = args
     torch.set_num_threads(1)
     torch.use_deterministic_algorithms(True)
@@ -84,7 +85,13 @@ def fit_pair(args, *, arms=ARMS, out=OUT, init_seed=None, order_seed=None, trace
         target = torch.tensor((labels-mu)/sd,dtype=torch.float32)
         head = torch.nn.Linear(208,2)
         with torch.no_grad():
-            head.weight.copy_(torch.cat([init,-init]));head.bias.zero_()
+            if zero_init:
+                head.weight.zero_()
+            else:
+                head.weight.copy_(torch.cat([init,-init]))
+            head.bias.zero_()
+            if observe is not None:
+                observe(0,head(z[n:]).numpy().astype(float)*sd+mu)
         opt = torch.optim.AdamW(head.parameters(),lr=3e-4,weight_decay=.004)
         rng = np.random.default_rng(seed if order_seed is None else order_seed)
         if trace:
@@ -103,6 +110,8 @@ def fit_pair(args, *, arms=ARMS, out=OUT, init_seed=None, order_seed=None, trace
             with torch.no_grad():
                 e = (head(z)-target).abs()
                 tr,val = float(e[:n].mean()),float(e[n:n+m].mean())
+                if observe is not None:
+                    observe(ep,head(z[n:]).numpy().astype(float)*sd+mu)
             used = lr
             if val<best-1e-8:
                 best,champ,wait,lwait = val,ep,0,0

@@ -1,0 +1,20 @@
+# 543. El inicio neutro estabiliza las decisiones, pero no supera al margen medio de TRAIN
+
+[Protocolo anterior al ajuste](PROTOCOL.md), `aee11b8a`. USDJPY H6, encoder 7 congelado y las mismas 66 entradas (13 observaciones, stride 2, 208 activaciones). Cinco parejas con idénticas permutaciones de lotes; la única intervención es iniciar los pesos de la cabeza económica en cero en vez de valores aleatorios antisimétricos. Sesgos cero en ambos brazos. Misma muestra: 5.600 orígenes TRAIN de 2018–21 y 1.404 de monitor 2022. Las cinco réplicas aleatorias reprodujeron exactamente pesos, escalas e historial de 541. Se guardaron predicciones de época cero y campeón, actividad y movimiento de márgenes en cada época. Cero no participó en la elección del campeón.
+
+| Validación 2022 | MAE normalizado | Ventanas con votos BUY y SELL | Aperturas unánimes BUY / SELL |
+|---|---:|---:|---:|
+| Media de TRAIN / época cero neutra | 1,37634195 | 0 | 0 / 0 |
+| Mediana de TRAIN por salida | 1,37645361 | No aplica | No aplica |
+| Campeones aleatorios | 1,38996645 | 718 | 0 / 52 |
+| Campeones neutros | 1,37634217 | 0 | 0 / 163 |
+
+**MAE menor es mejor.** Se promedian pérdidas, no pronósticos, por fecha y semilla. Delta neutro menos aleatorio −0,0136243 (IC semanal pareado 95 % [−0,0213530; −0,0066833]); neutro menos media +0,00000022 [−0,0042644; +0,0040279]; neutro menos mediana −0,0001114 [−0,0042132; +0,0037312]. En TRAIN, MAE de la media 0,711200 y promedio de los campeones neutros 0,710356. Esto no establece equivalencia formal: no hay mejora demostrada sobre las constantes en el monitor. Monitor usado para elegir campeones; no es test independiente. Sin simulación de cuenta ni evaluación de 2023.
+
+**Qué se aprendió desde la época cero.** Los márgenes medios de TRAIN fueron −1,28853 pb para BUY y −0,87616 para SELL: antes de la primera actualización todos los votos neutros eran NOP. Al restaurar el campeón, cada cabeza neutral cambió entre 256 y 428 de sus 1.404 decisiones. El desplazamiento absoluto medio por semilla fue 0,63–0,86 pb en BUY y 0,54–0,86 pb en SELL. Hubo 163 ventas unánimes, 944 NOP unánimes y 297 ventanas con orden y abstención mezcladas, pero ninguna compra unánime. A las 09 UTC hubo 13 aperturas unánimes en 103 ventanas. Por tanto las salidas **no** se quedaron constantes, aunque no mejoraron el MAE sobre la constante. El inicio aleatorio ya presentaba 908 conflictos antes de entrenar, y retuvo 718 al restaurar sus campeones. El control con *un mismo* inicio aleatorio de 542 también dio 0 conflictos, pero 801 aperturas unánimes: la estabilidad de lado no es una propiedad exclusiva del cero.
+
+**Entrenamiento.** AdamW, L1, lote 256, LR inicial 3e−4, decay 0,004, máximo 2.000 épocas. Parada con espera 80 desde época 100; ReduceLR desde época 20, paciencia 20, división por cinco y restauración de campeón y momentos. Diez paradas por paciencia y cuatro reducciones por corrida. Para las semillas 7/31/71/123/251 respectivamente: campeón/final neutro 40/179, 3/179, 100/180, 3/179, 102/182; aleatorio 40/179, 10/179, 109/189, 7/179, 1/179.
+
+**Decisión.** Mantener el cero como control de inicialización y las constantes como referencia obligatoria; no promover la cabeza a estrategia ni buscar una mayoría con estos datos. Siguiente diagnóstico acotado: sobre el mismo embedding, ajustar una referencia lineal determinista con pérdida absoluta y control positivo con señal plantada en TRAIN. Si recupera la señal plantada, comparar en validación su margen real con la constante de TRAIN. Eso distingue un fallo del ajuste de la falta de evidencia de señal lineal transferible, sin extender por inercia el barrido de semillas.
+
+[Contrastes e intervalos](paired.csv) · [campeones y cambio de votos](champions.csv) · [curvas](curves.png) · [trayectoria por época](trajectory.csv.gz) · [predicciones neutras y pesos](neutral/) · [control aleatorio](random/). CPU: `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m tools.role543_neutral_start`; pruebas: `python -m pytest -q tests/test_role543_neutral_start.py`.

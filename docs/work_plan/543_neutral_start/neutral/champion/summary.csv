@@ -1,0 +1,3 @@
+arm,sample,n,all_active,all_nop,opposed,active_nop,threshold_only,hidden_pref_split,opposed_gt_fee,threshold_beyond_fee
+economic,monitor,1404,163,944,0,297,285,12,0,17
+economic,clock09,103,13,70,0,20,18,2,0,2

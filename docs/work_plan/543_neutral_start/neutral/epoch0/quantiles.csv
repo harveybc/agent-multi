@@ -1,0 +1,7 @@
+arm,sample,metric,n,p25,p50,p75
+economic,monitor,opposed_radius,0,,,
+economic,monitor,threshold_min_top,0,,,
+economic,monitor,threshold_max_top,0,,,
+economic,clock09,opposed_radius,0,,,
+economic,clock09,threshold_min_top,0,,,
+economic,clock09,threshold_max_top,0,,,
