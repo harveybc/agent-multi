@@ -1,0 +1,7 @@
+# 543. Arranque neutro frente a inicialización aleatoria
+
+Congelar encoder 7 de 541 y mantener los 5.600 ejemplos TRAIN 2018–21, 1.404 de validación 2022 y receta de 539. Cinco parejas con idéntica secuencia de lotes (7/31/71/123/251); control con la inicialización aleatoria correspondiente a cada semilla, tratamiento con pesos y sesgos cero en ambas salidas normalizadas. Reproducir los cinco campeones aleatorios de 541. La época cero es solo una medición: no introducirla como candidata al monitor ni cambiar el mecanismo de parada. Ninguna medición de 2023 ni de P&L.
+
+Primario: comparar MAE normalizado de validación de los campeones (promedio de pérdidas de cinco cabezas por origen), neutro menos aleatorio, y neutro menos constante de medias de TRAIN. Añadir mediana por salida de TRAIN, referencia natural para L1. IC descriptivos pareados por semana UTC, 10.000 réplicas, semilla 543. No interpretar este monitor de selección como test independiente.
+
+Secundarios: BUY/SELL/NOP individuales y unánimes, conflictos por fecha y reloj de 09 UTC, cambios de voto y movimiento absoluto de márgenes respecto a cada época cero. Registrar trayectoria por época (antes de restaurar), y comparar con el campeón restaurado. Mostrar los conflictos con inicio 7 fijo y lotes variables de 542 como control adicional para distinguir inicio neutro de compartir cualquier inicio. No recomendar un arranque solo por reproducibilidad si apenas actúa o no mejora al control constante.
