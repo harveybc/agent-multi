@@ -166,6 +166,8 @@ No cambiar los pesos de cartera a partir de este diagnóstico.
 
 **531, [dirección y magnitud separadas](531_sign_size/README.md):** quitar retorno simple en 2019-S2 mejora magnitud (−0,00020135) pero aumenta penalización de signo (+0,00022551). Con 66 entradas, el continuo supera al mismo signo con mejor constante TRAIN en cinco cabezas en ambos semestres de 2020. Conservar salida continua y 66 como referencia. El diagnóstico no sustituye al contraste de aprendizaje de extremo a extremo.
 
+**532, [contraste de extremo a extremo 65/66](532_paired_e2e/README.md):** diez entrenamientos y recarga de diez campeones. En 2021-S1 el MAE de 65 menos 66 es +0,000283 [0,000113; 0,000469], margen +0,0001. Mantener 66. 4/5 de cada brazo baten a persistencia; no es calificación de trading. Próximo control: comparar el procedimiento congelado de 525 en las mismas filas.
+
 **Entrega externa, no réplica de 509:** [EURUSD Opción 4 de Retsu](https://github.com/harveybc/predictor/blob/eeeef704/docs/handoffs/RETSU_PHASE1_MASTER_CHECKPOINT_2026_11_22.md).
 Los ocho JSON finales (cuatro trabajos, dos splits) muestran que el incremento de tendencia supera a su persistencia en 10/10 horizontes de H2 2023 y 10/10 de 2024. La suma de incrementos pronosticados de tendencia y estacionalidad supera a la persistencia de esa misma suma sólo en 1/10 en H2 2023 (48 h) y en 0/10 en 2024. A 6 h el exceso de MAE de la suma en 2024 es 0,225 pips; no es pérdida por operación. No es el dataset v2 de los tres cruces, ni precio ejecutable, ni un libro con costes. No promover la suma a señal de apertura o peso de cartera; el contraste propio posterior a 509 sigue separado.
 

@@ -1,0 +1,79 @@
+{
+  "session_rows": 1864,
+  "input_ok": 1240,
+  "scored": 1084,
+  "pairs": {
+    "7_66": {
+      "max_cpu_gpu": 5.527581237174672e-07,
+      "n_parameters": 8275,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "7_65": {
+      "max_cpu_gpu": 5.673043901310848e-07,
+      "n_parameters": 8267,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "31_66": {
+      "max_cpu_gpu": 7.74588686525135e-07,
+      "n_parameters": 8275,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "31_65": {
+      "max_cpu_gpu": 7.782252531285394e-07,
+      "n_parameters": 8267,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "71_66": {
+      "max_cpu_gpu": 3.491103939268214e-07,
+      "n_parameters": 8275,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "71_65": {
+      "max_cpu_gpu": 3.491103939268214e-07,
+      "n_parameters": 8267,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "123_66": {
+      "max_cpu_gpu": 1.8910146337702827e-06,
+      "n_parameters": 8275,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "123_65": {
+      "max_cpu_gpu": 1.8910146337702827e-06,
+      "n_parameters": 8267,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "251_66": {
+      "max_cpu_gpu": 9.60053583298759e-07,
+      "n_parameters": 8275,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    },
+    "251_65": {
+      "max_cpu_gpu": 1.0473311817804642e-06,
+      "n_parameters": 8267,
+      "tensors_changed": 69,
+      "trainable_tensors": 69
+    }
+  },
+  "fit": 5504,
+  "monitor": 1104,
+  "torch": "2.13.0+cu130",
+  "initial_offset_sha256": "2266fc68ea7e6d155bc6506aebc0d400298413ecdfa7a2fc5d9c954355dbdae6",
+  "inputs_sha256": "a52d43b2821e227cd8a99461a2f12a8f49e64b64072e7db206a285753ed95ba9",
+  "runtime_sha256": {
+    "agent_plugins/three_signal_sac.py": "1840163fe348d46d6bb223ead1e908df7f9c7100e1045f78fae7db6271e1b51b",
+    "agent_plugins/double_tcn_probe.py": "0e71a305cec51550085c9ca57f7aa912f0a9cac2eb56f75055a959438f38db22",
+    "agent_plugins/causal_patch_attention.py": "2decb61a873234dbfe0b8a33a5675ae5495693b36ad1bf47f836bb5b12b87a91",
+    "agent_plugins/temporal_features.py": "7ab00c018175e7c21fe1e3cedb1666e90ff6dfaf53bf260d994f206a639bd08d",
+    "agent_plugins/temporal_stage_config.py": "57b009c31ed149981c00d5ddc587060512ab392009824325b802c624278f82b7"
+  }
+}
