@@ -1,0 +1,12 @@
+{
+  "origins": 1084,
+  "weeks": 26,
+  "start": "2021-01-06 09:00:00+00:00",
+  "end": "2021-06-30 17:00:00+00:00",
+  "naive": 0.10458538670876288,
+  "sign_disagreements": 1181,
+  "pairs": 5420,
+  "lower_mean_than_both_and_naive": [
+    "full_fixed"
+  ]
+}
