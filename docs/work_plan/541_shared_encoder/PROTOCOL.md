@@ -1,0 +1,7 @@
+# 541. ¿Persiste el desacuerdo si las cinco cabezas ven exactamente lo mismo?
+
+Diagnóstico de estabilidad, no estrategia nueva. Fijar el encoder completo 7 de 532 (primero en el orden histórico, no elegido por su métrica). Compartir su matriz congelada de 208 activaciones entre cinco ajustes independientes de la cabeza económica. Solo la inicialización y el orden de lotes varían por semilla, exactamente como en 539: 7, 31, 71, 123, 251. Ventanas 13×66, stride 2. Mismos 5.600 orígenes 2018–21, 1.404 de monitor 2022, escalas de TRAIN, targets netos, optimizador, selección de campeón, paciencia y restauraciones. No ejecutar 2023, P&L ni regla de mayoría.
+
+Antes de interpretar: mismo hash de embedding que 539/7 para las 7.004 filas; exigir a la cabeza 7 pesos, escalas e historial de entrenamiento idénticos al archivo 539; comprobar votos de control contra 540. Conservar pesos, curvas y votos por fecha.
+
+Primario: diferencia pareada de la fracción de ventanas con BUY y SELL activos, diseño fijo menos diseño 540. IC descriptivo del 95 % remuestreando semanas UTC con reemplazo y ponderando por filas, 10.000 réplicas, semilla 541. Negativo indica menos conflictos, no mejor trading. Secundarios: reloj 09 UTC de 540, desglose completo de votos, conflictos con dos radios >0,80 pb, unanimidad por lado, estabilidad de cada pareja de semillas y MAE de monitor de cada campeón. Sin ajustar con el resultado; este encoder por sí solo no identifica el efecto medio entre todos los encoders ni separa el efecto de la inicialización y el orden de lotes.
