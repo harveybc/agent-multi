@@ -95,3 +95,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Inicio neutro:** [543](543_neutral_start/README.md) bajó el MAE frente al aleatorio, sin mejora demostrada frente a la constante de TRAIN (delta +0,00000022). Los cinco campeones neutrales cambiaron 256–428 votos respecto a época cero. Conservar el control constante y distinguir capacidad de ajuste de señal transferible; no se habilita trading.
 
 **Referencia lineal determinista:** [544](544_deterministic_lad/README.md) recuperó las dos señales plantadas, pero el óptimo de error absoluto de TRAIN dio MAE 2,253316 en 2022 frente a 1,376454 de la mediana (+63,7 %). No promover. Medir extrapolación del embedding y concentración del error con los pesos ya guardados antes de proponer otro entrenamiento.
+
+**Rango de activaciones:** [545](545_embedding_support/README.md). Las 1.063/1.404 ventanas fuera de al menos un rango principal de TRAIN acumulan el 97,94 % del exceso neto de MAE de 544. Recortar con pesos fijos mejora a 1,9920, peor que la mediana 1,3765. Rastrear el desplazamiento por familia y módulo antes de cambiar el entrenamiento.

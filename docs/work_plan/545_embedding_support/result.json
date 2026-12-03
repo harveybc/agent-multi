@@ -1,0 +1,87 @@
+{
+  "n_train": 5600,
+  "n_monitor": 1404,
+  "weeks": 52,
+  "train_radius_p95": 1.855193181856741,
+  "monitor_radius_p75": 8.371645600219365,
+  "above_train_p95": 1113,
+  "raw_outside": 1000,
+  "pc_outside": 1063,
+  "pc_touched": 208,
+  "comparisons": {
+    "outside": {
+      "weeks_high": 45,
+      "weeks_other": 24,
+      "delta_high_minus_other": 1.059820537616289,
+      "ci95": [
+        0.7395150881972133,
+        1.3885152391993862
+      ],
+      "valid_draws": 10000
+    },
+    "upper_quarter": {
+      "weeks_high": 30,
+      "weeks_other": 52,
+      "delta_high_minus_other": 1.4729109422604933,
+      "ci95": [
+        0.949131893306281,
+        1.9922458462002826
+      ],
+      "valid_draws": 10000
+    }
+  },
+  "groups": [
+    {
+      "split": "outside",
+      "group": "high",
+      "n": 1063,
+      "lad": 2.6691514871784063,
+      "median": 1.5348822624055165,
+      "excess": 1.1342692247728896,
+      "buy_excess": 1.1775524583618564,
+      "sell_excess": 1.0909859911839226,
+      "net_excess_share": 0.9793788570211649
+    },
+    {
+      "split": "outside",
+      "group": "other",
+      "n": 341,
+      "lad": 0.9570323434441048,
+      "median": 0.8825836562875041,
+      "excess": 0.0744486871566006,
+      "buy_excess": 0.07645860990922773,
+      "sell_excess": 0.07243876440397348,
+      "net_excess_share": 0.02062114297883505
+    },
+    {
+      "split": "upper_quarter",
+      "group": "high",
+      "n": 351,
+      "lad": 3.6711780099236417,
+      "median": 1.689632133531703,
+      "excess": 1.9815458763919387,
+      "buy_excess": 2.062725271003316,
+      "sell_excess": 1.9003664817805614,
+      "net_excess_share": 0.5649533116393348
+    },
+    {
+      "split": "upper_quarter",
+      "group": "other",
+      "n": 1053,
+      "lad": 1.7806957060796647,
+      "median": 1.2720607719482195,
+      "excess": 0.5086349341314453,
+      "buy_excess": 0.5259203030346973,
+      "sell_excess": 0.49134956522819334,
+      "net_excess_share": 0.4350466883606651
+    }
+  ],
+  "mae_lad": 2.2533162820406596,
+  "mae_median": 1.3764536123440905,
+  "mae_clipped": 1.991973120896803,
+  "clip_minus_lad": -0.2613431611438562,
+  "clip_delta_ci95": [
+    -0.39366343785944685,
+    -0.14734494183188024
+  ]
+}
