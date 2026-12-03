@@ -1,0 +1,1 @@
+{"exact": true, "training_rows": 5504, "monitor_rows": 1104, "batch_sizes": [128, 256]}

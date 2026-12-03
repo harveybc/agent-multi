@@ -1,0 +1,9 @@
+{
+  "seed": 123,
+  "arm": 66,
+  "epoch": 183,
+  "champ": 103,
+  "best": 0.1007929611634234,
+  "stop": "patience",
+  "sha256": "094aa011484bc72b596ebbe73879e64df95f655551ac72cf055bae4042e8703b"
+}

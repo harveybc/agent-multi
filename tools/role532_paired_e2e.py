@@ -125,19 +125,25 @@ def predict(net, x, a):
             + a.meta["target_mean"])
 
 
-def run_one(a, arm, seed):
-    dest = a.out/f"{seed}_{arm}"
+def run_one(a, arm, seed, *, fixed=False):
+    dest = a.out/(f"{seed}_fixed" if fixed else f"{seed}_{arm}")
     dest.mkdir(exist_ok=True)
     if (dest/"done.json").exists():
         assert sha(dest/"champion.pt") == read(dest/"done.json")["sha256"]
         return
     net = network(a, arm, seed).to(a.device)
+    if fixed:
+        net.enc.requires_grad_(False)
     offset = 66-arm
     x, y = a.fit
     x = x[:,:,offset:].contiguous()
     v, vy = a.monitor
     v = v[:,:,offset:].contiguous()
     target = ((y.double()-a.meta["target_mean"])/a.meta["target_std"]).float()
+    cache = None
+    if fixed:
+        from tools.role534_fixed_cache import fixed_cache
+        cache = fixed_cache(net,x,v,a,seed)
     opt = torch.optim.AdamW(net.parameters(), lr=3e-4, weight_decay=.004)
     best, champ, wait, lrwait, lr, epoch = np.inf, 0, 0, 0, 3e-4, 0
     history = []
@@ -156,23 +162,32 @@ def run_one(a, arm, seed):
         net.train()
         for i, idx in enumerate(torch.as_tensor(order,device=a.device).split(256)):
             opt.zero_grad(set_to_none=True)
-            loss = (net(x[idx])-target[idx]).abs().mean()
+            estimate = net(x[idx]) if cache is None else net.head(cache[0][len(idx)][idx]).flatten()
+            loss = (estimate-target[idx]).abs().mean()
             loss.backward()
             if i == 0 and epoch == 1:
-                params = dict(net.named_parameters())
+                params = {k:p for k,p in net.named_parameters() if p.requires_grad}
+                groups = ["head"] if fixed else GROUPS
+                if fixed:
+                    assert all(p.grad is None for p in net.enc.parameters())
                 assert all(p.grad is not None and torch.isfinite(p.grad).all() for p in params.values())
-                norms = {k:sum(float(p.grad.norm()) for n,p in params.items() if n.startswith(k+".")) for k in GROUPS}
+                norms = {k:sum(float(p.grad.norm()) for n,p in params.items() if n.startswith(k+".")) for k in groups}
                 assert min(norms.values()) > 0
                 initial = {n:p.detach().clone() for n,p in params.items()}
             opt.step()
             if i == 0 and epoch == 1:
                 changes = {k:max(float((initial[n]-p.detach()).abs().max()) for n,p in params.items()
-                                 if n.startswith(k+".")) for k in GROUPS}
+                                 if n.startswith(k+".")) for k in groups}
                 assert min(changes.values())>0
                 (dest/"gradient.json").write_text(json.dumps(dict(norm=norms, update=changes,
                     order_sha256=hashlib.sha256(order.tobytes()).hexdigest()),indent=2)+"\n")
-        tr = float((predict(net,x,a)-y).abs().mean())
-        val = float((predict(net,v,a)-vy).abs().mean())
+        if cache is None:
+            tr = float((predict(net,x,a)-y).abs().mean())
+            val = float((predict(net,v,a)-vy).abs().mean())
+        else:
+            from tools.role534_fixed_cache import readout
+            tr = float((readout(net,cache[1],a)-y).abs().mean())
+            val = float((readout(net,cache[2],a)-vy).abs().mean())
         assert np.isfinite([tr,val]).all()
         used = lr
         if val < best-1e-8:
