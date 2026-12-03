@@ -72,7 +72,7 @@ def infer():
     return f.t.to_numpy(),{k:np.stack(p,axis=1) for k,p in forecasts.items()}
 
 
-def describe(times, forecasts):
+def describe(times, forecasts, *, out=OUT):
     dt=pd.to_datetime(times,unit="s",utc=True)
     masks={"monitor":np.ones(len(dt),bool),"clock09":dt.weekday.isin([1,2,3])&(dt.hour==9)}
     totals=[];pairs=[];seeds=[];quantiles=[];scores=[];events=[]
@@ -104,9 +104,9 @@ def describe(times, forecasts):
                 pairs.append(dict(arm=arm,sample=sample,i=SEEDS[i],j=SEEDS[j],n=len(a),
                                   equal=(a==b).sum(),opposed=(a*b<0).sum(),active_nop=((a==0)!=(b==0)).sum()))
     for name,rows in [("summary",totals),("quantiles",quantiles),("pairs",pairs),("seeds",seeds)]:
-        pd.DataFrame(rows).to_csv(OUT/f"{name}.csv",index=False)
+        pd.DataFrame(rows).to_csv(out/f"{name}.csv",index=False)
     for name,tables in [("origins",events),("votes",scores)]:
-        pd.concat(tables).to_csv(OUT/f"{name}.csv.gz",index=False,compression=dict(method="gzip",mtime=0))
+        pd.concat(tables).to_csv(out/f"{name}.csv.gz",index=False,compression=dict(method="gzip",mtime=0))
 
 
 if __name__=="__main__":

@@ -69,7 +69,7 @@ def side(p):
     return np.select([(a>0)&(a>b),(b>0)&(b>a)],[1,-1],default=0)
 
 
-def fit_pair(args):
+def fit_pair(args, *, arms=ARMS, out=OUT):
     seed,z,y,n,m,zpost = args
     torch.set_num_threads(1)
     torch.use_deterministic_algorithms(True)
@@ -77,7 +77,7 @@ def fit_pair(args):
     torch.manual_seed(seed)
     init = torch.randn(1,208)*.05
     curves,records,forecasts = [],[],{}
-    for k in ARMS:
+    for k in arms:
         labels = y[k]
         mu,sd = labels[:n].mean(0),labels[:n].std(0)
         assert (sd>0).all()
@@ -112,7 +112,7 @@ def fit_pair(args):
             curves.append((seed,k,ep,tr,val,champ,wait,used,lr))
             if wait>=80: break
         head.load_state_dict(state)
-        fname = OUT/f"head_{seed}_{k}.npz"
+        fname = out/f"head_{seed}_{k}.npz"
         np.savez(fname,w=state["weight"].numpy(),b=state["bias"].numpy(),mu=mu,sd=sd)
         with torch.no_grad():
             assert float((head(z[n:])-target[n:]).abs().mean())==best
