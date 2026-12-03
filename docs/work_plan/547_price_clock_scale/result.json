@@ -1,0 +1,25 @@
+{
+  "rows": 7004,
+  "slots_per_row": 13,
+  "columns": 66,
+  "values": 6009432,
+  "exact_mismatches": 0,
+  "max_independent_diff": 4.76837158203125e-07,
+  "above_tolerance": 0,
+  "prefix_rows": 1420,
+  "prefix_values": 1218360,
+  "clock_pass": true,
+  "raw_sha": "1d93daa0a55290220a612098c427ec07e0b0996738e859288d2af91199018fd7",
+  "recipe_sha": "d21750739aea4c0d792b9919d0f4a93f0256dffa96495afa094219514cd97f4c",
+  "npz_sha": "a52d43b2821e227cd8a99461a2f12a8f49e64b64072e7db206a285753ed95ba9",
+  "producer_hashes": {
+    "build_option3_arrays.py": "f7cf0cf2745ec21aef310ce16b1cf7f96da8694ae17c9bdeb86ba2bf89f56932",
+    "stage22_trading_features_worker.py": "7495a0d974a7eb086eef0c11927b1c536946746ee3544ad82f6c256d1c6ee050",
+    "stage23_signal_decomposition_worker.py": "545e34726c028d12a974717b7596e7b514630df47265abaed849aef9441e4178"
+  },
+  "pandas": "2.2.2",
+  "numpy": "1.26.4",
+  "max_replay_diff": 0.0,
+  "fracdiff_d04_taps": 256,
+  "fracdiff_d04_dc": 0.07315243951653264
+}
