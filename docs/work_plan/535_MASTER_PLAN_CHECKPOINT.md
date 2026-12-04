@@ -113,3 +113,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Reloj de salida:** [552](552_exit_clock/README.md). De 1.023 destinos SL: 215 en vela de entrada, 1 con turno sin pronóstico, 785 con pronóstico sin disparo y 22 evitados. En 784 de los 785 ningún horizonte proyectó el SL. Aislar objetivo estacional, error predictivo y excursiones intrabar antes de cambiar la regla.
 
 **Objetivo y toque de barrera:** [553](553_exit_target_bridge/README.md). Entre 785 stops no señalados, en horizontes observables hasta la vela de salida: predicción estacional 0, estacional real 367, cierre real 398, primer toque intrabar 785. Los futuros son controles retrospectivos. Contrastar una base causal de primer toque con y sin pronóstico estacional, no reajustar umbrales por estos resultados.
+
+**Primer toque causal:** [554](554_causal_exit/README.md). Estado solo AUC 0,683/0,727/0,718, mejor Brier que al añadir estacional en los tres años. Cierres a unidades fijas +357,88 USD vs HOLD, intervalo semanal incluye cero; combinado -725,89 USD. Conservar el control y contrastar directamente valor neto de cerrar, no promover.
