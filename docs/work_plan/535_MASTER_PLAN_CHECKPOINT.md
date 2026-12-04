@@ -125,3 +125,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Margen semanal cronológico:** [558](558_weekly_forward/README.md). El semanal quedó por debajo del fijo en 2021, 2022 y 2023 en ambos brazos. Estado +1.115,84 vs +1.943,39 USD sobre HOLD; combinado -183,75 vs +1.110,92. No adoptar la recalibración ni extender la búsqueda de ventanas en este panel.
 
 **Refit semanal del cerrador, margen fijo:** [559](559_weekly_closer_refit/README.md). Estado -1.131,92 USD frente a pesos fijos; combinado +131,06, ambos intervalos incluyen cero. No promover. Contrastar el cerrador fijo contra HOLD en una cuenta de una ranura con reentrada, sin reoptimizar.
+
+**Cuenta de una ranura:** [560](560_frozen_account/README.md). Cierre congelado sin reutilizar +2.081,49 USD vs HOLD en tres cuentas anuales; reutilizar resta 3.182,71 USD. Cuenta libre negativa los tres años. No promover; aislar movimiento y costes de las entradas adicionales antes de intentar otro filtro.

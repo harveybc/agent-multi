@@ -148,7 +148,9 @@ def cost_arrays(t,closures,profile):
     return spread,np.cumsum(roll)
 
 
-def simulate(data,cal,p,year,mode,early,costs=None):
+def simulate(data,cal,p,year,mode,early,costs=None,*,position_exit=None):
+    if position_exit is not None and (early or mode!="bridge"):
+        raise ValueError("position_exit requires bridge mode and no other discretionary rule")
     t,o,hi,lo,c,atr,ds,dp,gate,deadline=data
     beta,table=cal
     if mode=='calibrated':path=ds*beta
@@ -202,6 +204,9 @@ def simulate(data,cal,p,year,mode,early,costs=None):
                 finish('calendar',ex)
             elif side*(ex-sl)<=0:finish('sl_gap',ex)
             elif side*(ex-tp)>=0:finish('tp_gap',ex)
+            elif position_exit is not None and fresh and np.isfinite(path[prev]).all():
+                if position_exit(side,ex,sl,tp,atr[prev],(flat-t[i])/NS):
+                    finish('early_value',ex)
             elif early and fresh:
                 reason=exit_signal(side,c[prev]+liquidation(prev,side),sl,tp,path[prev],atr[prev],p)
                 if reason=='wait' and early=='immediate':reason='early_pivot'
