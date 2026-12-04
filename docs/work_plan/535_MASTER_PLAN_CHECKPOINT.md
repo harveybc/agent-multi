@@ -129,3 +129,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Cuenta de una ranura:** [560](560_frozen_account/README.md). Cierre congelado sin reutilizar +2.081,49 USD vs HOLD en tres cuentas anuales; reutilizar resta 3.182,71 USD. Cuenta libre negativa los tres años. No promover; aislar movimiento y costes de las entradas adicionales antes de intentar otro filtro.
 
 **Coste de entradas adicionales:** [561](561_reentry_costs/README.md). 702 entradas exclusivas: movimiento bid a bid +453,41 USD, coste neto 4.373,35, resultado -3.919,94. En 2021/22 ya perdían en bruto. Antes de filtrar, contrastar capacidad de discriminar oportunidades netas con información disponible al abrir.
+
+**TP proyectado / coste al abrir:** [562](562_entry_cost_rank/README.md). En 702 adicionales y 1.153 comunes, AUC 0,508 y 0,511; los dos intervalos de correlación incluyen cero. No convertir el cociente en filtro. El siguiente contraste separa distancia de objetivo y probabilidad de primer toque desde la apertura.
