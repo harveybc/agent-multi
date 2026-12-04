@@ -1,0 +1,51 @@
+{
+  "folds": [
+    {
+      "year": 2020,
+      "hashes": {
+        "short": "8f27808ef375ada9b45e982aa30cdf0d0b1b32499857900d473e04bdec93dd7f",
+        "long": "de1bd64bb3eee10b54a1324b8e95ce70181fa60dec536a88117d2f945da65f99"
+      },
+      "origins": 3538
+    },
+    {
+      "year": 2021,
+      "hashes": {
+        "short": "dc22437ae66f11ab2b1ae6f0af7b895ad34466e8ec9900c86774b8b9fc582fda",
+        "long": "4c48ed9371d12a737982e014605609ff196d1a29fb8264829acef8b7437ce11e"
+      },
+      "origins": 3726
+    },
+    {
+      "year": 2022,
+      "hashes": {
+        "short": "872d7b19442a7f99419907dd00342597dce09ad094afbe689ef5c91335097b53",
+        "long": "f758acf2147d62c6bebd44cc7344a8f36678e839c9eabc4cf66874b5b7d13255"
+      },
+      "origins": 3580
+    },
+    {
+      "year": 2023,
+      "hashes": {
+        "short": "5a81d9b397cf585fd38ee8a3db4d328b1df5fc67c014ad112756eaa97297fe08",
+        "long": "d15b06960b0acd258c3d28dcb7d620dd935d2ac8da3f2edb432c791db030649a"
+      },
+      "origins": 3516
+    }
+  ],
+  "inputs": {
+    "bars.parquet": "c80847bb149c7af1ad50e42301b5cd70608e6c37702ce8cc6a7b9eb70f36d2ca",
+    "closures.json": "71078e8f9a95c4438405a9fa3dafdffdc0f44183bbf27ba828168c18065e8350",
+    "RECIPE.json": "96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021",
+    "policy.json": "9f9950f101f29c6354599bab7b33279933159efc0fc2817fa5939c53a0eceb71"
+  },
+  "control": "231e82088506247c36fc17c1782261cef02a447ff0fded504c8a10875d728ef8",
+  "capital_per_account_usd": 10000,
+  "factors": [
+    "spread",
+    "slippage",
+    "commission",
+    "swap",
+    "tp_through"
+  ]
+}
