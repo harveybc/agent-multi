@@ -109,3 +109,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Ejecución por año:** [550](550_eurusd_execution_years/README.md). Sobre 14.360 orígenes cronológicos y la misma estrategia, 2020/21 ya pierden sin fricción y 2022/23 pasan de +2,06/+12,79 % a −21,41/−7,68 %. Cuatro controles 505 reproducidos; no adoptar regla de lado ni relajar costes. Siguiente diagnóstico: valor del cierre a entrada fija vs efecto de liberar la posición.
 
 **Cierre y ranura:** [551](551_eurusd_exit_slot/README.md). 45 cierres en 1.666 órdenes: 24 útiles y 21 perjudiciales, neto pareado -357,47 USD. La reutilización restó retorno en tres años. Mantener hasta barrera/calendario tampoco dio un año positivo. Antes de ajustar, medir oportunidades realmente observables de intervenir antes del SL.
+
+**Reloj de salida:** [552](552_exit_clock/README.md). De 1.023 destinos SL: 215 en vela de entrada, 1 con turno sin pronóstico, 785 con pronóstico sin disparo y 22 evitados. En 784 de los 785 ningún horizonte proyectó el SL. Aislar objetivo estacional, error predictivo y excursiones intrabar antes de cambiar la regla.
