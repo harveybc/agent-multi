@@ -115,3 +115,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Objetivo y toque de barrera:** [553](553_exit_target_bridge/README.md). Entre 785 stops no señalados, en horizontes observables hasta la vela de salida: predicción estacional 0, estacional real 367, cierre real 398, primer toque intrabar 785. Los futuros son controles retrospectivos. Contrastar una base causal de primer toque con y sin pronóstico estacional, no reajustar umbrales por estos resultados.
 
 **Primer toque causal:** [554](554_causal_exit/README.md). Estado solo AUC 0,683/0,727/0,718, mejor Brier que al añadir estacional en los tres años. Cierres a unidades fijas +357,88 USD vs HOLD, intervalo semanal incluye cero; combinado -725,89 USD. Conservar el control y contrastar directamente valor neto de cerrar, no promover.
+
+**Valor de salida:** [555](555_exit_value/README.md). El estado con margen previo dio +1.943,39 USD frente a HOLD, +1.585,51 frente a 554, concentrados en 2022; sin margen perdió 2.583,20 USD. Intervalos cruzan cero. Auditar transferencia del margen con pesos congelados antes de reentrenar.
