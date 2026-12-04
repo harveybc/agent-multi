@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "model": "tuned",
+      "mask": 0,
+      "rows": 423,
+      "cols": 19,
+      "sha256": "3d7356de7ee0d50419a1d070eddc13389c0bcfb717e128b51447377db5fb33b0"
+    },
+    {
+      "model": "tuned",
+      "mask": 31,
+      "rows": 415,
+      "cols": 19,
+      "sha256": "f473b934eb793cca46e4883bb795405e107e519d73dc2d8113900adb0135e8a8"
+    },
+    {
+      "model": "frozen",
+      "mask": 0,
+      "rows": 438,
+      "cols": 19,
+      "sha256": "90a29a22696e8d029b0bc1640a2a7ebc51b1970be1125dd3ae6226e677f13e61"
+    },
+    {
+      "model": "frozen",
+      "mask": 31,
+      "rows": 434,
+      "cols": 19,
+      "sha256": "62cc47eaad7e3b522d84ab25a23bf9fb8ec48d83fb2d7a2f5cf3118fc06cba0a"
+    }
+  ],
+  "inputs": {
+    "role467-real.npz": "1127b96469aaa9fa0af640b15ca68267dc80a98d54f3aa0d4d634808335101db",
+    "bars.parquet": "c80847bb149c7af1ad50e42301b5cd70608e6c37702ce8cc6a7b9eb70f36d2ca",
+    "closures.json": "71078e8f9a95c4438405a9fa3dafdffdc0f44183bbf27ba828168c18065e8350",
+    "RECIPE.json": "96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021",
+    "policy.json": "9f9950f101f29c6354599bab7b33279933159efc0fc2817fa5939c53a0eceb71"
+  },
+  "factors": [
+    "spread",
+    "slippage",
+    "commission",
+    "swap",
+    "tp_through"
+  ],
+  "capital_usd": 10000,
+  "origins": 3627
+}
