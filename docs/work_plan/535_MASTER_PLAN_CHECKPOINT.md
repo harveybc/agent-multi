@@ -127,3 +127,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Refit semanal del cerrador, margen fijo:** [559](559_weekly_closer_refit/README.md). Estado -1.131,92 USD frente a pesos fijos; combinado +131,06, ambos intervalos incluyen cero. No promover. Contrastar el cerrador fijo contra HOLD en una cuenta de una ranura con reentrada, sin reoptimizar.
 
 **Cuenta de una ranura:** [560](560_frozen_account/README.md). Cierre congelado sin reutilizar +2.081,49 USD vs HOLD en tres cuentas anuales; reutilizar resta 3.182,71 USD. Cuenta libre negativa los tres años. No promover; aislar movimiento y costes de las entradas adicionales antes de intentar otro filtro.
+
+**Coste de entradas adicionales:** [561](561_reentry_costs/README.md). 702 entradas exclusivas: movimiento bid a bid +453,41 USD, coste neto 4.373,35, resultado -3.919,94. En 2021/22 ya perdían en bruto. Antes de filtrar, contrastar capacidad de discriminar oportunidades netas con información disponible al abrir.
