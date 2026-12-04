@@ -117,3 +117,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Primer toque causal:** [554](554_causal_exit/README.md). Estado solo AUC 0,683/0,727/0,718, mejor Brier que al añadir estacional en los tres años. Cierres a unidades fijas +357,88 USD vs HOLD, intervalo semanal incluye cero; combinado -725,89 USD. Conservar el control y contrastar directamente valor neto de cerrar, no promover.
 
 **Valor de salida:** [555](555_exit_value/README.md). El estado con margen previo dio +1.943,39 USD frente a HOLD, +1.585,51 frente a 554, concentrados en 2022; sin margen perdió 2.583,20 USD. Intervalos cruzan cero. Auditar transferencia del margen con pesos congelados antes de reentrenar.
+
+**Transferencia del margen:** [556](556_margin_transfer/README.md). Estado en 2023: de +3,02 a -0,80 USD/apertura; cambio de mezcla +0,62 y cambio dentro de bandas -4,44. La banda baja pasó de +6,42 a -9,84 USD/cierre. No ajustar sobre 2023; medir sensibilidad a las semanas del trimestre de calibración.
