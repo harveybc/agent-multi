@@ -123,3 +123,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Influencia semanal del margen:** [557](557_margin_week/README.md). Antes de 2023, el margen de estado cambió en 6/13 omisiones y en 14/107 órdenes; +322,65 USD en calibración completa frente a -772,62 USD al puntuar semanas excluidas. No promover; separar este diagnóstico retrospectivo de una selección estrictamente secuencial.
 
 **Margen semanal cronológico:** [558](558_weekly_forward/README.md). El semanal quedó por debajo del fijo en 2021, 2022 y 2023 en ambos brazos. Estado +1.115,84 vs +1.943,39 USD sobre HOLD; combinado -183,75 vs +1.110,92. No adoptar la recalibración ni extender la búsqueda de ventanas en este panel.
+
+**Refit semanal del cerrador, margen fijo:** [559](559_weekly_closer_refit/README.md). Estado -1.131,92 USD frente a pesos fijos; combinado +131,06, ambos intervalos incluyen cero. No promover. Contrastar el cerrador fijo contra HOLD en una cuenta de una ranura con reentrada, sin reoptimizar.
