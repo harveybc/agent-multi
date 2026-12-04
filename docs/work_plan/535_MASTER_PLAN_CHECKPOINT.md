@@ -119,3 +119,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Valor de salida:** [555](555_exit_value/README.md). El estado con margen previo dio +1.943,39 USD frente a HOLD, +1.585,51 frente a 554, concentrados en 2022; sin margen perdió 2.583,20 USD. Intervalos cruzan cero. Auditar transferencia del margen con pesos congelados antes de reentrenar.
 
 **Transferencia del margen:** [556](556_margin_transfer/README.md). Estado en 2023: de +3,02 a -0,80 USD/apertura; cambio de mezcla +0,62 y cambio dentro de bandas -4,44. La banda baja pasó de +6,42 a -9,84 USD/cierre. No ajustar sobre 2023; medir sensibilidad a las semanas del trimestre de calibración.
+
+**Influencia semanal del margen:** [557](557_margin_week/README.md). Antes de 2023, el margen de estado cambió en 6/13 omisiones y en 14/107 órdenes; +322,65 USD en calibración completa frente a -772,62 USD al puntuar semanas excluidas. No promover; separar este diagnóstico retrospectivo de una selección estrictamente secuencial.
