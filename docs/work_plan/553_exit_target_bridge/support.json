@@ -1,0 +1,19 @@
+{
+  "positions": 1666,
+  "reports": 11391,
+  "observable_positions": 1369,
+  "paired_reports": {
+    "available": 11391,
+    "available_lifetime": 11391,
+    "full": 5511,
+    "lifetime": 5511
+  },
+  "paired_positions": {
+    "available": 1369,
+    "available_lifetime": 1369,
+    "full": 881,
+    "lifetime": 881
+  },
+  "seasonal_sha256": "4463ad32034dc7fec23bf922c9f1691ac048ea5912b5b6b3e25b2b84601f99f0",
+  "label_sha256": "127570c36929529c0ef914d28a9e0219696e5b52f111733dc8871b52f9c25743"
+}
