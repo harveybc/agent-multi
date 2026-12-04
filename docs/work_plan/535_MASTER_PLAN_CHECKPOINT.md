@@ -121,3 +121,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Transferencia del margen:** [556](556_margin_transfer/README.md). Estado en 2023: de +3,02 a -0,80 USD/apertura; cambio de mezcla +0,62 y cambio dentro de bandas -4,44. La banda baja pasó de +6,42 a -9,84 USD/cierre. No ajustar sobre 2023; medir sensibilidad a las semanas del trimestre de calibración.
 
 **Influencia semanal del margen:** [557](557_margin_week/README.md). Antes de 2023, el margen de estado cambió en 6/13 omisiones y en 14/107 órdenes; +322,65 USD en calibración completa frente a -772,62 USD al puntuar semanas excluidas. No promover; separar este diagnóstico retrospectivo de una selección estrictamente secuencial.
+
+**Margen semanal cronológico:** [558](558_weekly_forward/README.md). El semanal quedó por debajo del fijo en 2021, 2022 y 2023 en ambos brazos. Estado +1.115,84 vs +1.943,39 USD sobre HOLD; combinado -183,75 vs +1.110,92. No adoptar la recalibración ni extender la búsqueda de ventanas en este panel.
