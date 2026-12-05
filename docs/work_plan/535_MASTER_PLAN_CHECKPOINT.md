@@ -133,3 +133,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **TP proyectado / coste al abrir:** [562](562_entry_cost_rank/README.md). En 702 adicionales y 1.153 comunes, AUC 0,508 y 0,511; los dos intervalos de correlación incluyen cero. No convertir el cociente en filtro. El siguiente contraste separa distancia de objetivo y probabilidad de primer toque desde la apertura.
 
 **Primer toque desde apertura:** [563](563_entry_first_touch/README.md). Barreras y reloj: AUC 0,669 para TP, 0,512 para ganancia neta; en reentradas 0,687 y 0,502. Añadir el pronóstico no mejoró consistentemente el Brier. No filtrar; contrastar directamente neto por unidad antes de considerar otra cuenta.
+
+**Neto directo al abrir:** [564](564_entry_net/README.md). En las mismas 1.855 aperturas, RMSE 21,87 pips para la media previa vs 22,06 para barreras y 22,08 con estacional. Sólo 10 reentradas positivas según barreras: neto real -3,54 pips de media. El ajuste exclusivo con años previos de F tampoco mejoró. Cerrar esta línea de filtros sin reoptimizar ni simular una cuenta nueva.
