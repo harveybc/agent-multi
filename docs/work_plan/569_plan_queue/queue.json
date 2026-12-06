@@ -4,5 +4,9 @@
   {"id":"570-execution-grain","after":["568-history"],"module":"tools.role569_quote_grain","args":["execution"]},
   {"id":"571-minute-fixture","requires":{"570-execution-grain":"minute_required"},"module":"tools.role569_quote_grain","args":["fixture"]},
   {"id":"572-minute-model","requires":{"571-minute-fixture":"fixture_verified"},"module":"tools.role572_minute_model","args":["compare"]},
-  {"id":"573-minute-library","requires":{"572-minute-model":"candidate"},"module":"tools.role572_minute_model","args":["export"]}
+  {"id":"573-minute-library","requires":{"572-minute-model":"candidate"},"module":"tools.role572_minute_model","args":["export"]},
+  {"id":"574-segment-quotes","requires":{"573-minute-library":"research_library_only"},"module":"tools.role574_segment_quotes","args":["compare"]},
+  {"id":"575-minute-containment","requires":{"573-minute-library":"research_library_only"},"module":"tools.role574_segment_quotes","args":["restrict"]},
+  {"id":"576-segment-net","requires":{"574-segment-quotes":"diagnostic_only","575-minute-containment":"geometry_diagnostic_only"},"module":"tools.role576_segment_net"},
+  {"id":"577-path-ablation","after":["576-segment-net"],"module":"tools.role577_path_ablation"}
 ]

@@ -1,0 +1,16 @@
+{
+  "decision": "geometry_diagnostic_only",
+  "origins": 1254,
+  "unsupported": 0,
+  "real_outside": 0,
+  "empirical_outside_probability": 0.18155651913875603,
+  "common_scores": [
+    0.7724637458837037,
+    0.691311749398654
+  ],
+  "delta_ci": [
+    -0.09388523129162621,
+    -0.06916072266531913
+  ],
+  "weeks": 52
+}
