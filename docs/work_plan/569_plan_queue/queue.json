@@ -16,5 +16,9 @@
   {"id":"582-donor-partition","requires":{"580-inventory-control":"diagnostic_only"},"module":"tools.role582_donor_partition"},
   {"id":"583-window-mixture","requires":{"582-donor-partition":"diagnostic_only"},"module":"tools.role583_window_mixture","args":["mix"]},
   {"id":"584-mixture-weeks","requires":{"583-window-mixture":"window_diagnostic_only"},"module":"tools.role583_window_mixture","args":["weeks"]},
-  {"id":"585-mixture-excursions","requires":{"583-window-mixture":"window_diagnostic_only"},"module":"tools.role585_mixture_excursions"}
+  {"id":"585-mixture-excursions","requires":{"583-window-mixture":"window_diagnostic_only"},"module":"tools.role585_mixture_excursions"},
+  {"id":"586-continuous-tape","requires":{"585-mixture-excursions":"window_shape_only"},"module":"tools.role586_continuous","args":["assemble"]},
+  {"id":"587-continuous-inputs","requires":{"586-continuous-tape":"assembled"},"module":"tools.role586_continuous","args":["indicators"]},
+  {"id":"588-continuous-weeks","requires":{"586-continuous-tape":"assembled"},"module":"tools.role586_continuous","args":["weeks"]},
+  {"id":"589-tape-provenance","requires":{"586-continuous-tape":"assembled"},"module":"tools.role589_tape_provenance"}
 ]

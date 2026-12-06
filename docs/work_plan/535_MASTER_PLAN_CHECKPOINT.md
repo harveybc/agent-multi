@@ -153,3 +153,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Cobertura de las ternas:** [582](578_sequence/582.json). De 1.207 ventanas omitidas, solo 171 cruzan entre ternas completamente cubiertas; 1.036 tienen cobertura parcial o nula. Siguiente: contrastar una mezcla con bloques reales para la parte no cubierta, conservando el orden de los pivotes.
 
 **Mezcla de ventanas por cobertura:** [583-585](583_window_mixture/README.md). A cuotas de ajuste fijas, W1 H6 global 2,401 vs 3,677 pb original y 3,614 sin clase. Mejoran las cuatro excursiones frente al original en 24/24 semillas. El intervalo semanal frente a solo bloques reales incluye cero. Conservar como referencia de ventanas; verificar la transferencia a una sola trayectoria y los 66 indicadores antes de entrenar.
+
+**Trayectoria unica:** [586-589](586_continuous_mixture/README.md). W1 H6 2,803 pb contra 3,677 original y 2,401 en ventanas independientes. Indicadores 0,213 vs 0,237 IQR, pero 787/1.010 ventanas de media mezclan fuentes. No entrenar: contrastar un plan de bloques no solapados antes del muestreo de origenes.
