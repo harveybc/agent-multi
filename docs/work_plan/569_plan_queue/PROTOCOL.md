@@ -30,3 +30,15 @@ New TRAIN-only work in master task 8 before any synthetic generator:
    intrahour corrections (actual minus H1 for the four execution prices),
    reconcile restored net labels, and count missing cases rather than filling
    them. This is a generator validation fixture, not model inputs or new samples.
+
+4. After that fixture is verified, test the first-minute entry quote component
+   only. Fit 2018-20, evaluate 2021 within TRAIN on the matched subset. Targets
+   jointly: first-minute mid move from the known hourly opening mid, and minute
+   spread, both in bp of hourly opening mid. Draw both together. Compare the
+   entire empirical training distribution against the empirical distribution
+   of the 64 nearest prior training rows in standardized opening spread and
+   cyclic UTC hour. No H1 highs/lows/closes, future H6 path or exit as inputs.
+   Exact multivariate energy score (lower is better); keep if upper paired
+   weekly 95% interval for conditional minus unconditional < 0 (5,000 draws,
+   seed 572). On success automatically export the refit library for a future
+   independent simulator check; on failure skip export. Not a full generator.
