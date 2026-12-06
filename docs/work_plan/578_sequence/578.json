@@ -1,0 +1,686 @@
+{
+  "decision": "diagnostic_only",
+  "mode": "order",
+  "n": 1010,
+  "vol_cuts_bp": [
+    4.250320251783239,
+    6.597717907152134
+  ],
+  "origins_sha256": "796ee7fda008ae4f1e6b40a19c87efe80e1946417f81deef9329bc63fe62d9e6",
+  "summary": {
+    "original": {
+      "pooled": {
+        "median": 3.676845499504007,
+        "paired_delta": 0.0,
+        "improved": 0
+      },
+      "by_hour_vol": {
+        "median": 12.70152944303323,
+        "paired_delta": 0.0,
+        "improved": 0
+      }
+    },
+    "triplets": {
+      "pooled": {
+        "median": 4.374497843138976,
+        "paired_delta": 0.7221795731122049,
+        "improved": 7
+      },
+      "by_hour_vol": {
+        "median": 13.086621807884537,
+        "paired_delta": -0.10346274019621227,
+        "improved": 13
+      }
+    },
+    "legs": {
+      "pooled": {
+        "median": 4.645577032025378,
+        "paired_delta": 1.0435931171125796,
+        "improved": 7
+      },
+      "by_hour_vol": {
+        "median": 13.688254942793169,
+        "paired_delta": 0.5680593779172085,
+        "improved": 7
+      }
+    },
+    "real_blocks": {
+      "pooled": {
+        "median": 4.393167637469269,
+        "paired_delta": 0.16611555548075652,
+        "improved": 9
+      },
+      "by_hour_vol": {
+        "median": 11.347357732090824,
+        "paired_delta": -1.3613326154593848,
+        "improved": 23
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 57700,
+      "scores": {
+        "original": {
+          "pooled": 3.4412117256854637,
+          "by_hour_vol": 11.627891640260767
+        },
+        "triplets": {
+          "pooled": 5.832385097988042,
+          "by_hour_vol": 17.904892440037838
+        },
+        "legs": {
+          "pooled": 2.862399137242302,
+          "by_hour_vol": 12.466305397929958
+        },
+        "real_blocks": {
+          "pooled": 4.5611399976212885,
+          "by_hour_vol": 11.307206567970246
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 817,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57701,
+      "scores": {
+        "original": {
+          "pooled": 6.805508602576986,
+          "by_hour_vol": 14.951082048612356
+        },
+        "triplets": {
+          "pooled": 5.371844831049917,
+          "by_hour_vol": 13.58042377299943
+        },
+        "legs": {
+          "pooled": 5.2941321033836735,
+          "by_hour_vol": 15.537371660174093
+        },
+        "real_blocks": {
+          "pooled": 3.2350371486062803,
+          "by_hour_vol": 12.104081265213418
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 812,
+        "cells": 85
+      }
+    },
+    {
+      "seed": 57702,
+      "scores": {
+        "original": {
+          "pooled": 3.688816507561273,
+          "by_hour_vol": 12.378342645928505
+        },
+        "triplets": {
+          "pooled": 1.6163348490354075,
+          "by_hour_vol": 11.546573026779976
+        },
+        "legs": {
+          "pooled": 3.3518579162749984,
+          "by_hour_vol": 10.531050199495475
+        },
+        "real_blocks": {
+          "pooled": 3.3812737804459534,
+          "by_hour_vol": 11.066536387814747
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57703,
+      "scores": {
+        "original": {
+          "pooled": 3.8390557162773793,
+          "by_hour_vol": 12.328324255829266
+        },
+        "triplets": {
+          "pooled": 4.508476792777523,
+          "by_hour_vol": 15.920619385761594
+        },
+        "legs": {
+          "pooled": 4.146796063667753,
+          "by_hour_vol": 12.57440104770032
+        },
+        "real_blocks": {
+          "pooled": 2.720092755144936,
+          "by_hour_vol": 11.627084874874999
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 815,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57704,
+      "scores": {
+        "original": {
+          "pooled": 4.437768159359041,
+          "by_hour_vol": 13.221378378559514
+        },
+        "triplets": {
+          "pooled": 3.1940871318278803,
+          "by_hour_vol": 13.115333161847975
+        },
+        "legs": {
+          "pooled": 5.690805496704406,
+          "by_hour_vol": 16.698589917003947
+        },
+        "real_blocks": {
+          "pooled": 3.86013504591042,
+          "by_hour_vol": 11.224988607094419
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 806,
+        "cells": 85
+      }
+    },
+    {
+      "seed": 57705,
+      "scores": {
+        "original": {
+          "pooled": 4.893955303397237,
+          "by_hour_vol": 14.675080754028043
+        },
+        "triplets": {
+          "pooled": 5.153010360190121,
+          "by_hour_vol": 13.595789325757364
+        },
+        "legs": {
+          "pooled": 7.378889575787833,
+          "by_hour_vol": 17.40355907883538
+        },
+        "real_blocks": {
+          "pooled": 3.7984946166448865,
+          "by_hour_vol": 11.324154068372303
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57706,
+      "scores": {
+        "original": {
+          "pooled": 1.7067070223769767,
+          "by_hour_vol": 12.717362665150944
+        },
+        "triplets": {
+          "pooled": 2.770968795944891,
+          "by_hour_vol": 13.020689872564926
+        },
+        "legs": {
+          "pooled": 4.046584194580198,
+          "by_hour_vol": 12.025035911089928
+        },
+        "real_blocks": {
+          "pooled": 4.728393215130574,
+          "by_hour_vol": 12.161766697721067
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 808,
+        "cells": 84
+      }
+    },
+    {
+      "seed": 57707,
+      "scores": {
+        "original": {
+          "pooled": 4.489077343199647,
+          "by_hour_vol": 13.877491837819681
+        },
+        "triplets": {
+          "pooled": 4.001180305308281,
+          "by_hour_vol": 12.760072546898067
+        },
+        "legs": {
+          "pooled": 5.069690230591915,
+          "by_hour_vol": 13.61603121945599
+        },
+        "real_blocks": {
+          "pooled": 4.231467611709016,
+          "by_hour_vol": 11.241476247221733
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 813,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57708,
+      "scores": {
+        "original": {
+          "pooled": 2.473756675920617,
+          "by_hour_vol": 13.813478804701901
+        },
+        "triplets": {
+          "pooled": 4.015161804073707,
+          "by_hour_vol": 12.797814658273909
+        },
+        "legs": {
+          "pooled": 5.487815830756945,
+          "by_hour_vol": 15.259442408182398
+        },
+        "real_blocks": {
+          "pooled": 4.876389608303388,
+          "by_hour_vol": 11.554274250892137
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 809,
+        "cells": 85
+      }
+    },
+    {
+      "seed": 57709,
+      "scores": {
+        "original": {
+          "pooled": 3.483001733848137,
+          "by_hour_vol": 11.697611820555071
+        },
+        "triplets": {
+          "pooled": 4.257939803572404,
+          "by_hour_vol": 12.28562678700438
+        },
+        "legs": {
+          "pooled": 4.86386695266009,
+          "by_hour_vol": 16.54791685427507
+        },
+        "real_blocks": {
+          "pooled": 3.601964415394152,
+          "by_hour_vol": 12.00600889841903
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 816,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57710,
+      "scores": {
+        "original": {
+          "pooled": 4.026965953766973,
+          "by_hour_vol": 11.627350919717136
+        },
+        "triplets": {
+          "pooled": 5.49620851822108,
+          "by_hour_vol": 11.917633865615397
+        },
+        "legs": {
+          "pooled": 6.658703050573435,
+          "by_hour_vol": 14.35701818180338
+        },
+        "real_blocks": {
+          "pooled": 4.554867663229523,
+          "by_hour_vol": 10.567876792423265
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 813,
+        "cells": 85
+      }
+    },
+    {
+      "seed": 57711,
+      "scores": {
+        "original": {
+          "pooled": 6.067394015203965,
+          "by_hour_vol": 15.31634522488312
+        },
+        "triplets": {
+          "pooled": 5.575626162328017,
+          "by_hour_vol": 14.700203122452285
+        },
+        "legs": {
+          "pooled": 3.6583438075266432,
+          "by_hour_vol": 13.760478666130345
+        },
+        "real_blocks": {
+          "pooled": 4.559467818250615,
+          "by_hour_vol": 11.294632596641321
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 812,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57712,
+      "scores": {
+        "original": {
+          "pooled": 4.038765875418709,
+          "by_hour_vol": 12.44305294409137
+        },
+        "triplets": {
+          "pooled": 4.948939799285607,
+          "by_hour_vol": 15.608311968133872
+        },
+        "legs": {
+          "pooled": 5.4153752968785716,
+          "by_hour_vol": 12.8374058472984
+        },
+        "real_blocks": {
+          "pooled": 3.7916402022322755,
+          "by_hour_vol": 10.67762759585526
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 820,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57713,
+      "scores": {
+        "original": {
+          "pooled": 3.655328596038749,
+          "by_hour_vol": 11.834685619576721
+        },
+        "triplets": {
+          "pooled": 4.224399271362597,
+          "by_hour_vol": 13.583905703583948
+        },
+        "legs": {
+          "pooled": 5.287314483869439,
+          "by_hour_vol": 13.985348507816287
+        },
+        "real_blocks": {
+          "pooled": 3.3547435989791063,
+          "by_hour_vol": 11.58916854109846
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57714,
+      "scores": {
+        "original": {
+          "pooled": 3.6648744914467413,
+          "by_hour_vol": 12.726268172506368
+        },
+        "triplets": {
+          "pooled": 3.8817312884272277,
+          "by_hour_vol": 11.7415084923262
+        },
+        "legs": {
+          "pooled": 4.998000968599455,
+          "by_hour_vol": 15.769784364520495
+        },
+        "real_blocks": {
+          "pooled": 3.7737314920430998,
+          "by_hour_vol": 11.261633970108285
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 802,
+        "cells": 84
+      }
+    },
+    {
+      "seed": 57715,
+      "scores": {
+        "original": {
+          "pooled": 4.55071780947774,
+          "by_hour_vol": 13.9560523289714
+        },
+        "triplets": {
+          "pooled": 5.453979118960217,
+          "by_hour_vol": 13.855172065290514
+        },
+        "legs": {
+          "pooled": 6.195632035206397,
+          "by_hour_vol": 13.41308229697462
+        },
+        "real_blocks": {
+          "pooled": 4.763986238893238,
+          "by_hour_vol": 11.137340091313169
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 785,
+        "cells": 84
+      }
+    },
+    {
+      "seed": 57716,
+      "scores": {
+        "original": {
+          "pooled": 4.557173543665278,
+          "by_hour_vol": 12.896156183772112
+        },
+        "triplets": {
+          "pooled": 3.7366451734366897,
+          "by_hour_vol": 10.553414836286747
+        },
+        "legs": {
+          "pooled": 2.7936428581034085,
+          "by_hour_vol": 12.90174903149292
+        },
+        "real_blocks": {
+          "pooled": 4.6509344026586765,
+          "by_hour_vol": 12.172550083043133
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 814,
+        "cells": 85
+      }
+    },
+    {
+      "seed": 57717,
+      "scores": {
+        "original": {
+          "pooled": 2.5438322598716274,
+          "by_hour_vol": 14.789669867687522
+        },
+        "triplets": {
+          "pooled": 5.94312923054191,
+          "by_hour_vol": 13.0579104539211
+        },
+        "legs": {
+          "pooled": 3.200162315372809,
+          "by_hour_vol": 13.905452521931762
+        },
+        "real_blocks": {
+          "pooled": 4.807032479881547,
+          "by_hour_vol": 11.389619296945712
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 816,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57718,
+      "scores": {
+        "original": {
+          "pooled": 2.2816949931982835,
+          "by_hour_vol": 12.345579201954193
+        },
+        "triplets": {
+          "pooled": 2.3950264165169224,
+          "by_hour_vol": 12.03639329267402
+        },
+        "legs": {
+          "pooled": 4.971245106933636,
+          "by_hour_vol": 13.84271800414672
+        },
+        "real_blocks": {
+          "pooled": 4.71104692731677,
+          "by_hour_vol": 11.033904724476033
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 820,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57719,
+      "scores": {
+        "original": {
+          "pooled": 3.252857261457862,
+          "by_hour_vol": 12.781420368614357
+        },
+        "triplets": {
+          "pooled": 4.491055882705549,
+          "by_hour_vol": 14.074323355279555
+        },
+        "legs": {
+          "pooled": 3.7105797510182574,
+          "by_hour_vol": 11.521065756965111
+        },
+        "real_blocks": {
+          "pooled": 3.926077789609459,
+          "by_hour_vol": 11.370561395809347
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57720,
+      "scores": {
+        "original": {
+          "pooled": 2.052604715773747,
+          "by_hour_vol": 12.482614488735484
+        },
+        "triplets": {
+          "pooled": 3.1076980326315775,
+          "by_hour_vol": 13.426047846690377
+        },
+        "legs": {
+          "pooled": 4.427287111390666,
+          "by_hour_vol": 14.768326251601016
+        },
+        "real_blocks": {
+          "pooled": 3.8579136431827727,
+          "by_hour_vol": 10.811035723641673
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 823,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57721,
+      "scores": {
+        "original": {
+          "pooled": 2.6001219097721986,
+          "by_hour_vol": 11.606538121422709
+        },
+        "triplets": {
+          "pooled": 4.599430535840455,
+          "by_hour_vol": 13.035266382628922
+        },
+        "legs": {
+          "pooled": 3.434270806651993,
+          "by_hour_vol": 12.90688914932167
+        },
+        "real_blocks": {
+          "pooled": 4.983469404892562,
+          "by_hour_vol": 11.586647551736236
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 814,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57722,
+      "scores": {
+        "original": {
+          "pooled": 3.6569993667078604,
+          "by_hour_vol": 12.218228382564932
+        },
+        "triplets": {
+          "pooled": 4.908496818443613,
+          "by_hour_vol": 13.18829635643283
+        },
+        "legs": {
+          "pooled": 3.525340571509452,
+          "by_hour_vol": 12.639469565295471
+        },
+        "real_blocks": {
+          "pooled": 4.667882265391021,
+          "by_hour_vol": 12.012632496430243
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57723,
+      "scores": {
+        "original": {
+          "pooled": 4.2155772486239265,
+          "by_hour_vol": 12.685696220915517
+        },
+        "triplets": {
+          "pooled": 1.7629288022858305,
+          "by_hour_vol": 12.041104205730926
+        },
+        "legs": {
+          "pooled": 4.098833756026976,
+          "by_hour_vol": 13.235525365188197
+        },
+        "real_blocks": {
+          "pooled": 5.1331913168170376,
+          "by_hour_vol": 12.195961383620364
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 812,
+        "cells": 85
+      }
+    }
+  ]
+}

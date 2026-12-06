@@ -8,5 +8,10 @@
   {"id":"574-segment-quotes","requires":{"573-minute-library":"research_library_only"},"module":"tools.role574_segment_quotes","args":["compare"]},
   {"id":"575-minute-containment","requires":{"573-minute-library":"research_library_only"},"module":"tools.role574_segment_quotes","args":["restrict"]},
   {"id":"576-segment-net","requires":{"574-segment-quotes":"diagnostic_only","575-minute-containment":"geometry_diagnostic_only"},"module":"tools.role576_segment_net"},
-  {"id":"577-path-ablation","after":["576-segment-net"],"module":"tools.role577_path_ablation"}
+  {"id":"577-path-ablation","after":["576-segment-net"],"module":"tools.role577_path_ablation"},
+  {"id":"578-segment-order","after":["577-path-ablation"],"module":"tools.role578_sequence","args":["order"]},
+  {"id":"579-donor-selection","after":["578-segment-order"],"module":"tools.role578_sequence","args":["selection"]},
+  {"id":"580-inventory-control","requires":{"579-donor-selection":"diagnostic_only"},"module":"tools.role580_sequence_controls","args":["inventory"]},
+  {"id":"581-clock-control","requires":{"578-segment-order":"diagnostic_only"},"module":"tools.role580_sequence_controls","args":["clock"]},
+  {"id":"582-donor-partition","requires":{"580-inventory-control":"diagnostic_only"},"module":"tools.role582_donor_partition"}
 ]

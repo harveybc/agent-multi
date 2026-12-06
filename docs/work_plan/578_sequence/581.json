@@ -1,0 +1,457 @@
+{
+  "decision": "diagnostic_only",
+  "mode": "clock",
+  "n": 1010,
+  "summary": {
+    "pooled": {
+      "medians": [
+        4.393167637469269,
+        4.393167637469269
+      ],
+      "paired_delta": 0.0,
+      "worse": 0
+    },
+    "by_hour_vol": {
+      "medians": [
+        11.494102698832826,
+        11.340761486057659
+      ],
+      "paired_delta": 0.09394026446981396,
+      "worse": 13
+    }
+  },
+  "runs": [
+    {
+      "seed": 57700,
+      "scores": {
+        "control": {
+          "pooled": 4.5611399976212885,
+          "by_hour_vol": 11.268218727705856
+        },
+        "changed": {
+          "pooled": 4.5611399976212885,
+          "by_hour_vol": 12.024264666026586
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 830,
+        "cells": 90
+      }
+    },
+    {
+      "seed": 57701,
+      "scores": {
+        "control": {
+          "pooled": 3.2350371486062803,
+          "by_hour_vol": 12.062606320983596
+        },
+        "changed": {
+          "pooled": 3.2350371486062803,
+          "by_hour_vol": 11.306199306411957
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57702,
+      "scores": {
+        "control": {
+          "pooled": 3.3812737804459534,
+          "by_hour_vol": 11.115242540082573
+        },
+        "changed": {
+          "pooled": 3.3812737804459534,
+          "by_hour_vol": 11.23634180731757
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 824,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57703,
+      "scores": {
+        "control": {
+          "pooled": 2.720092755144936,
+          "by_hour_vol": 11.71461440933413
+        },
+        "changed": {
+          "pooled": 2.720092755144936,
+          "by_hour_vol": 12.058525199541531
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 830,
+        "cells": 90
+      }
+    },
+    {
+      "seed": 57704,
+      "scores": {
+        "control": {
+          "pooled": 3.86013504591042,
+          "by_hour_vol": 11.205281133564368
+        },
+        "changed": {
+          "pooled": 3.86013504591042,
+          "by_hour_vol": 11.464559973756035
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 830,
+        "cells": 90
+      }
+    },
+    {
+      "seed": 57705,
+      "scores": {
+        "control": {
+          "pooled": 3.7984946166448865,
+          "by_hour_vol": 11.259070776557824
+        },
+        "changed": {
+          "pooled": 3.7984946166448865,
+          "by_hour_vol": 10.94394187093082
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 827,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57706,
+      "scores": {
+        "control": {
+          "pooled": 4.728393215130574,
+          "by_hour_vol": 12.13518561110562
+        },
+        "changed": {
+          "pooled": 4.728393215130574,
+          "by_hour_vol": 11.666926786089698
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57707,
+      "scores": {
+        "control": {
+          "pooled": 4.231467611709016,
+          "by_hour_vol": 11.24183643551817
+        },
+        "changed": {
+          "pooled": 4.231467611709016,
+          "by_hour_vol": 11.073973154138951
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 827,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57708,
+      "scores": {
+        "control": {
+          "pooled": 4.876389608303388,
+          "by_hour_vol": 11.636446859739705
+        },
+        "changed": {
+          "pooled": 4.876389608303388,
+          "by_hour_vol": 11.936897498178032
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 830,
+        "cells": 90
+      }
+    },
+    {
+      "seed": 57709,
+      "scores": {
+        "control": {
+          "pooled": 3.601964415394152,
+          "by_hour_vol": 11.943528172501987
+        },
+        "changed": {
+          "pooled": 3.601964415394152,
+          "by_hour_vol": 11.222566479995502
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 824,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57710,
+      "scores": {
+        "control": {
+          "pooled": 4.554867663229523,
+          "by_hour_vol": 10.654444671550596
+        },
+        "changed": {
+          "pooled": 4.554867663229523,
+          "by_hour_vol": 10.975029149852798
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 830,
+        "cells": 90
+      }
+    },
+    {
+      "seed": 57711,
+      "scores": {
+        "control": {
+          "pooled": 4.559467818250615,
+          "by_hour_vol": 11.473314479743431
+        },
+        "changed": {
+          "pooled": 4.559467818250615,
+          "by_hour_vol": 11.37532366570336
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 830,
+        "cells": 90
+      }
+    },
+    {
+      "seed": 57712,
+      "scores": {
+        "control": {
+          "pooled": 3.7916402022322755,
+          "by_hour_vol": 10.650747039288023
+        },
+        "changed": {
+          "pooled": 3.7916402022322755,
+          "by_hour_vol": 11.275932086010979
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57713,
+      "scores": {
+        "control": {
+          "pooled": 3.3547435989791063,
+          "by_hour_vol": 11.571554916252083
+        },
+        "changed": {
+          "pooled": 3.3547435989791063,
+          "by_hour_vol": 11.063781631300687
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57714,
+      "scores": {
+        "control": {
+          "pooled": 3.7737314920430998,
+          "by_hour_vol": 11.515680258931015
+        },
+        "changed": {
+          "pooled": 3.7737314920430998,
+          "by_hour_vol": 11.627168669303645
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 817,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57715,
+      "scores": {
+        "control": {
+          "pooled": 4.763986238893238,
+          "by_hour_vol": 11.338503678707006
+        },
+        "changed": {
+          "pooled": 4.763986238893238,
+          "by_hour_vol": 11.921716147951976
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57716,
+      "scores": {
+        "control": {
+          "pooled": 4.6509344026586765,
+          "by_hour_vol": 12.12783425592564
+        },
+        "changed": {
+          "pooled": 4.6509344026586765,
+          "by_hour_vol": 11.007526428265107
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 824,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57717,
+      "scores": {
+        "control": {
+          "pooled": 4.807032479881547,
+          "by_hour_vol": 11.514890917922223
+        },
+        "changed": {
+          "pooled": 4.807032479881547,
+          "by_hour_vol": 11.797897171551243
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 827,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57718,
+      "scores": {
+        "control": {
+          "pooled": 4.71104692731677,
+          "by_hour_vol": 11.02812673786115
+        },
+        "changed": {
+          "pooled": 4.71104692731677,
+          "by_hour_vol": 11.21057708175342
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57719,
+      "scores": {
+        "control": {
+          "pooled": 3.926077789609459,
+          "by_hour_vol": 11.340713252295972
+        },
+        "changed": {
+          "pooled": 3.926077789609459,
+          "by_hour_vol": 10.887282236039216
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 824,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57720,
+      "scores": {
+        "control": {
+          "pooled": 3.8579136431827727,
+          "by_hour_vol": 10.84028720263957
+        },
+        "changed": {
+          "pooled": 3.8579136431827727,
+          "by_hour_vol": 11.024830870580438
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 830,
+        "cells": 90
+      }
+    },
+    {
+      "seed": 57721,
+      "scores": {
+        "control": {
+          "pooled": 4.983469404892562,
+          "by_hour_vol": 11.562207641856103
+        },
+        "changed": {
+          "pooled": 4.983469404892562,
+          "by_hour_vol": 11.51299213496433
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 827,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57722,
+      "scores": {
+        "control": {
+          "pooled": 4.667882265391021,
+          "by_hour_vol": 12.079120859192036
+        },
+        "changed": {
+          "pooled": 4.667882265391021,
+          "by_hour_vol": 12.155512977759034
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 827,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57723,
+      "scores": {
+        "control": {
+          "pooled": 5.1331913168170376,
+          "by_hour_vol": 12.144890933382747
+        },
+        "changed": {
+          "pooled": 5.1331913168170376,
+          "by_hour_vol": 11.712142178312716
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 827,
+        "cells": 89
+      }
+    }
+  ]
+}

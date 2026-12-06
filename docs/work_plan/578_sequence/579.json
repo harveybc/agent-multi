@@ -1,0 +1,473 @@
+{
+  "real_donors": 1891,
+  "selected_donors": 684,
+  "fit_blocks": 360,
+  "decision": "diagnostic_only",
+  "mode": "selection",
+  "n": 1010,
+  "vol_cuts_bp": [
+    4.250320251783239,
+    6.597717907152134
+  ],
+  "origins_sha256": "796ee7fda008ae4f1e6b40a19c87efe80e1946417f81deef9329bc63fe62d9e6",
+  "summary": {
+    "all_donors": {
+      "pooled": {
+        "median": 4.393167637469269,
+        "paired_delta": 0.0,
+        "improved": 0
+      },
+      "by_hour_vol": {
+        "median": 11.509623362175804,
+        "paired_delta": 0.0,
+        "improved": 0
+      }
+    },
+    "selected_donors": {
+      "pooled": {
+        "median": 5.50602938020728,
+        "paired_delta": 1.1730526624892037,
+        "improved": 1
+      },
+      "by_hour_vol": {
+        "median": 12.395760801919065,
+        "paired_delta": 0.947919322944383,
+        "improved": 1
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 57700,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.5611399976212885,
+          "by_hour_vol": 11.414618383907799
+        },
+        "selected_donors": {
+          "pooled": 5.469154773096974,
+          "by_hour_vol": 12.056254107624865
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 808,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57701,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.2350371486062803,
+          "by_hour_vol": 12.062606320983596
+        },
+        "selected_donors": {
+          "pooled": 4.846684493371579,
+          "by_hour_vol": 12.235527280824012
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57702,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.3812737804459534,
+          "by_hour_vol": 11.132147510657026
+        },
+        "selected_donors": {
+          "pooled": 3.805990742121546,
+          "by_hour_vol": 12.058490551902436
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57703,
+      "scores": {
+        "all_donors": {
+          "pooled": 2.720092755144936,
+          "by_hour_vol": 11.729212521364541
+        },
+        "selected_donors": {
+          "pooled": 5.68810230709589,
+          "by_hour_vol": 13.523571500191077
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 810,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57704,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.86013504591042,
+          "by_hour_vol": 11.281484931069812
+        },
+        "selected_donors": {
+          "pooled": 5.187255743977922,
+          "by_hour_vol": 11.969449379847799
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 808,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57705,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.7984946166448865,
+          "by_hour_vol": 11.328841818351272
+        },
+        "selected_donors": {
+          "pooled": 5.5040523837433035,
+          "by_hour_vol": 12.519329481061087
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 806,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57706,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.728393215130574,
+          "by_hour_vol": 12.13518561110562
+        },
+        "selected_donors": {
+          "pooled": 5.8680748673418694,
+          "by_hour_vol": 12.893388863367303
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57707,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.231467611709016,
+          "by_hour_vol": 11.270974203709855
+        },
+        "selected_donors": {
+          "pooled": 6.187034399424399,
+          "by_hour_vol": 12.738623279611781
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57708,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.876389608303388,
+          "by_hour_vol": 11.65638769913214
+        },
+        "selected_donors": {
+          "pooled": 6.0828132810705,
+          "by_hour_vol": 13.246333448117364
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57709,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.601964415394152,
+          "by_hour_vol": 11.924080945342272
+        },
+        "selected_donors": {
+          "pooled": 5.564506382148044,
+          "by_hour_vol": 12.492266689490299
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 813,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57710,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.554867663229523,
+          "by_hour_vol": 10.683797866709927
+        },
+        "selected_donors": {
+          "pooled": 4.723553217095217,
+          "by_hour_vol": 12.260793278400422
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57711,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.559467818250615,
+          "by_hour_vol": 11.620614409797605
+        },
+        "selected_donors": {
+          "pooled": 6.322094093781228,
+          "by_hour_vol": 12.778981605637435
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 809,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57712,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.7916402022322755,
+          "by_hour_vol": 10.650747039288023
+        },
+        "selected_donors": {
+          "pooled": 5.596869579680781,
+          "by_hour_vol": 12.253691695897269
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57713,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.3547435989791063,
+          "by_hour_vol": 11.553495768083996
+        },
+        "selected_donors": {
+          "pooled": 4.886240567115694,
+          "by_hour_vol": 12.297189540075042
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 816,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57714,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.7737314920430998,
+          "by_hour_vol": 11.667750963502066
+        },
+        "selected_donors": {
+          "pooled": 5.667455926714234,
+          "by_hour_vol": 12.186331362763037
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 797,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57715,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.763986238893238,
+          "by_hour_vol": 11.338503678707006
+        },
+        "selected_donors": {
+          "pooled": 5.679746935528561,
+          "by_hour_vol": 12.01669656479401
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57716,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.6509344026586765,
+          "by_hour_vol": 12.240715925564787
+        },
+        "selected_donors": {
+          "pooled": 5.406936910929429,
+          "by_hour_vol": 12.73591852514997
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 808,
+        "cells": 86
+      }
+    },
+    {
+      "seed": 57717,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.807032479881547,
+          "by_hour_vol": 11.56321608098473
+        },
+        "selected_donors": {
+          "pooled": 5.35332901956901,
+          "by_hour_vol": 13.65840138222408
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57718,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.71104692731677,
+          "by_hour_vol": 11.122154187131695
+        },
+        "selected_donors": {
+          "pooled": 5.3234732388147235,
+          "by_hour_vol": 12.86161541453721
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 805,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57719,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.926077789609459,
+          "by_hour_vol": 11.329759309704476
+        },
+        "selected_donors": {
+          "pooled": 5.66174744133738,
+          "by_hour_vol": 12.299254914347832
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 802,
+        "cells": 85
+      }
+    },
+    {
+      "seed": 57720,
+      "scores": {
+        "all_donors": {
+          "pooled": 3.8579136431827727,
+          "by_hour_vol": 10.855402831988972
+        },
+        "selected_donors": {
+          "pooled": 4.96230949173899,
+          "by_hour_vol": 12.602006621854716
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 89
+      }
+    },
+    {
+      "seed": 57721,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.983469404892562,
+          "by_hour_vol": 11.46575095626761
+        },
+        "selected_donors": {
+          "pooled": 3.7909914850279596,
+          "by_hour_vol": 10.842986762559875
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 817,
+        "cells": 87
+      }
+    },
+    {
+      "seed": 57722,
+      "scores": {
+        "all_donors": {
+          "pooled": 4.667882265391021,
+          "by_hour_vol": 12.059902378443697
+        },
+        "selected_donors": {
+          "pooled": 5.508006376671256,
+          "by_hour_vol": 13.216778464443136
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      }
+    },
+    {
+      "seed": 57723,
+      "scores": {
+        "all_donors": {
+          "pooled": 5.1331913168170376,
+          "by_hour_vol": 11.828707929675442
+        },
+        "selected_donors": {
+          "pooled": 5.8626036349981465,
+          "by_hour_vol": 12.271821870005136
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 815,
+        "cells": 86
+      }
+    }
+  ]
+}
