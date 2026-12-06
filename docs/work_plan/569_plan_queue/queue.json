@@ -1,0 +1,6 @@
+[
+  {"id":"568-history","receipt":"docs/work_plan/568_history_queue/RESULT.json"},
+  {"id":"569-hour-parity","after":["568-history"],"module":"tools.role569_quote_grain","args":["parity"]},
+  {"id":"570-execution-grain","after":["568-history"],"module":"tools.role569_quote_grain","args":["execution"]},
+  {"id":"571-minute-fixture","requires":{"570-execution-grain":"minute_required"},"module":"tools.role569_quote_grain","args":["fixture"]}
+]
