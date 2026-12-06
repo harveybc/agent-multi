@@ -1,0 +1,178 @@
+{
+  "decision": "paired_ledger_only_no_promotion",
+  "capital_usd": 10000,
+  "rows": [
+    {
+      "seed": 7,
+      "orders": {
+        "forward": {
+          "sums": {
+            "net": -113.39074499999259,
+            "direct": -94.11381999998846,
+            "later_fixed_only": 99.37608500000015,
+            "later_native_only": -100.76534500000358,
+            "other_matched": -17.887665000000684,
+            "gross": -39.86183999999276,
+            "spread_usd": 15.8149,
+            "slippage_usd": 17.39477,
+            "commission_usd": 26.42982999999999,
+            "financing_usd": 13.889405
+          },
+          "positive": 14,
+          "negative": 12,
+          "neutral": 21,
+          "examples": [
+            {
+              "time": "2024-07-01T16:00:00+00:00",
+              "pos": 0,
+              "native": 0,
+              "fixed": 1,
+              "delta": 90.87119000000392,
+              "direct": 40.98600000000452,
+              "fixed_direct": 40.98600000000452,
+              "native_direct": 0.0
+            },
+            {
+              "time": "2024-04-16T18:00:00+00:00",
+              "pos": 0,
+              "native": 0,
+              "fixed": 2,
+              "delta": -106.50453500000611,
+              "direct": -51.59402500000296,
+              "fixed_direct": -51.59402500000296,
+              "native_direct": 0.0
+            }
+          ]
+        },
+        "reverse": {
+          "sums": {
+            "net": -113.39074499999262,
+            "direct": -116.95568499998905,
+            "later_fixed_only": 100.32762500000008,
+            "later_native_only": -76.87713000000288,
+            "other_matched": -19.885555000000803,
+            "gross": -39.861839999992675,
+            "spread_usd": 15.814900000000002,
+            "slippage_usd": 17.39477,
+            "commission_usd": 26.429829999999992,
+            "financing_usd": 13.889405
+          },
+          "positive": 12,
+          "negative": 13,
+          "neutral": 22,
+          "examples": [
+            {
+              "time": "2024-07-01T16:00:00+00:00",
+              "pos": 0,
+              "native": 0,
+              "fixed": 1,
+              "delta": 92.05635500000407,
+              "direct": 41.62140000000459,
+              "fixed_direct": 41.62140000000459,
+              "native_direct": 0.0
+            },
+            {
+              "time": "2024-04-10T17:00:00+00:00",
+              "pos": 0,
+              "native": 0,
+              "fixed": 2,
+              "delta": -57.72974500000439,
+              "direct": -51.9223600000041,
+              "fixed_direct": -51.9223600000041,
+              "native_direct": 0.0
+            }
+          ]
+        }
+      },
+      "changed_attribution_sign": 2,
+      "opposite_sign": 1,
+      "max_usd_order_sensitivity": 80.44056000000501
+    },
+    {
+      "seed": 19,
+      "orders": {
+        "forward": {
+          "sums": {
+            "net": 209.59120000001263,
+            "direct": 187.3532500000218,
+            "later_fixed_only": -209.24290500000785,
+            "later_native_only": 231.20334999999847,
+            "other_matched": 0.2775050000001608,
+            "gross": 277.0872650000126,
+            "spread_usd": 16.670505,
+            "slippage_usd": 13.866960000000002,
+            "commission_usd": 28.84055999999999,
+            "financing_usd": 8.118040000000002
+          },
+          "positive": 21,
+          "negative": 9,
+          "neutral": 47,
+          "examples": [
+            {
+              "time": "2024-11-06T17:00:00+00:00",
+              "pos": 1,
+              "native": 0,
+              "fixed": 2,
+              "delta": 52.52324000000147,
+              "direct": 3.605700000003857,
+              "fixed_direct": -18.028499999999216,
+              "native_direct": -21.634200000003077
+            },
+            {
+              "time": "2024-05-22T14:00:00+00:00",
+              "pos": 0,
+              "native": 0,
+              "fixed": 2,
+              "delta": -72.27078500000394,
+              "direct": 19.11475000000104,
+              "fixed_direct": 19.11475000000104,
+              "native_direct": 0.0
+            }
+          ]
+        },
+        "reverse": {
+          "sums": {
+            "net": 209.5912000000126,
+            "direct": 48.55779500002501,
+            "later_fixed_only": 26.465084999990147,
+            "later_native_only": 133.71671999999703,
+            "other_matched": 0.8516000000004138,
+            "gross": 277.08726500001256,
+            "spread_usd": 16.670505000000002,
+            "slippage_usd": 13.866959999999999,
+            "commission_usd": 28.840559999999986,
+            "financing_usd": 8.11804
+          },
+          "positive": 20,
+          "negative": 10,
+          "neutral": 47,
+          "examples": [
+            {
+              "time": "2024-08-15T11:00:00+00:00",
+              "pos": 0,
+              "native": 0,
+              "fixed": 2,
+              "delta": 48.012510000001726,
+              "direct": 45.31008000000159,
+              "fixed_direct": 45.31008000000159,
+              "native_direct": 0.0
+            },
+            {
+              "time": "2024-08-27T08:00:00+00:00",
+              "pos": 1,
+              "native": 0,
+              "fixed": 2,
+              "delta": -57.7620150000013,
+              "direct": -8.163319999999926,
+              "fixed_direct": 3.896129999997967,
+              "native_direct": 12.059449999997891
+            }
+          ]
+        }
+      },
+      "changed_attribution_sign": 4,
+      "opposite_sign": 2,
+      "max_usd_order_sensitivity": 101.48643499999724
+    }
+  ]
+}

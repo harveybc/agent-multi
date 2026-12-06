@@ -161,3 +161,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Contraste funcional de pesos y cola H6:** [597-598](597_weights/README.md). SAC (cuatro años): el retorno de validación pasó de +14,28 a -2,75 % y de +0,83 a -14,31 %; el deterioro no se atribuye solo al cabezal. En 568, dos de cuatro campeones superan marginalmente la salida constante inicial. Cintas de 21 h: defecto de cola en 2020 y exceso en 2021. Sin promoción.
 
 **Actualizaciones SAC con crítico fijo:** [599](599_critic_fork/README.md). En 128 actualizaciones pareadas, fijarlo reduce los cambios de señal de 57 a 18 y de 122 a 45, pero su efecto sobre retorno de validación es -1,13 y +2,10 puntos frente a la actualización nativa. No adoptar como corrección general.
+
+**Atribución de decisiones:** [600](600_decision_ledger/README.md). Dos órdenes de sustitución reconcilian -113,39 y +209,59 USD. En 123 de 124 discrepancias el nativo pidió NOP y el fijo una dirección. El coste adicional fue positivo en ambas semillas; el movimiento bruto cambió de signo. El beneficio de la orden aislada puede contradecir el beneficio de la cuenta.

@@ -158,6 +158,7 @@ def run(seed, dest):
         print(seed,step,[(k,results[k]['VALIDATION']['ret']) for k in arms],flush=True)
     dest.mkdir(parents=True,exist_ok=True)
     p.write(dest/f'seed-{seed}.json',report)
+    return pair, obs['VALIDATION']
 
 
 if __name__=='__main__':
