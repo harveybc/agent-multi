@@ -13,5 +13,8 @@
   {"id":"579-donor-selection","after":["578-segment-order"],"module":"tools.role578_sequence","args":["selection"]},
   {"id":"580-inventory-control","requires":{"579-donor-selection":"diagnostic_only"},"module":"tools.role580_sequence_controls","args":["inventory"]},
   {"id":"581-clock-control","requires":{"578-segment-order":"diagnostic_only"},"module":"tools.role580_sequence_controls","args":["clock"]},
-  {"id":"582-donor-partition","requires":{"580-inventory-control":"diagnostic_only"},"module":"tools.role582_donor_partition"}
+  {"id":"582-donor-partition","requires":{"580-inventory-control":"diagnostic_only"},"module":"tools.role582_donor_partition"},
+  {"id":"583-window-mixture","requires":{"582-donor-partition":"diagnostic_only"},"module":"tools.role583_window_mixture","args":["mix"]},
+  {"id":"584-mixture-weeks","requires":{"583-window-mixture":"window_diagnostic_only"},"module":"tools.role583_window_mixture","args":["weeks"]},
+  {"id":"585-mixture-excursions","requires":{"583-window-mixture":"window_diagnostic_only"},"module":"tools.role585_mixture_excursions"}
 ]

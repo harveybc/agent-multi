@@ -1,0 +1,57 @@
+{
+  "decision": "no_policy_training",
+  "weeks": 52,
+  "quarterly": {
+    "1": {
+      "n": 197,
+      "delta": {
+        "original": -1.7079763397833183,
+        "unconditioned_mix": -1.424181440043835,
+        "real_blocks": -2.342114013319689
+      }
+    },
+    "2": {
+      "n": 261,
+      "delta": {
+        "original": -1.7573914617548612,
+        "unconditioned_mix": -0.3513189408338917,
+        "real_blocks": 0.5182699860312314
+      }
+    },
+    "3": {
+      "n": 323,
+      "delta": {
+        "original": -1.077050158454742,
+        "unconditioned_mix": -0.3739110600697295,
+        "real_blocks": -0.7314695835688236
+      }
+    },
+    "4": {
+      "n": 229,
+      "delta": {
+        "original": -1.6467028318141923,
+        "unconditioned_mix": -0.7971844781600437,
+        "real_blocks": -1.309853933840706
+      }
+    }
+  },
+  "median_delta": {
+    "original": -1.5925756540386997,
+    "unconditioned_mix": -1.2218060001854645,
+    "real_blocks": -1.8976780094851406
+  },
+  "weekly_ci95": {
+    "original": [
+      -2.4542276056909897,
+      -0.5584012561574151
+    ],
+    "unconditioned_mix": [
+      -1.5731620070511279,
+      -0.17972928391208648
+    ],
+    "real_blocks": [
+      -2.223303850521536,
+      0.08991262910479879
+    ]
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "decision": "window_diagnostic_only",
+  "n": 1010,
+  "origins_sha256": "796ee7fda008ae4f1e6b40a19c87efe80e1946417f81deef9329bc63fe62d9e6",
+  "fit_counts": {
+    "inside": 684,
+    "crossing": 171,
+    "partial": 278,
+    "uncovered": 758
+  },
+  "quotas": {
+    "inside": 365,
+    "crossing": 91,
+    "partial": 149,
+    "uncovered": 405
+  },
+  "packet_sha256": "154a7dd0634332a95d8ebf91881013eada784f2f97c6964bf820f2655c0814dc",
+  "summary": {
+    "pooled": {
+      "original": 3.676845499504007,
+      "mixture": 2.4007748894983916,
+      "unconditioned_mix": 3.6141892771538484,
+      "real_blocks": 4.393167637469269
+    },
+    "by_hour_vol": {
+      "original": 12.766920093274315,
+      "mixture": 11.028217200424656,
+      "unconditioned_mix": 11.091297534005124,
+      "real_blocks": 11.358968649091427
+    }
+  },
+  "mixture_vs": {
+    "pooled": {
+      "original": {
+        "delta": -1.5925756540387006,
+        "wins": 21
+      },
+      "unconditioned_mix": {
+        "delta": -1.2218060001854651,
+        "wins": 24
+      },
+      "real_blocks": {
+        "delta": -1.8976780094851406,
+        "wins": 24
+      }
+    },
+    "by_hour_vol": {
+      "original": {
+        "delta": -2.031923249743448,
+        "wins": 24
+      },
+      "unconditioned_mix": {
+        "delta": -0.2879511150174654,
+        "wins": 16
+      },
+      "real_blocks": {
+        "delta": -0.5366285612415957,
+        "wins": 19
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 57700,
+      "scores": {
+        "original": {
+          "pooled": 3.4412117256854637,
+          "by_hour_vol": 11.598001220697403
+        },
+        "mixture": {
+          "pooled": 2.243534154874791,
+          "by_hour_vol": 10.781067460668613
+        },
+        "unconditioned_mix": {
+          "pooled": 3.964409881851454,
+          "by_hour_vol": 10.839404854594692
+        },
+        "real_blocks": {
+          "pooled": 4.5611399976212885,
+          "by_hour_vol": 11.237848239108033
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 824,
+        "cells": 87
+      },
+      "unique_replacement_donors": 437
+    },
+    {
+      "seed": 57701,
+      "scores": {
+        "original": {
+          "pooled": 6.805508602576986,
+          "by_hour_vol": 14.937455444437367
+        },
+        "mixture": {
+          "pooled": 3.0666836551261643,
+          "by_hour_vol": 11.958588237633295
+        },
+        "unconditioned_mix": {
+          "pooled": 4.108913034576382,
+          "by_hour_vol": 12.851915982346332
+        },
+        "real_blocks": {
+          "pooled": 3.2350371486062803,
+          "by_hour_vol": 12.107558917093623
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 817,
+        "cells": 87
+      },
+      "unique_replacement_donors": 427
+    },
+    {
+      "seed": 57702,
+      "scores": {
+        "original": {
+          "pooled": 3.688816507561273,
+          "by_hour_vol": 12.408559547430176
+        },
+        "mixture": {
+          "pooled": 1.9403772813210232,
+          "by_hour_vol": 10.361071599999693
+        },
+        "unconditioned_mix": {
+          "pooled": 2.5713026007590996,
+          "by_hour_vol": 10.210421097710952
+        },
+        "real_blocks": {
+          "pooled": 3.3812737804459534,
+          "by_hour_vol": 11.062882513934762
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 87
+      },
+      "unique_replacement_donors": 424
+    },
+    {
+      "seed": 57703,
+      "scores": {
+        "original": {
+          "pooled": 3.8390557162773793,
+          "by_hour_vol": 12.793471896984876
+        },
+        "mixture": {
+          "pooled": 2.225115679928861,
+          "by_hour_vol": 11.157519957704908
+        },
+        "unconditioned_mix": {
+          "pooled": 2.918582525879289,
+          "by_hour_vol": 10.78575427300084
+        },
+        "real_blocks": {
+          "pooled": 2.720092755144936,
+          "by_hour_vol": 11.711207400307872
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 823,
+        "cells": 88
+      },
+      "unique_replacement_donors": 414
+    },
+    {
+      "seed": 57704,
+      "scores": {
+        "original": {
+          "pooled": 4.437768159359041,
+          "by_hour_vol": 13.220420227535076
+        },
+        "mixture": {
+          "pooled": 2.7094358114659527,
+          "by_hour_vol": 11.087391923569902
+        },
+        "unconditioned_mix": {
+          "pooled": 3.890341504695415,
+          "by_hour_vol": 11.080405502569278
+        },
+        "real_blocks": {
+          "pooled": 3.86013504591042,
+          "by_hour_vol": 11.31651391016
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 812,
+        "cells": 85
+      },
+      "unique_replacement_donors": 413
+    },
+    {
+      "seed": 57705,
+      "scores": {
+        "original": {
+          "pooled": 4.893955303397237,
+          "by_hour_vol": 14.675080754028043
+        },
+        "mixture": {
+          "pooled": 3.0101121777199196,
+          "by_hour_vol": 11.946995129108958
+        },
+        "unconditioned_mix": {
+          "pooled": 3.3479857796581594,
+          "by_hour_vol": 11.398716204229848
+        },
+        "real_blocks": {
+          "pooled": 3.7984946166448865,
+          "by_hour_vol": 11.324154068372303
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 87
+      },
+      "unique_replacement_donors": 408
+    },
+    {
+      "seed": 57706,
+      "scores": {
+        "original": {
+          "pooled": 1.7067070223769767,
+          "by_hour_vol": 12.752419817934271
+        },
+        "mixture": {
+          "pooled": 2.7304494795548826,
+          "by_hour_vol": 11.191080354825512
+        },
+        "unconditioned_mix": {
+          "pooled": 3.753531987924383,
+          "by_hour_vol": 11.394613177558984
+        },
+        "real_blocks": {
+          "pooled": 4.728393215130574,
+          "by_hour_vol": 12.154029151078873
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 87
+      },
+      "unique_replacement_donors": 437
+    },
+    {
+      "seed": 57707,
+      "scores": {
+        "original": {
+          "pooled": 4.489077343199647,
+          "by_hour_vol": 13.805733812153369
+        },
+        "mixture": {
+          "pooled": 2.8000377410363764,
+          "by_hour_vol": 10.300615400093681
+        },
+        "unconditioned_mix": {
+          "pooled": 3.7026968543696834,
+          "by_hour_vol": 10.774505931930804
+        },
+        "real_blocks": {
+          "pooled": 4.231467611709016,
+          "by_hour_vol": 10.978574282646907
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 87
+      },
+      "unique_replacement_donors": 426
+    },
+    {
+      "seed": 57708,
+      "scores": {
+        "original": {
+          "pooled": 2.473756675920617,
+          "by_hour_vol": 13.799636004039465
+        },
+        "mixture": {
+          "pooled": 1.7117757639055629,
+          "by_hour_vol": 10.969042477279409
+        },
+        "unconditioned_mix": {
+          "pooled": 3.0884202464960793,
+          "by_hour_vol": 11.341411884580868
+        },
+        "real_blocks": {
+          "pooled": 4.876389608303388,
+          "by_hour_vol": 11.630474511992471
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 820,
+        "cells": 87
+      },
+      "unique_replacement_donors": 420
+    },
+    {
+      "seed": 57709,
+      "scores": {
+        "original": {
+          "pooled": 3.483001733848137,
+          "by_hour_vol": 11.773533323907747
+        },
+        "mixture": {
+          "pooled": 2.5931626774658976,
+          "by_hour_vol": 10.45658974306234
+        },
+        "unconditioned_mix": {
+          "pooled": 4.174323829307846,
+          "by_hour_vol": 11.53216812918533
+        },
+        "real_blocks": {
+          "pooled": 3.601964415394152,
+          "by_hour_vol": 11.943528172501987
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 824,
+        "cells": 89
+      },
+      "unique_replacement_donors": 427
+    },
+    {
+      "seed": 57710,
+      "scores": {
+        "original": {
+          "pooled": 4.026965953766973,
+          "by_hour_vol": 11.686544386053027
+        },
+        "mixture": {
+          "pooled": 2.0679937765664724,
+          "by_hour_vol": 11.458297653250929
+        },
+        "unconditioned_mix": {
+          "pooled": 3.4105572217717435,
+          "by_hour_vol": 10.950758746806184
+        },
+        "real_blocks": {
+          "pooled": 4.554867663229523,
+          "by_hour_vol": 10.718821647797721
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 820,
+        "cells": 87
+      },
+      "unique_replacement_donors": 419
+    },
+    {
+      "seed": 57711,
+      "scores": {
+        "original": {
+          "pooled": 6.067394015203965,
+          "by_hour_vol": 15.408578250521415
+        },
+        "mixture": {
+          "pooled": 3.697102051752442,
+          "by_hour_vol": 11.691178497929332
+        },
+        "unconditioned_mix": {
+          "pooled": 6.034180357715139,
+          "by_hour_vol": 12.38310529611249
+        },
+        "real_blocks": {
+          "pooled": 4.559467818250615,
+          "by_hour_vol": 11.272085624727799
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 815,
+        "cells": 87
+      },
+      "unique_replacement_donors": 420
+    },
+    {
+      "seed": 57712,
+      "scores": {
+        "original": {
+          "pooled": 4.038765875418709,
+          "by_hour_vol": 12.49461404518699
+        },
+        "mixture": {
+          "pooled": 1.9942279188376861,
+          "by_hour_vol": 11.729611298796476
+        },
+        "unconditioned_mix": {
+          "pooled": 3.1242445023385685,
+          "by_hour_vol": 11.049386291236814
+        },
+        "real_blocks": {
+          "pooled": 3.7916402022322755,
+          "by_hour_vol": 10.650747039288023
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 89
+      },
+      "unique_replacement_donors": 434
+    },
+    {
+      "seed": 57713,
+      "scores": {
+        "original": {
+          "pooled": 3.655328596038749,
+          "by_hour_vol": 11.848904679313435
+        },
+        "mixture": {
+          "pooled": 2.6702875021837973,
+          "by_hour_vol": 11.286806720228851
+        },
+        "unconditioned_mix": {
+          "pooled": 3.0979066882159816,
+          "by_hour_vol": 11.48682690056089
+        },
+        "real_blocks": {
+          "pooled": 3.3547435989791063,
+          "by_hour_vol": 11.535568254552313
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 816,
+        "cells": 86
+      },
+      "unique_replacement_donors": 434
+    },
+    {
+      "seed": 57714,
+      "scores": {
+        "original": {
+          "pooled": 3.6648744914467413,
+          "by_hour_vol": 12.802220853503869
+        },
+        "mixture": {
+          "pooled": 2.8919188540825025,
+          "by_hour_vol": 10.121180793711995
+        },
+        "unconditioned_mix": {
+          "pooled": 3.6534028310365176,
+          "by_hour_vol": 10.714161376108526
+        },
+        "real_blocks": {
+          "pooled": 3.7737314920430998,
+          "by_hour_vol": 11.313649819486594
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 811,
+        "cells": 86
+      },
+      "unique_replacement_donors": 427
+    },
+    {
+      "seed": 57715,
+      "scores": {
+        "original": {
+          "pooled": 4.55071780947774,
+          "by_hour_vol": 13.906730649187526
+        },
+        "mixture": {
+          "pooled": 2.6798616006776843,
+          "by_hour_vol": 12.277336867320907
+        },
+        "unconditioned_mix": {
+          "pooled": 4.37853001581073,
+          "by_hour_vol": 12.123555596338559
+        },
+        "real_blocks": {
+          "pooled": 4.763986238893238,
+          "by_hour_vol": 11.347375902373505
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 820,
+        "cells": 87
+      },
+      "unique_replacement_donors": 411
+    },
+    {
+      "seed": 57716,
+      "scores": {
+        "original": {
+          "pooled": 4.557173543665278,
+          "by_hour_vol": 12.891198768111359
+        },
+        "mixture": {
+          "pooled": 1.5521864048006633,
+          "by_hour_vol": 10.874840216054945
+        },
+        "unconditioned_mix": {
+          "pooled": 3.2170497505750966,
+          "by_hour_vol": 11.37467295422399
+        },
+        "real_blocks": {
+          "pooled": 4.6509344026586765,
+          "by_hour_vol": 12.024338297348473
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 816,
+        "cells": 86
+      },
+      "unique_replacement_donors": 424
+    },
+    {
+      "seed": 57717,
+      "scores": {
+        "original": {
+          "pooled": 2.5438322598716274,
+          "by_hour_vol": 14.754857489872537
+        },
+        "mixture": {
+          "pooled": 3.0214006262322215,
+          "by_hour_vol": 11.15138378286377
+        },
+        "unconditioned_mix": {
+          "pooled": 3.777400894483096,
+          "by_hour_vol": 11.868161880073995
+        },
+        "real_blocks": {
+          "pooled": 4.807032479881547,
+          "by_hour_vol": 11.51497858186457
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 824,
+        "cells": 88
+      },
+      "unique_replacement_donors": 430
+    },
+    {
+      "seed": 57718,
+      "scores": {
+        "original": {
+          "pooled": 2.2816949931982835,
+          "by_hour_vol": 12.355171895265059
+        },
+        "mixture": {
+          "pooled": 2.3390052799658667,
+          "by_hour_vol": 10.200498840826278
+        },
+        "unconditioned_mix": {
+          "pooled": 3.574975723271179,
+          "by_hour_vol": 11.094355125202654
+        },
+        "real_blocks": {
+          "pooled": 4.71104692731677,
+          "by_hour_vol": 11.02784129759151
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 822,
+        "cells": 88
+      },
+      "unique_replacement_donors": 425
+    },
+    {
+      "seed": 57719,
+      "scores": {
+        "original": {
+          "pooled": 3.252857261457862,
+          "by_hour_vol": 12.781420368614357
+        },
+        "mixture": {
+          "pooled": 1.6816459897289793,
+          "by_hour_vol": 10.599459416388662
+        },
+        "unconditioned_mix": {
+          "pooled": 2.889287546794597,
+          "by_hour_vol": 10.694001279481515
+        },
+        "real_blocks": {
+          "pooled": 3.926077789609459,
+          "by_hour_vol": 11.370561395809347
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 87
+      },
+      "unique_replacement_donors": 431
+    },
+    {
+      "seed": 57720,
+      "scores": {
+        "original": {
+          "pooled": 2.052604715773747,
+          "by_hour_vol": 12.327931320530094
+        },
+        "mixture": {
+          "pooled": 1.1174973360989187,
+          "by_hour_vol": 10.650479693893066
+        },
+        "unconditioned_mix": {
+          "pooled": 2.370891980919152,
+          "by_hour_vol": 10.403244080800713
+        },
+        "real_blocks": {
+          "pooled": 3.8579136431827727,
+          "by_hour_vol": 10.855402831988972
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 89
+      },
+      "unique_replacement_donors": 422
+    },
+    {
+      "seed": 57721,
+      "scores": {
+        "original": {
+          "pooled": 2.6001219097721986,
+          "by_hour_vol": 11.745518129729744
+        },
+        "mixture": {
+          "pooled": 1.1843109868338841,
+          "by_hour_vol": 10.606303369529998
+        },
+        "unconditioned_mix": {
+          "pooled": 3.2662186942491975,
+          "by_hour_vol": 11.088239942807594
+        },
+        "real_blocks": {
+          "pooled": 4.983469404892562,
+          "by_hour_vol": 11.609710829801584
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 87
+      },
+      "unique_replacement_donors": 426
+    },
+    {
+      "seed": 57722,
+      "scores": {
+        "original": {
+          "pooled": 3.6569993667078604,
+          "by_hour_vol": 12.218228382564932
+        },
+        "mixture": {
+          "pooled": 2.448097598266939,
+          "by_hour_vol": 11.493062816550015
+        },
+        "unconditioned_mix": {
+          "pooled": 4.495398001986552,
+          "by_hour_vol": 12.116903459240762
+        },
+        "real_blocks": {
+          "pooled": 4.667882265391021,
+          "by_hour_vol": 12.012632496430243
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 825,
+        "cells": 88
+      },
+      "unique_replacement_donors": 430
+    },
+    {
+      "seed": 57723,
+      "scores": {
+        "original": {
+          "pooled": 4.2155772486239265,
+          "by_hour_vol": 12.61606843318025
+        },
+        "mixture": {
+          "pooled": 2.353452180729844,
+          "by_hour_vol": 10.419010496493847
+        },
+        "unconditioned_mix": {
+          "pooled": 4.027129332662082,
+          "by_hour_vol": 11.015961989617763
+        },
+        "real_blocks": {
+          "pooled": 5.1331913168170376,
+          "by_hour_vol": 12.109479953733064
+        }
+      },
+      "coverage": {
+        "past": 830,
+        "scored": 819,
+        "cells": 86
+      },
+      "unique_replacement_donors": 427
+    }
+  ]
+}
