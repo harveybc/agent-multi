@@ -141,3 +141,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Controles por bloques del ajuste H6:** [566](566_margin_block_null/README.md). Ganancia real 0,01295, por debajo de P95 de rotación 0,01462 y P95 conservando horario 0,01697. Igualaron o superaron la ganancia 7/49 y 9/49 controles. No promover ni afinar esta cabeza; finaliza la comprobación de aprendibilidad propuesta en 548.
 
 **Inventario real, tarea 8:** [567](567_real_prefix/README.md). Se exportaron 2.101 aperturas hipotéticas USDJPY H6 anteriores a TRAIN con las mismas 66 entradas y etiquetas BUY/SELL verificadas. 5.600 → 7.701 ventanas (+37,52 %); no son ocho años completos. Contrastar añadir el prefijo sin cambiar la receta ni el monitor antes de generar datos sintéticos.
+
+**Contraste autónomo de historia real:** [568](568_history_queue/README.md). Dos secuencias de tres refits completos en GPU y recarga en CPU. Añadir 2.101 filas no redujo el MAE frente al original en ninguna semilla; delta medio +0,0002951 (IC cruza cero). Tampoco supera al control de igual número de actualizaciones por época. No extender la búsqueda en este monitor ni promover por esta prueba.

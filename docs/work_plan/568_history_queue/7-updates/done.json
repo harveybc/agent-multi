@@ -1,0 +1,16 @@
+{
+  "seed": 7,
+  "arm": "updates",
+  "device": "NVIDIA GeForce RTX 5090",
+  "stop": "patience",
+  "epochs": 179,
+  "monitor": 1.3763821125030518,
+  "champ": 1,
+  "init": "b93c3fbd380e276c7f6a9ec07a47796441c7f8d5858671114b99fb8074503ef6",
+  "files": {
+    "champion.pt": "9061a66f41ce800786725b45a0a767a4d010a8bcca081fbcba9864cd626295d3",
+    "epochs.csv": "c0af35b0a26cab03dd96edc0699ee10476db696a1e6ffe6d446fa1e7fdfb4df9",
+    "pred.csv": "21b00936173a5982b3d8a98bd1dc004e93c727c44bedfd46208ae7f6b7afba04",
+    "curves.png": "88d3c69de8bb79b96c9545e4b9e8c2e11692fb8d4755c59ea438f118b3b6b69e"
+  }
+}

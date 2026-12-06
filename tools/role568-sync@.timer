@@ -1,0 +1,10 @@
+[Unit]
+Description=Mirror history contrast receipts until verified
+
+[Timer]
+OnStartupSec=15s
+OnUnitInactiveSec=60s
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

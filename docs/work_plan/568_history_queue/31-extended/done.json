@@ -1,0 +1,16 @@
+{
+  "seed": 31,
+  "arm": "extended",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "stop": "patience",
+  "epochs": 179,
+  "monitor": 1.376992106437683,
+  "champ": 2,
+  "init": "b93c3fbd380e276c7f6a9ec07a47796441c7f8d5858671114b99fb8074503ef6",
+  "files": {
+    "champion.pt": "3e97ebb97a52d8df0ad6f54d2dd1496a5e30a6ababadc74ad334345f250bd63c",
+    "epochs.csv": "a98bb44b12c5b7d65c4e83de01bd0f6b26070b5391aa7d49d23f75344150624f",
+    "pred.csv": "a9d50d69a3824df069be571e521217352a90677dfcbfc406658601846c36fe70",
+    "curves.png": "a1161adcd8a1bffbc50687e07a1213921b2c844435b9b9854f65a57cf45010c8"
+  }
+}

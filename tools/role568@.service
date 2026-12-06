@@ -1,0 +1,14 @@
+[Unit]
+Description=Paired USDJPY history experiment seed %i
+ConditionPathExists=!%h/.local/share/role568-queue/RESULT.json
+StartLimitIntervalSec=600
+StartLimitBurst=4
+
+[Service]
+Type=exec
+ExecStart=/bin/bash %h/.local/share/role568-queue/role568_start.sh %i
+Restart=on-failure
+RestartSec=15
+
+[Install]
+WantedBy=default.target

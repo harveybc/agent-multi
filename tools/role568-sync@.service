@@ -1,0 +1,6 @@
+[Unit]
+Description=Collect completed history artifacts from %i
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash %h/.local/share/role568-tools/role568_collect.sh %i
