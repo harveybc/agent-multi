@@ -20,5 +20,6 @@
   {"id":"586-continuous-tape","requires":{"585-mixture-excursions":"window_shape_only"},"module":"tools.role586_continuous","args":["assemble"]},
   {"id":"587-continuous-inputs","requires":{"586-continuous-tape":"assembled"},"module":"tools.role586_continuous","args":["indicators"]},
   {"id":"588-continuous-weeks","requires":{"586-continuous-tape":"assembled"},"module":"tools.role586_continuous","args":["weeks"]},
-  {"id":"589-tape-provenance","requires":{"586-continuous-tape":"assembled"},"module":"tools.role589_tape_provenance"}
+  {"id":"589-tape-provenance","requires":{"586-continuous-tape":"assembled"},"module":"tools.role589_tape_provenance"},
+  {"campaign":"../590_block_campaign/campaign.json"}
 ]

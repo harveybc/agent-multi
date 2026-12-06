@@ -21,6 +21,23 @@ pero no hay experimento ejecutándose hasta registrar otro trabajo. No extrae
 órdenes de la prosa ni enciende GPUs por sí solo. Segunda invocación verificada:
 los seis recibos conservaron un intento, incluido el importado de 568.
 
+**Campañas con sucesores ejecutables (590+).** Registrar la campaña completa
+en la cola, con un manifiesto como [590](../590_block_campaign/campaign.json):
+trabajos, dependencias, ramas de éxito y descarte, y un único informe terminal
+alcanzable desde todos los pasos. No dejar un contraste aprobado descrito
+únicamente como «siguiente» en prosa. El validador rechaza hojas huérfanas.
+El temporizador despacha toda la ruta aplicable en una invocación; no necesita
+una confirmación por paso. Una interrupción puede repetir el trabajo en curso,
+no los que ya tengan recibo satisfactorio. No se crean investigaciones nuevas
+ni se promocionan políticas implícitamente al agotar el manifiesto.
+
+Comprobación sin ejecutar trabajos: `python -m tools.role569_plan_queue --check`.
+Estado sin despachar: `python -m tools.role569_plan_queue --status` (proceso
+activo comprobado por PID y argumento de destino, más el último despacho).
+El informe de cada campaña aparece en `campaign_reports`. El trabajo 596
+escribe tanto JSON como Markdown. Reejecutar el servicio con la campaña
+terminada no repite ningún ensayo.
+
 | ID | Ejecución real (USDJPY 2018–21) | Decisión |
 |---|---|---|
 | 569 | 6.543 horas de 60 minutos válidos con H1 válido de FXCM; 549 difieren en uno o más campos bid/ask. | No suponer equivalencia de velas, ni con la fuente G10 de indicadores. |

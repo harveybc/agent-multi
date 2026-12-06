@@ -1,0 +1,12 @@
+{
+  "terminal": "596-block-report",
+  "jobs": [
+    {"id":"590-block-2021","requires":{"589-tape-provenance":"provenance_only"},"module":"tools.role590_block_campaign","args":["2021"]},
+    {"id":"591-block-2020","requires":{"589-tape-provenance":"provenance_only"},"module":"tools.role590_block_campaign","args":["2020"]},
+    {"id":"592-block-inputs","requires":{"590-block-2021":"generated","591-block-2020":"generated"},"module":"tools.role590_block_campaign","args":["features"]},
+    {"id":"593-block-gate","requires":{"592-block-inputs":"verified"},"module":"tools.role590_block_campaign","args":["gate"]},
+    {"id":"594-block-replication","requires":{"593-block-gate":"replicate"},"module":"tools.role590_block_campaign","args":["replicate"]},
+    {"id":"595-block-duration","requires":{"593-block-gate":"long_blocks"},"module":"tools.role590_block_campaign","args":["long_blocks"]},
+    {"id":"596-block-report","report":true,"after":["594-block-replication","595-block-duration"],"requires":{"592-block-inputs":"verified"},"module":"tools.role590_block_campaign","args":["report"]}
+  ]
+}

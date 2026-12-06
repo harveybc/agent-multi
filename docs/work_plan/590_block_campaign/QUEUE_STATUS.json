@@ -1,0 +1,41 @@
+{
+  "state": "registered_queue_exhausted",
+  "failed": [],
+  "waiting": [],
+  "done": [
+    "568-history",
+    "569-hour-parity",
+    "570-execution-grain",
+    "571-minute-fixture",
+    "572-minute-model",
+    "573-minute-library",
+    "574-segment-quotes",
+    "575-minute-containment",
+    "576-segment-net",
+    "577-path-ablation",
+    "578-segment-order",
+    "579-donor-selection",
+    "580-inventory-control",
+    "581-clock-control",
+    "582-donor-partition",
+    "583-window-mixture",
+    "584-mixture-weeks",
+    "585-mixture-excursions",
+    "586-continuous-tape",
+    "587-continuous-inputs",
+    "588-continuous-weeks",
+    "589-tape-provenance",
+    "590-block-2021",
+    "591-block-2020",
+    "592-block-inputs",
+    "593-block-gate",
+    "595-block-duration",
+    "596-block-report"
+  ],
+  "skipped": [
+    "594-block-replication"
+  ],
+  "campaign_reports": {
+    "596-block-report": "stop_no_qualification"
+  }
+}
