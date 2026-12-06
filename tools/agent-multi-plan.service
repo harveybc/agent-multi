@@ -1,0 +1,7 @@
+[Unit]
+Description=Dispatch ready registered research-plan jobs
+
+[Service]
+Type=oneshot
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES=
+ExecStart=%h/.local/share/agent-multi-plan/python %h/.local/share/agent-multi-plan/dispatch.py

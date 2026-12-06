@@ -1,0 +1,10 @@
+[Unit]
+Description=Check registered research-plan successors
+
+[Timer]
+OnStartupSec=20s
+OnUnitInactiveSec=5min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target
