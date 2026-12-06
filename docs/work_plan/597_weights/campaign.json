@@ -1,0 +1,7 @@
+{
+  "terminal": "598-h6-tail",
+  "jobs": [
+    {"id":"597-weights","requires":{"596-block-report":"stop_no_qualification"},"receipt":"docs/work_plan/597_weights/receipt.json"},
+    {"id":"598-h6-tail","report":true,"requires":{"597-weights":"replayed_no_promotion"},"module":"tools.role598_tail"}
+  ]
+}
