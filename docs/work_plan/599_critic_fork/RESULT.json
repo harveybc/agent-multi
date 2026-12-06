@@ -1,0 +1,46 @@
+{
+  "decision": "paired_diagnostic_no_promotion",
+  "endpoint": 128,
+  "rows": [
+    {
+      "seed": 7,
+      "initial": 14.275913450000807,
+      "native": {
+        "flips": 57,
+        "median_champion_margin": 2.742126226425171,
+        "n": 6207,
+        "ret": 14.92231700000042,
+        "trades": 186
+      },
+      "fixed": {
+        "flips": 18,
+        "median_champion_margin": 2.663760185241699,
+        "n": 6207,
+        "ret": 13.788409550000686,
+        "trades": 204
+      },
+      "fixed_minus_native_pp": -1.1339074499997341,
+      "paired_flips": 47
+    },
+    {
+      "seed": 19,
+      "initial": 0.8274753500006409,
+      "native": {
+        "flips": 122,
+        "median_champion_margin": 8.477773666381836,
+        "n": 6207,
+        "ret": -3.24406784999961,
+        "trades": 272
+      },
+      "fixed": {
+        "flips": 45,
+        "median_champion_margin": 8.087738037109375,
+        "n": 6207,
+        "ret": -1.1481558499993663,
+        "trades": 289
+      },
+      "fixed_minus_native_pp": 2.0959120000002436,
+      "paired_flips": 77
+    }
+  ]
+}

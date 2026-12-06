@@ -1,0 +1,230 @@
+{
+  "batch": 128,
+  "batch_indices_sha": "09d4c3d62203a18f570d9aa5d70de05df3241f8b28162730a3e074a2e12cc0fd",
+  "champion_epoch": 16,
+  "champion_sha": "e128172937f45fb92acdceaff9531a2d3885e736b6ce79bd53f945ffa81879ff",
+  "lr": [
+    2.9999999999999997e-05
+  ],
+  "nonzero_rewards": 7183,
+  "replay_actions": [
+    21037,
+    1565,
+    1423
+  ],
+  "replay_size": 24025,
+  "seed": 19,
+  "steps": {
+    "0": {
+      "different_actions": {
+        "TRAIN": 0,
+        "VALIDATION": 0
+      },
+      "fixed": {
+        "TRAIN": {
+          "flips": 0,
+          "median_champion_margin": 8.541594505310059,
+          "n": 24025,
+          "ret": 54.70835610000646,
+          "trades": 1389
+        },
+        "VALIDATION": {
+          "flips": 0,
+          "median_champion_margin": 7.84623908996582,
+          "n": 6207,
+          "ret": 0.8274753500006409,
+          "trades": 297
+        },
+        "q_and_target_l2": 0.0,
+        "q_probe_mae": 0.0
+      },
+      "native": {
+        "TRAIN": {
+          "flips": 0,
+          "median_champion_margin": 8.541594505310059,
+          "n": 24025,
+          "ret": 54.70835610000646,
+          "trades": 1389
+        },
+        "VALIDATION": {
+          "flips": 0,
+          "median_champion_margin": 7.84623908996582,
+          "n": 6207,
+          "ret": 0.8274753500006409,
+          "trades": 297
+        },
+        "q_and_target_l2": 0.0,
+        "q_probe_mae": 0.0
+      }
+    },
+    "1": {
+      "different_actions": {
+        "TRAIN": 0,
+        "VALIDATION": 0
+      },
+      "fixed": {
+        "TRAIN": {
+          "flips": 4,
+          "median_champion_margin": 8.549612045288086,
+          "n": 24025,
+          "ret": 53.11127725000657,
+          "trades": 1386
+        },
+        "VALIDATION": {
+          "flips": 1,
+          "median_champion_margin": 7.855571269989014,
+          "n": 6207,
+          "ret": 1.048505900000564,
+          "trades": 297
+        },
+        "q_and_target_l2": 0.0,
+        "q_probe_mae": 0.0
+      },
+      "native": {
+        "TRAIN": {
+          "flips": 4,
+          "median_champion_margin": 8.549612045288086,
+          "n": 24025,
+          "ret": 53.11127725000657,
+          "trades": 1386
+        },
+        "VALIDATION": {
+          "flips": 1,
+          "median_champion_margin": 7.855571269989014,
+          "n": 6207,
+          "ret": 1.048505900000564,
+          "trades": 297
+        },
+        "q_and_target_l2": 0.0007490597027018022,
+        "q_probe_mae": 0.00011003040708601475
+      }
+    },
+    "16": {
+      "different_actions": {
+        "TRAIN": 33,
+        "VALIDATION": 6
+      },
+      "fixed": {
+        "TRAIN": {
+          "flips": 188,
+          "median_champion_margin": 8.777050018310547,
+          "n": 24025,
+          "ret": 59.273107900006416,
+          "trades": 1316
+        },
+        "VALIDATION": {
+          "flips": 47,
+          "median_champion_margin": 8.049247741699219,
+          "n": 6207,
+          "ret": -0.4292077499995139,
+          "trades": 294
+        },
+        "q_and_target_l2": 0.0,
+        "q_probe_mae": 0.0
+      },
+      "native": {
+        "TRAIN": {
+          "flips": 221,
+          "median_champion_margin": 8.829554557800293,
+          "n": 24025,
+          "ret": 56.10241430000599,
+          "trades": 1304
+        },
+        "VALIDATION": {
+          "flips": 53,
+          "median_champion_margin": 8.09101676940918,
+          "n": 6207,
+          "ret": -0.2487500499995258,
+          "trades": 291
+        },
+        "q_and_target_l2": 0.012875739446679439,
+        "q_probe_mae": 0.002722078235819936
+      }
+    },
+    "64": {
+      "different_actions": {
+        "TRAIN": 234,
+        "VALIDATION": 74
+      },
+      "fixed": {
+        "TRAIN": {
+          "flips": 87,
+          "median_champion_margin": 8.60096263885498,
+          "n": 24025,
+          "ret": 61.335576350006484,
+          "trades": 1352
+        },
+        "VALIDATION": {
+          "flips": 15,
+          "median_champion_margin": 7.861828327178955,
+          "n": 6207,
+          "ret": 0.1876835000005849,
+          "trades": 299
+        },
+        "q_and_target_l2": 0.0,
+        "q_probe_mae": 0.0
+      },
+      "native": {
+        "TRAIN": {
+          "flips": 317,
+          "median_champion_margin": 8.904195785522461,
+          "n": 24025,
+          "ret": 58.56377055000594,
+          "trades": 1269
+        },
+        "VALIDATION": {
+          "flips": 89,
+          "median_champion_margin": 8.104752540588379,
+          "n": 6207,
+          "ret": -1.1792753999996421,
+          "trades": 291
+        },
+        "q_and_target_l2": 0.03163213319664173,
+        "q_probe_mae": 0.00521279638633132
+      }
+    },
+    "128": {
+      "different_actions": {
+        "TRAIN": 308,
+        "VALIDATION": 77
+      },
+      "fixed": {
+        "TRAIN": {
+          "flips": 231,
+          "median_champion_margin": 8.882850646972656,
+          "n": 24025,
+          "ret": 54.57127770000564,
+          "trades": 1293
+        },
+        "VALIDATION": {
+          "flips": 45,
+          "median_champion_margin": 8.087738037109375,
+          "n": 6207,
+          "ret": -1.1481558499993663,
+          "trades": 289
+        },
+        "q_and_target_l2": 0.0,
+        "q_probe_mae": 0.0
+      },
+      "native": {
+        "TRAIN": {
+          "flips": 537,
+          "median_champion_margin": 9.350015640258789,
+          "n": 24025,
+          "ret": 63.05263700000556,
+          "trades": 1175
+        },
+        "VALIDATION": {
+          "flips": 122,
+          "median_champion_margin": 8.477773666381836,
+          "n": 6207,
+          "ret": -3.24406784999961,
+          "trades": 272
+        },
+        "q_and_target_l2": 0.047284538221173615,
+        "q_probe_mae": 0.0075026317499578
+      }
+    }
+  },
+  "unique_sampled": 11897
+}
