@@ -1,0 +1,46 @@
+[
+  {
+    "year": 2022,
+    "seed": 7,
+    "arm": "native",
+    "decisions": 5949,
+    "disagree": 80,
+    "open_wait": 77,
+    "flat": 59,
+    "baseline_balance": 11445.647795000128,
+    "trades": 405
+  },
+  {
+    "year": 2022,
+    "seed": 7,
+    "arm": "fixed",
+    "decisions": 5949,
+    "disagree": 80,
+    "open_wait": 77,
+    "flat": 56,
+    "baseline_balance": 11422.453580000136,
+    "trades": 434
+  },
+  {
+    "year": 2022,
+    "seed": 19,
+    "arm": "native",
+    "decisions": 5949,
+    "disagree": 86,
+    "open_wait": 86,
+    "flat": 65,
+    "baseline_balance": 13108.877650000166,
+    "trades": 341
+  },
+  {
+    "year": 2022,
+    "seed": 19,
+    "arm": "fixed",
+    "decisions": 5949,
+    "disagree": 86,
+    "open_wait": 86,
+    "flat": 64,
+    "baseline_balance": 12315.791490000165,
+    "trades": 381
+  }
+]

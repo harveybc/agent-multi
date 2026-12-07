@@ -165,3 +165,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Atribución de decisiones:** [600](600_decision_ledger/README.md). Dos órdenes de sustitución reconcilian -113,39 y +209,59 USD. En 123 de 124 discrepancias el nativo pidió NOP y el fijo una dirección. El coste adicional fue positivo en ambas semillas; el movimiento bruto cambió de signo. El beneficio de la orden aislada puede contradecir el beneficio de la cuenta.
 
 **Criterio permanente:** aplicar el [protocolo de ventana de oportunidad](OPPORTUNITY_WINDOW.md) al diseñar y auditar comparaciones económicas. La próxima prueba de abrir frente a esperar antes de 2024 debe declarar ambas alternativas y medir por separado orden directa y continuación de cuenta. Esta adopción metodológica no es un experimento nuevo.
+
+**Abrir frente a esperar antes de 2024:** [601](601_pre2024_open_wait/README.md). Sobre los desacuerdos ejecutables y con continuación nativa, +6,62 USD/apertura en la semilla 7 y −4,41 en la 19. Sólo una apertura coincide en hora y lado. No adoptar una regla; cruzar ambas continuaciones sobre el mismo panel de estados antes de atribuir la diferencia a la política.

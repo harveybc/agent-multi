@@ -24,5 +24,6 @@
   {"campaign":"../590_block_campaign/campaign.json"},
   {"campaign":"../597_weights/campaign.json"},
   {"id":"599-critic-fork","report":true,"requires":{"598-h6-tail":"diagnostic_only_no_training"},"module":"tools.role599_report"},
-  {"id":"600-decision-ledger","report":true,"requires":{"599-critic-fork":"paired_diagnostic_no_promotion"},"module":"tools.role600_report"}
+  {"id":"600-decision-ledger","report":true,"requires":{"599-critic-fork":"paired_diagnostic_no_promotion"},"module":"tools.role600_report"},
+  {"id":"601-pre2024-open-wait","report":true,"requires":{"600-decision-ledger":"paired_ledger_only_no_promotion"},"module":"tools.role601_report"}
 ]

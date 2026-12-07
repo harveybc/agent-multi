@@ -1,0 +1,46 @@
+[
+  {
+    "year": 2020,
+    "seed": 7,
+    "arm": "native",
+    "decisions": 5937,
+    "disagree": 45,
+    "open_wait": 45,
+    "flat": 33,
+    "baseline_balance": 10032.667280000096,
+    "trades": 301
+  },
+  {
+    "year": 2020,
+    "seed": 7,
+    "arm": "fixed",
+    "decisions": 5937,
+    "disagree": 45,
+    "open_wait": 45,
+    "flat": 32,
+    "baseline_balance": 10270.207915000088,
+    "trades": 321
+  },
+  {
+    "year": 2020,
+    "seed": 19,
+    "arm": "native",
+    "decisions": 5937,
+    "disagree": 65,
+    "open_wait": 65,
+    "flat": 45,
+    "baseline_balance": 12029.25747000011,
+    "trades": 324
+  },
+  {
+    "year": 2020,
+    "seed": 19,
+    "arm": "fixed",
+    "decisions": 5937,
+    "disagree": 65,
+    "open_wait": 65,
+    "flat": 43,
+    "baseline_balance": 12273.033480000124,
+    "trades": 344
+  }
+]
