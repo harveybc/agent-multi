@@ -9,17 +9,18 @@ from role600_attribution import BASE, COST, difference
 from role601_open_wait import PINS
 
 
-def run(year,dest):
+def run(year,dest,panel=None):
     from role599_critic_fork import PARENT, ROOT, p, market_for
     assert 2020<=year<=2023
-    with (BASE/f'docs/work_plan/601_pre2024_open_wait/cases-{year}.csv').open() as file:
+    if panel is None:
         panel={}
-        for r in csv.DictReader(file):
-            if r['arm']=='native':
-                origin=panel.setdefault((int(r['utc_ns']),r['side']),set())
-                s=int(r['seed'])
-                assert s in PINS and s not in origin
-                origin.add(s)
+        with (BASE/f'docs/work_plan/601_pre2024_open_wait/cases-{year}.csv').open() as file:
+            for r in csv.DictReader(file):
+                if r['arm']=='native':
+                    origin=panel.setdefault((int(r['utc_ns']),r['side']),set())
+                    s=int(r['seed'])
+                    assert s in PINS and s not in origin
+                    origin.add(s)
     spec=p.read(PARENT/'SPEC.json')
     p.verify_files(PARENT,{k:v for k,v in spec['files'].items() if k.startswith(('data/','engine/')) or k=='SUPPORT_RECIPE.json'})
     market=market_for(PARENT,spec,p.read(ROOT/'model/61/bundle/RECIPE.json'))

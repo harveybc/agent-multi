@@ -1,0 +1,467 @@
+[
+  {
+    "year": 2022,
+    "case": 1641405600000000000,
+    "side": "SELL",
+    "status": "matched",
+    "control": 1644429600000000000,
+    "vol_case": 0.0006395657823915231,
+    "vol_control": 0.0006141722443907641
+  },
+  {
+    "year": 2022,
+    "case": 1641585600000000000,
+    "side": "SELL",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1642802400000000000,
+    "side": "SELL",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1646820000000000000,
+    "side": "SELL",
+    "status": "matched",
+    "control": 1648634400000000000,
+    "vol_case": 0.0016675801356406709,
+    "vol_control": 0.0014035381922378918
+  },
+  {
+    "year": 2022,
+    "case": 1646917200000000000,
+    "side": "SELL",
+    "status": "matched",
+    "control": 1647522000000000000,
+    "vol_case": 0.0017019051575625458,
+    "vol_control": 0.0014084663339873488
+  },
+  {
+    "year": 2022,
+    "case": 1647216000000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1648051200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1645632000000000000,
+    "vol_case": 0.0009162703279476344,
+    "vol_control": 0.0007495540220768004
+  },
+  {
+    "year": 2022,
+    "case": 1648695600000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1646276400000000000,
+    "vol_case": 0.0011502055387132282,
+    "vol_control": 0.0011809670844033305
+  },
+  {
+    "year": 2022,
+    "case": 1649372400000000000,
+    "side": "BUY",
+    "status": "no_match"
+  },
+  {
+    "year": 2022,
+    "case": 1649800800000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1651010400000000000,
+    "vol_case": 0.0010543357351606095,
+    "vol_control": 0.0011007774254073299
+  },
+  {
+    "year": 2022,
+    "case": 1650506400000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1652320800000000000,
+    "vol_case": 0.001184122163469611,
+    "vol_control": 0.0012328327072930198
+  },
+  {
+    "year": 2022,
+    "case": 1651136400000000000,
+    "side": "SELL",
+    "status": "matched",
+    "control": 1651741200000000000,
+    "vol_case": 0.001793986655829403,
+    "vol_control": 0.0017034734122955502
+  },
+  {
+    "year": 2022,
+    "case": 1651536000000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1652745600000000000,
+    "vol_case": 0.000979884465957513,
+    "vol_control": 0.0010214969533562377
+  },
+  {
+    "year": 2022,
+    "case": 1651755600000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1651150800000000000,
+    "vol_case": 0.0019068504296651876,
+    "vol_control": 0.0016306470548285588
+  },
+  {
+    "year": 2022,
+    "case": 1652227200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1654646400000000000,
+    "vol_case": 0.0009323756284737318,
+    "vol_control": 0.0009074323571108571
+  },
+  {
+    "year": 2022,
+    "case": 1652461200000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1652706000000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1649682000000000000,
+    "vol_case": 0.0011869213061964272,
+    "vol_control": 0.0011428776188735165
+  },
+  {
+    "year": 2022,
+    "case": 1654621200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1652202000000000000,
+    "vol_case": 0.0008747987082211636,
+    "vol_control": 0.0009764374272029099
+  },
+  {
+    "year": 2022,
+    "case": 1655398800000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1656003600000000000,
+    "vol_case": 0.001993934229872035,
+    "vol_control": 0.0018634948714488116
+  },
+  {
+    "year": 2022,
+    "case": 1655863200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1656468000000000000,
+    "vol_case": 0.0010287704022143127,
+    "vol_control": 0.000973241045612057
+  },
+  {
+    "year": 2022,
+    "case": 1655989200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1655384400000000000,
+    "vol_case": 0.001863293481886428,
+    "vol_control": 0.0016183332656786826
+  },
+  {
+    "year": 2022,
+    "case": 1656496800000000000,
+    "side": "SELL",
+    "status": "matched",
+    "control": 1655287200000000000,
+    "vol_case": 0.0012039413017885183,
+    "vol_control": 0.0012298461187188272
+  },
+  {
+    "year": 2022,
+    "case": 1657814400000000000,
+    "side": "BUY",
+    "status": "no_match"
+  },
+  {
+    "year": 2022,
+    "case": 1658750400000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1658145600000000000,
+    "vol_case": 0.001536963733345204,
+    "vol_control": 0.0015771064611810033
+  },
+  {
+    "year": 2022,
+    "case": 1659556800000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1661976000000000000,
+    "vol_case": 0.0012113580605321037,
+    "vol_control": 0.0014034887775222877
+  },
+  {
+    "year": 2022,
+    "case": 1659560400000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1657141200000000000,
+    "vol_case": 0.001211597984541736,
+    "vol_control": 0.0012256443011102302
+  },
+  {
+    "year": 2022,
+    "case": 1659722400000000000,
+    "side": "SELL",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1659726000000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1660932000000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1661191200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1661796000000000000,
+    "vol_case": 0.0012661032596689226,
+    "vol_control": 0.0012144255637647709
+  },
+  {
+    "year": 2022,
+    "case": 1661878800000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1664298000000000000,
+    "vol_case": 0.0014541061102591349,
+    "vol_control": 0.0013447317034407844
+  },
+  {
+    "year": 2022,
+    "case": 1662145200000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1662577200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1660158000000000000,
+    "vol_case": 0.0015881655902957974,
+    "vol_control": 0.0016649764570949126
+  },
+  {
+    "year": 2022,
+    "case": 1663797600000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1661378400000000000,
+    "vol_case": 0.0020491445173356462,
+    "vol_control": 0.0018134070829163367
+  },
+  {
+    "year": 2022,
+    "case": 1663948800000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1664344800000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1661925600000000000,
+    "vol_case": 0.0013684526269914573,
+    "vol_control": 0.0013952259882135001
+  },
+  {
+    "year": 2022,
+    "case": 1664388000000000000,
+    "side": "SELL",
+    "status": "matched",
+    "control": 1661364000000000000,
+    "vol_case": 0.0020991850847543367,
+    "vol_control": 0.0018060727444448236
+  },
+  {
+    "year": 2022,
+    "case": 1664445600000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1663840800000000000,
+    "vol_case": 0.0019531038446149876,
+    "vol_control": 0.001916734352864802
+  },
+  {
+    "year": 2022,
+    "case": 1664542800000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1665176400000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1665356400000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1665500400000000000,
+    "side": "SELL",
+    "status": "matched",
+    "control": 1667919600000000000,
+    "vol_case": 0.0010631798059532514,
+    "vol_control": 0.001024551564661455
+  },
+  {
+    "year": 2022,
+    "case": 1666612800000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1664798400000000000,
+    "vol_case": 0.0019032071883198747,
+    "vol_control": 0.0018744173241354027
+  },
+  {
+    "year": 2022,
+    "case": 1667498400000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1666288800000000000,
+    "vol_case": 0.0018398156849513852,
+    "vol_control": 0.0016545290444373666
+  },
+  {
+    "year": 2022,
+    "case": 1667811600000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1668409200000000000,
+    "side": "SELL",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1668567600000000000,
+    "side": "BUY",
+    "status": "no_match"
+  },
+  {
+    "year": 2022,
+    "case": 1669086000000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1670900400000000000,
+    "vol_case": 0.0010650658361481598,
+    "vol_control": 0.0010893629815369667
+  },
+  {
+    "year": 2022,
+    "case": 1669633200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1666609200000000000,
+    "vol_case": 0.0018987772285065673,
+    "vol_control": 0.001894592466767337
+  },
+  {
+    "year": 2022,
+    "case": 1669856400000000000,
+    "side": "BUY",
+    "status": "no_match"
+  },
+  {
+    "year": 2022,
+    "case": 1669896000000000000,
+    "side": "SELL",
+    "status": "no_match"
+  },
+  {
+    "year": 2022,
+    "case": 1670011200000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1670014800000000000,
+    "side": "BUY",
+    "status": "calendar"
+  },
+  {
+    "year": 2022,
+    "case": 1670353200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1669143600000000000,
+    "vol_case": 0.0008406657117056162,
+    "vol_control": 0.0008859842780005137
+  },
+  {
+    "year": 2022,
+    "case": 1670371200000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1669161600000000000,
+    "vol_case": 0.0008296573743596084,
+    "vol_control": 0.0009124617374712883
+  },
+  {
+    "year": 2022,
+    "case": 1670382000000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1669172400000000000,
+    "vol_case": 0.0007978438700684616,
+    "vol_control": 0.0009314170473859576
+  },
+  {
+    "year": 2022,
+    "case": 1671177600000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1669968000000000000,
+    "vol_case": 0.0018377288712915323,
+    "vol_control": 0.0017141124344435866
+  },
+  {
+    "year": 2022,
+    "case": 1671552000000000000,
+    "side": "BUY",
+    "status": "matched",
+    "control": 1667923200000000000,
+    "vol_case": 0.0014082732959576558,
+    "vol_control": 0.0014833572320080487
+  },
+  {
+    "year": 2022,
+    "case": 1671562800000000000,
+    "side": "BUY",
+    "status": "no_match"
+  }
+]
