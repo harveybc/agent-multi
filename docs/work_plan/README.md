@@ -1,5 +1,12 @@
 # Adaptive Multi-Asset Trading Work Plan
 
+## Standing rule for economic comparisons
+
+When a decision occupies or releases time, an order slot, margin or capital,
+apply the [opportunity-window protocol and reporting checklist](OPPORTUNITY_WINDOW.md).
+Record applicability in each new experiment design; an isolated trade's P&L
+does not establish an improvement in account or portfolio return.
+
 ## Research checkpoint: 2026-11-26
 
 [487: experiments 431–486, numerical results and ordered branch backlog](487_MASTER_PLAN_CHECKPOINT.md).

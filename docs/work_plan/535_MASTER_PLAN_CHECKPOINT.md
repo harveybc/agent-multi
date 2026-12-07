@@ -163,3 +163,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Actualizaciones SAC con crítico fijo:** [599](599_critic_fork/README.md). En 128 actualizaciones pareadas, fijarlo reduce los cambios de señal de 57 a 18 y de 122 a 45, pero su efecto sobre retorno de validación es -1,13 y +2,10 puntos frente a la actualización nativa. No adoptar como corrección general.
 
 **Atribución de decisiones:** [600](600_decision_ledger/README.md). Dos órdenes de sustitución reconcilian -113,39 y +209,59 USD. En 123 de 124 discrepancias el nativo pidió NOP y el fijo una dirección. El coste adicional fue positivo en ambas semillas; el movimiento bruto cambió de signo. El beneficio de la orden aislada puede contradecir el beneficio de la cuenta.
+
+**Criterio permanente:** aplicar el [protocolo de ventana de oportunidad](OPPORTUNITY_WINDOW.md) al diseñar y auditar comparaciones económicas. La próxima prueba de abrir frente a esperar antes de 2024 debe declarar ambas alternativas y medir por separado orden directa y continuación de cuenta. Esta adopción metodológica no es un experimento nuevo.

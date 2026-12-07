@@ -75,6 +75,11 @@ independent closure evidence.
 
 ### 3.3 Trading and portfolio science
 
+- For decisions that change later opportunities, verify the paired account
+  comparison, direct and downstream effects, and net reconciliation against
+  the [opportunity-window checklist](OPPORTUNITY_WINDOW.md). If not applicable,
+  record why; if applicable but missing, do not accept an economic gain claim.
+
 - Long and short capability matches the instrument and broker contract.
 - Every risk-increasing order carries mandatory stop loss and take profit.
 - Market, limit, stop and MIT behavior includes fills, expiry, missed
