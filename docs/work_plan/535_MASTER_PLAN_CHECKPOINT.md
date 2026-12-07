@@ -173,3 +173,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Controles de horario y volatilidad:** [603](603_matched_clock/README.md). En 85 pares de TRAIN, la ventaja neta caso menos control fue +18,95 y +22,60 USD, principalmente en la orden inicial. Los 17 casos ejecutables sin pareja tuvieron ventaja negativa frente a esperar. No promover; siguiente contraste: invertir sólo el lado sobre las mismas horas.
 
 **Inversión del lado:** [604](604_flipped_side/README.md). En las mismas 85 parejas, invertir BUY/SELL cambia la ventaja a −14,31 y −13,44 USD. La dirección original fue mejor en promedio en los cuatro años, aunque en 2022 ambos lados superaron a sus controles. Sin promoción. Siguiente: replay secuencial con una cuenta y todos los desacuerdos del grupo 7.
+
+**Cuenta secuencial 2020–2023:** [605](605_sequential_open/README.md). Con las 198 propuestas y una sola ranura, el lado original superó al nativo en +499,30 / +236,55 USD (7 / 19), con menor drawdown. En 2022 la diferencia anual con 19 fue −320,61 USD. Sin promoción; siguiente, validación temporal independiente manteniendo pesos y regla.

@@ -1,0 +1,465 @@
+{
+  "decision": "sequential_train_diagnostic_no_promotion",
+  "comparisons": {
+    "continuous": [
+      {
+        "seed": 7,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "original",
+        "newly_occupied": 8,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 718.312550000032,
+          "other_net": -219.01179500004096,
+          "net": 499.3007549999911,
+          "ret": 4.993007549999911,
+          "dd": -1.788963586277493,
+          "trades": 73,
+          "gross": 819.7699800000323
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "inverse",
+        "newly_occupied": 8,
+        "newly_free": 1,
+        "delta_vs_native": {
+          "event_net": -1311.0338249999643,
+          "other_net": 44.14144999995572,
+          "net": -1266.8923750000085,
+          "ret": -12.668923750000086,
+          "dd": 8.255087393841876,
+          "trades": 81,
+          "gross": -1298.399654999997
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "original",
+        "newly_occupied": 8,
+        "newly_free": 1,
+        "delta_vs_native": {
+          "event_net": 203.36829500004055,
+          "other_net": 33.17778499999986,
+          "net": 236.5460800000401,
+          "ret": 2.365460800000406,
+          "dd": -0.9611568247973041,
+          "trades": 74,
+          "gross": 625.4661000000415
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "inverse",
+        "newly_occupied": 8,
+        "newly_free": 1,
+        "delta_vs_native": {
+          "event_net": -1302.9201199999586,
+          "other_net": -143.66902500004653,
+          "net": -1446.5891450000054,
+          "ret": -14.46589145000005,
+          "dd": 0.44891461927699705,
+          "trades": 74,
+          "gross": -1332.142759999988
+        }
+      }
+    ],
+    "2020": [
+      {
+        "seed": 7,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "original",
+        "newly_occupied": 1,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 293.456810000019,
+          "other_net": -73.14096500001983,
+          "net": 220.31584499999917,
+          "ret": 2.2031584499999917,
+          "dd": -1.3058749376636882,
+          "trades": 20,
+          "gross": 301.719880000016
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "inverse",
+        "newly_occupied": 1,
+        "newly_free": 1,
+        "delta_vs_native": {
+          "event_net": -462.7959650000049,
+          "other_net": -65.72268500002235,
+          "net": -528.5186500000273,
+          "ret": -5.285186500000273,
+          "dd": 4.3149679290614635,
+          "trades": 22,
+          "gross": -483.48915000000954
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "original",
+        "newly_occupied": 1,
+        "newly_free": 1,
+        "delta_vs_native": {
+          "event_net": 130.93358000000848,
+          "other_net": 63.94514999998455,
+          "net": 194.87872999999308,
+          "ret": 1.9487872999999283,
+          "dd": -0.7417878543287122,
+          "trades": 21,
+          "gross": 281.86296000000584
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "inverse",
+        "newly_occupied": 1,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": -227.96353500002076,
+          "other_net": 51.5640749999875,
+          "net": -176.3994600000333,
+          "ret": -1.7639946000003341,
+          "dd": 2.508667847408808,
+          "trades": 20,
+          "gross": -111.56976500002429
+        }
+      }
+    ],
+    "2021": [
+      {
+        "seed": 7,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "original",
+        "newly_occupied": 1,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 72.48609999999954,
+          "other_net": -60.729159999996625,
+          "net": 11.756940000002942,
+          "ret": 0.11756940000002913,
+          "dd": 0.8947610790253302,
+          "trades": 13,
+          "gross": 59.17559000000192
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "inverse",
+        "newly_occupied": 1,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": -359.99408499999026,
+          "other_net": -37.04351500000212,
+          "net": -397.0375999999924,
+          "ret": -3.970375999999924,
+          "dd": 3.0672313526536428,
+          "trades": 13,
+          "gross": -353.64023999998824
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "original",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 107.94474500000571,
+          "other_net": 88.56077500000038,
+          "net": 196.50552000000607,
+          "ret": 1.9650552000000605,
+          "dd": -0.5528530707770152,
+          "trades": 12,
+          "gross": 242.63517000000326
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "inverse",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": -254.50051999998863,
+          "other_net": -6.6125150000025315,
+          "net": -261.1130349999912,
+          "ret": -2.611130349999912,
+          "dd": 0.4527417520735382,
+          "trades": 10,
+          "gross": -235.0409449999956
+        }
+      }
+    ],
+    "2022": [
+      {
+        "seed": 7,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "original",
+        "newly_occupied": 3,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 100.70840000001724,
+          "other_net": -98.80781500000512,
+          "net": 1.9005850000121427,
+          "ret": 0.019005850000121782,
+          "dd": -0.6094610768254576,
+          "trades": 30,
+          "gross": 91.7202200000238
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "inverse",
+        "newly_occupied": 3,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": -111.85081999999021,
+          "other_net": 76.66034999999601,
+          "net": -35.19046999999409,
+          "ret": -0.35190469999994,
+          "dd": 0.6218638799849963,
+          "trades": 34,
+          "gross": 46.400035000012394
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "original",
+        "newly_occupied": 6,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": -221.55947499998354,
+          "other_net": -99.05514000000812,
+          "net": -320.6146149999913,
+          "ret": -3.206146149999917,
+          "dd": 0.5945762058637283,
+          "trades": 28,
+          "gross": -238.8839999999882
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "inverse",
+        "newly_occupied": 6,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": -154.81985999998778,
+          "other_net": 38.87800999998308,
+          "net": -115.9418500000047,
+          "ret": -1.1594185000000472,
+          "dd": 0.47526094178671485,
+          "trades": 28,
+          "gross": -30.62928999999167
+        }
+      }
+    ],
+    "2023": [
+      {
+        "seed": 7,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "original",
+        "newly_occupied": 3,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 221.26465499999685,
+          "other_net": 11.793794999992656,
+          "net": 233.05844999998953,
+          "ret": 2.3305844999998957,
+          "dd": -1.1521106820605915,
+          "trades": 10,
+          "gross": 271.99043999998787
+        }
+      },
+      {
+        "seed": 7,
+        "arm": "inverse",
+        "newly_occupied": 3,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": -405.7107399999771,
+          "other_net": 92.783184999995,
+          "net": -312.927554999982,
+          "ret": -3.1292755499998197,
+          "dd": 1.7436239211426017,
+          "trades": 12,
+          "gross": -288.02328999999116
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "native",
+        "newly_occupied": 0,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 0.0,
+          "other_net": 0.0,
+          "net": 0.0,
+          "ret": 0.0,
+          "dd": 0.0,
+          "trades": 0,
+          "gross": 0.0
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "original",
+        "newly_occupied": 1,
+        "newly_free": 0,
+        "delta_vs_native": {
+          "event_net": 131.3494900000033,
+          "other_net": -99.44722500000631,
+          "net": 31.902264999996987,
+          "ret": 0.31902264999996977,
+          "dd": 0.17109103916239654,
+          "trades": 13,
+          "gross": 79.04118000000426
+        }
+      },
+      {
+        "seed": 19,
+        "arm": "inverse",
+        "newly_occupied": 1,
+        "newly_free": 1,
+        "delta_vs_native": {
+          "event_net": -406.83472999997554,
+          "other_net": -31.646870000005492,
+          "net": -438.481599999981,
+          "ret": -4.384815999999809,
+          "dd": 0.37395324272073704,
+          "trades": 16,
+          "gross": -402.99280499997303
+        }
+      }
+    ]
+  }
+}
