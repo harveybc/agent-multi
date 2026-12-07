@@ -118,6 +118,11 @@ def external_features(frame, raw, pp, ec, l2, external):
     f1 = cross.pca_apply(returns,external['factor']).f1
     factor = pd.DataFrame({'fac.fx_f1.ret_4':f1.rolling(4).sum(),
                            'fac.fx_f1.ret_24':f1.rolling(24).sum()},index=frame.index)
+    if 'factor_slope' in external:
+        scale,q=external['factor_slope']
+        cum=f1.fillna(0.).cumsum().where(f1.notna())
+        factor['fac.fx_f1.ret_1']=f1
+        factor['fac.fx_f1.kalman_slope']=cross.kalman_local_trend(cum.to_numpy()/scale,q)[1]
     strength = pd.DataFrame({
         'usd_strength_ret':cross.composite(per,cross.USD_SIGN,'usd_strength')['fx.usd_strength.ret_1'],
         'eur_strength_ret':cross.composite(per,cross.EUR_SIGN,'eur_strength')['fx.eur_strength.ret_1']},
@@ -162,12 +167,12 @@ def perturb_external_after(external, cutoff):
     return future
 
 
-def rebuild(frame, columns, state, closures, loaded, external=None):
+def rebuild(frame, columns, state, closures, loaded, external=None, technical_columns=TECHNICAL):
     technical, core, modules = loaded
     l1, l2 = modules['layer1_pool_h1'], modules['layer2_pool_h1']
     price, event = modules['timing_price_pool'], modules['timing_event_clock']
     raw = core.candidate_frame(frame.assign(DATE_TIME=frame.index + pd.Timedelta(hours=1)),
-                               technical.add_derived_features, (*TECHNICAL,'dow_cos','dow_sin')).drop(columns='DATE_TIME')
+                               technical.add_derived_features, (*technical_columns,'dow_cos','dow_sin')).drop(columns='DATE_TIME')
     parents_frame = frame.rename(columns={'OPEN':'BidOpen','HIGH':'BidHigh',
                                          'LOW':'BidLow','CLOSE':'BidClose'})
     parents_frame.index.name = 'timestamp'
@@ -176,7 +181,8 @@ def rebuild(frame, columns, state, closures, loaded, external=None):
     pp = price.price_pool(frame, clock='utc', closures=closures)
     ec = event.event_clock(frame.index)
     pieces = [raw, pp, l1.candle_pips(frame), ec,
-              pd.DataFrame({'ssa.c2_pips':ssa[:,1]/l1.PIP,'ssa.c3_pips':ssa[:,2]/l1.PIP},
+              pd.DataFrame({'ssa.trend_minus_close_pips':(ssa[:,0]-frame.CLOSE.to_numpy())/l1.PIP,
+                            'ssa.c2_pips':ssa[:,1]/l1.PIP,'ssa.c3_pips':ssa[:,2]/l1.PIP},
                            index=frame.index), l2.fam_wavelet(parents)[0],
               l2.fam_hilbert(parents)[0], l2.apply_kalman(parents,state['params']['kalman'])[0],
               l2.apply_gmm(parents,state['params']['gmm'])[0]]
@@ -184,7 +190,7 @@ def rebuild(frame, columns, state, closures, loaded, external=None):
         pieces.extend(external_features(frame,raw,pp,ec,l2,external))
     result = frozen_columns(pd.concat(pieces, axis=1), columns)
     if list(result) != columns:
-        raise ValueError('G3_REBUILD_COLUMN_COVERAGE')
+        raise ValueError('G3_REBUILD_COLUMN_COVERAGE:'+','.join(c for c in columns if c not in result))
     return result
 
 

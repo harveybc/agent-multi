@@ -1,0 +1,34 @@
+{
+  "parent_columns": 120,
+  "model_columns": 61,
+  "bars": 6193,
+  "prefix": "2025-07-02 05:00:00+00:00",
+  "parent_mask_rows_checked": 6221,
+  "selected_rows_checked": 6221,
+  "scope": "99eaafde6cf29804f7446d45812b87d38a76baca7ff7abb1e7c791f055b9677d",
+  "inputs": "07468c0e97df85d81b71f69a4549ae97f34c085ae9838395fdf51cdee6805e72",
+  "clock": {
+    "weeks": 53,
+    "share_best_lag0": 1.0,
+    "median_corr_lag0": 1.0,
+    "min_share_lag0": 0.97,
+    "min_median_corr": 0.98,
+    "weeks_not_lag0": [],
+    "weeks_lag0_below_0p9": [],
+    "passed": true
+  },
+  "raw_cross_hashes": {
+    "EURUSD_H1.parquet": "8fb293c3d8f5613ffd0f781abf3da796352d2fb82e0006cb4ba493f5e9d46edb",
+    "GBPUSD_H1.parquet": "46ea84fbee0b89b7ec0b8f8701efe21c241f0debbe64c42e2ec452d88cb6ca70",
+    "USDCHF_H1.parquet": "ce5b0e33e9596f6ec9647c39799be1c2de108a07b7eac972b708075c5daff14a",
+    "USDJPY_H1.parquet": "daa87eaec20ed680bb0830a753df4727865b334c084af779d4ab3e6bb28ad485",
+    "EURGBP_H1.parquet": "2b68def2f37b9f9d47a7fb066b46dc3eb8f8d0a692968c4655ce8dbc69dac292",
+    "EURJPY_H1.parquet": "01e5be27269b4926c94defa45489afa712c5614814fd11f6196eb0fb6825c0af",
+    "AUDUSD_H1.parquet": "ab50e8269f38482e86288ed3d405dc5e3d53d0a0deb9e7fdd04ec8a34fbcd855",
+    "USDCAD_H1.parquet": "cfd54675c988da6e88843136f42d87dee136f6529a70f6a438d01d11d140952f",
+    "NZDUSD_H1.parquet": "bee4e49de3ac0927ae8da91094b5d175d38d99def18ca9ae1920ab1acfbf1500",
+    "XAUUSD_H1.parquet": "e0910713c057cbc69c9313dd839553ac77807084662034ba68d158a90e450053"
+  },
+  "selected_finite": 6193,
+  "parent_finite": 5928
+}

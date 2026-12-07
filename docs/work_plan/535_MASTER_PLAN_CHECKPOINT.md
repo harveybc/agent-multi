@@ -175,3 +175,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Inversión del lado:** [604](604_flipped_side/README.md). En las mismas 85 parejas, invertir BUY/SELL cambia la ventaja a −14,31 y −13,44 USD. La dirección original fue mejor en promedio en los cuatro años, aunque en 2022 ambos lados superaron a sus controles. Sin promoción. Siguiente: replay secuencial con una cuenta y todos los desacuerdos del grupo 7.
 
 **Cuenta secuencial 2020–2023:** [605](605_sequential_open/README.md). Con las 198 propuestas y una sola ranura, el lado original superó al nativo en +499,30 / +236,55 USD (7 / 19), con menor drawdown. En 2022 la diferencia anual con 19 fue −320,61 USD. Sin promoción; siguiente, validación temporal independiente manteniendo pesos y regla.
+
+**Replay SAC posterior, 2025:** [606](606_forward_sac/README.md). Con los mismos actores y reloj padre reconstruido, las 60 propuestas dieron −380,03 / −216,43 USD respecto a los nativos; el DD aumentó en ambos casos. Los seis brazos perdieron. No promover ni invertir la regla; conservar como control negativo.

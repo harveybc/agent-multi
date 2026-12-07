@@ -51,7 +51,7 @@ def batch(data, ix):
     return td.to('cuda')
 
 
-def run(seed, dest):
+def run(seed, dest, export_final=False):
     base = ROOT/'model/61/bundle'
     src = (ROOT/'runs' if seed==19 else Path.home()/'.local/state/agent-multi/weight597')/f'4y-s{seed}'
     proof = p.read(DOC/f'actor-{seed}.json')
@@ -158,6 +158,9 @@ def run(seed, dest):
         print(seed,step,[(k,results[k]['VALIDATION']['ret']) for k in arms],flush=True)
     dest.mkdir(parents=True,exist_ok=True)
     p.write(dest/f'seed-{seed}.json',report)
+    if export_final:
+        for name,trained in arms.items():
+            trained.save(dest/f'{seed}-{name}.pt')
     return pair, obs['VALIDATION']
 
 
