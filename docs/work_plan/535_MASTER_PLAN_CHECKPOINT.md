@@ -177,3 +177,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Cuenta secuencial 2020–2023:** [605](605_sequential_open/README.md). Con las 198 propuestas y una sola ranura, el lado original superó al nativo en +499,30 / +236,55 USD (7 / 19), con menor drawdown. En 2022 la diferencia anual con 19 fue −320,61 USD. Sin promoción; siguiente, validación temporal independiente manteniendo pesos y regla.
 
 **Replay SAC posterior, 2025:** [606](606_forward_sac/README.md). Con los mismos actores y reloj padre reconstruido, las 60 propuestas dieron −380,03 / −216,43 USD respecto a los nativos; el DD aumentó en ambos casos. Los seis brazos perdieron. No promover ni invertir la regla; conservar como control negativo.
+
+**Apertura frente a gestión en TRAIN:** [607](607_stage_stability/README.md). En 18 cuentas cruzadas, cambiar 7 por 19 estando plano aporta +6.777,87 USD a la diferencia nativa; estando en posición, −559,74. Se reprodujeron los seis libros de 605 y se verificaron 152 horas con ambas direcciones ejecutables desde el mismo estado. Siguiente: separar operar/esperar de elegir dirección antes de otro entrenamiento.

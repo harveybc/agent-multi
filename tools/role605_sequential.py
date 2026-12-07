@@ -18,16 +18,19 @@ def requested(native, proposal, occupied, arm):
     return proposal if arm == 'original' else 3-proposal
 
 
-def simulate(env, ids, stamps, actions, proposals, arm):
+def simulate(env, ids, stamps, actions, proposals, arm, *, position_actions=None):
     from role600_attribution import COST
     e = env.engine
     env.reset()
+    if position_actions is not None and np.shape(position_actions) != np.shape(actions):
+        raise ValueError('unaligned position actions')
     events = []
     for i,(native,side) in enumerate(zip(actions,proposals,strict=True)):
         b = env.bar
         assert not env.finished and env.rows[b] == ids[i]
         pos = 0 if e.pos is None else e.pos.direction
-        act = requested(int(native),int(side),pos,arm)
+        act = (int(position_actions[i]) if pos and position_actions is not None
+               else requested(int(native),int(side),pos,arm))
         if side:
             events.append(dict(utc_ns=int(stamps[i]),entry_bar=b+1,position=int(pos),
                                proposal=int(side),native=int(native),action=int(act)))
