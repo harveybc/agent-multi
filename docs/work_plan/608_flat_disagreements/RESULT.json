@@ -1,0 +1,96 @@
+{
+  "decision": "flat_disagreement_train_diagnostic_no_promotion",
+  "manager": 7,
+  "decisions": 24025,
+  "accounts": {
+    "7": {
+      "trades": 1114,
+      "net": 87.12924500031477,
+      "dd": 12.757868020115982,
+      "costs": {
+        "spread_usd": 980.78577,
+        "slippage_usd": 867.9903300000001,
+        "commission_usd": 1508.45128,
+        "financing_usd": 70.746795
+      },
+      "gross": 3515.1034200002864
+    },
+    "timing19": {
+      "trades": 1164,
+      "net": 6145.865260000495,
+      "dd": 5.149644696475986,
+      "costs": {
+        "spread_usd": 1173.51755,
+        "slippage_usd": 1123.19192,
+        "commission_usd": 2039.79986,
+        "financing_usd": 94.44022
+      },
+      "gross": 10576.814810000518
+    },
+    "side19": {
+      "trades": 1115,
+      "net": 408.3777550002869,
+      "dd": 12.401750635591247,
+      "costs": {
+        "spread_usd": 1006.27029,
+        "slippage_usd": 886.0715700000001,
+        "commission_usd": 1544.55868,
+        "financing_usd": 71.558405
+      },
+      "gross": 3916.8367000003086
+    },
+    "19": {
+      "trades": 1168,
+      "net": 7130.164570000554,
+      "dd": 5.327676220339484,
+      "costs": {
+        "spread_usd": 1225.199785,
+        "slippage_usd": 1162.66487,
+        "commission_usd": 2123.83724,
+        "financing_usd": 93.53229
+      },
+      "gross": 11735.398755000577
+    }
+  },
+  "local": {
+    "19_opens": {
+      "attempts": 1604,
+      "executable": 1379,
+      "means": {
+        "direct": 3.2372603843367864,
+        "later": -0.348497338651202,
+        "net": 2.8887630456855935
+      }
+    },
+    "19_waits": {
+      "attempts": 2003,
+      "executable": 1368,
+      "means": {
+        "direct": 2.688063749999793,
+        "later": -1.5399874013156858,
+        "net": 1.1480763486841021
+      }
+    },
+    "opposite": {
+      "attempts": 41,
+      "executable": 34,
+      "means": {
+        "direct": 20.31265132353022,
+        "later": 4.503690147058873,
+        "net": 24.81634147058931
+      }
+    }
+  },
+  "contributions": {
+    "timing": {
+      "net": 6390.261415000224,
+      "positive": 13,
+      "negative": 3
+    },
+    "side": {
+      "net": 652.7739100000153,
+      "positive": 12,
+      "negative": 4
+    }
+  }
+}
