@@ -27,5 +27,6 @@
   {"id":"600-decision-ledger","report":true,"requires":{"599-critic-fork":"paired_diagnostic_no_promotion"},"module":"tools.role600_report"},
   {"id":"601-pre2024-open-wait","report":true,"requires":{"600-decision-ledger":"paired_ledger_only_no_promotion"},"module":"tools.role601_report"},
   {"id":"602-crossed-open-wait","report":true,"requires":{"601-pre2024-open-wait":"within_train_diagnostic_no_promotion"},"module":"tools.role602_report"},
-  {"id":"603-matched-clock","report":true,"requires":{"602-crossed-open-wait":"crossed_train_diagnostic_no_promotion"},"module":"tools.role603_report"}
+  {"id":"603-matched-clock","report":true,"requires":{"602-crossed-open-wait":"crossed_train_diagnostic_no_promotion"},"module":"tools.role603_report"},
+  {"id":"604-flipped-side","report":true,"requires":{"603-matched-clock":"matched_train_diagnostic_no_promotion"},"module":"tools.role604_report"}
 ]
