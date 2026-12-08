@@ -24,14 +24,15 @@ def branch(env, ids, a, i, stop, act):
         fork.step(int(act if j==i else a[j]))
     e=fork.engine
     assert not e.pos
-    book=e.trades
+    book=e.trades[len(env.engine.trades):]
     initial=book[0] if book and book[0]['entry_bar_abs']==origin else None
     if initial:
         assert initial['direction']=={1:1,2:-1}[act]
     direct=initial['net_usd'] if initial else 0.
     later=sum(t['net_usd'] for t in book[int(bool(initial)):])
     costs=sum(sum(t[k] for k in COST) for t in book)
-    net=e.balance-e.cfg.capital
+    assert env.engine.pos is None
+    net=e.balance-env.engine.balance
     assert max(abs(direct+later-net),abs(sum(t['gross_usd'] for t in book)-costs-net))<1e-7
     return dict(fill=int(bool(initial)),first=direct,later=later,net=net,cost=costs,
                 later_n=len(book)-int(bool(initial)))
