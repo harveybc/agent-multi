@@ -189,3 +189,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Selector planas frente a todas:** [611](611_dense_selector/README.md). En tres semillas de presupuesto igual, añadir horas ocupadas cambió el neto de validación 2024 en −353,50 / +281,04 / −505,83 USD. Los seis selectores operaron más y perdieron; no promover. Próximo: diagnóstico de valor en una sola intervención frente a sustituir toda la política de apertura.
 
 **Una sola intervención:** [612](612_single_open/README.md). En 2024, sobre estados planos del 7, los seis selectores perdieron entre 3,68 y 6,69 USD por comando cambiado, incluso devolviendo el control al siguiente tick. Negativas ambas partes (primera orden y continuación); 11/12 pronósticos lado/cabezal no superaron el RMSE de cero en el estado estándar. Sin promoción.
+
+**Partes de la ventaja:** [613](613_target_parts/README.md). Por desviación de puntaje, la asociación con la primera orden cayó de +8,57 USD en TRAIN a +0,98 en validación; con la continuación, de +0,49 a −0,42. Las aperturas adicionales pronosticaban cerca de +6 USD en ambos períodos, pero realizaron +5,83 frente a −4,58. Sin promoción.
