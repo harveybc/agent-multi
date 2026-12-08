@@ -39,5 +39,6 @@
   {"id":"612-single-open","report":true,"requires":{"611-dense-selector":"paired_selector_development_only"},"receipt":"docs/work_plan/612_single_open/RESULT.json"},
   {"id":"613-target-parts","report":true,"requires":{"612-single-open":"single_open_validation_no_promotion"},"receipt":"docs/work_plan/613_target_parts/RESULT.json"},
   {"id":"614-opportunity-mix","report":true,"requires":{"613-target-parts":"target_parts_diagnostic_no_promotion"},"receipt":"docs/work_plan/614_opportunity_mix/RESULT.json"},
-  {"id":"615-time-side","report":true,"requires":{"614-opportunity-mix":"within_cell_train_validation_diagnostic_no_promotion"},"receipt":"docs/work_plan/615_time_side/RESULT.json"}
+  {"id":"615-time-side","report":true,"requires":{"614-opportunity-mix":"within_cell_train_validation_diagnostic_no_promotion"},"receipt":"docs/work_plan/615_time_side/RESULT.json"},
+  {"id":"616-native-entry-side","report":true,"requires":{"615-time-side":"time_side_diagnostic_no_promotion"},"receipt":"docs/work_plan/616_native_entry_side/RESULT.json"}
 ]

@@ -1,0 +1,519 @@
+{
+  "decision": "native_entry_side_diagnostic_no_promotion",
+  "accounts": [
+    {
+      "period": "TRAIN",
+      "head": "native",
+      "openings": 1114,
+      "missed": 0,
+      "trades": 1114,
+      "net": 87.12924500031477,
+      "ret": 0.8712924500031477,
+      "dd": 12.757868020115982,
+      "gross": 3515.1034200002864,
+      "costs": {
+        "spread_usd": 980.78577,
+        "slippage_usd": 867.9903300000001,
+        "commission_usd": 1508.45128,
+        "financing_usd": 70.746795
+      }
+    },
+    {
+      "period": "TRAIN",
+      "head": "mirror",
+      "openings": 1114,
+      "missed": 68,
+      "trades": 1046,
+      "net": -5465.190734999704,
+      "ret": -54.65190734999704,
+      "dd": 55.175151312906756,
+      "gross": -3244.837239999714,
+      "costs": {
+        "spread_usd": 630.4072,
+        "slippage_usd": 592.9825800000001,
+        "commission_usd": 938.29428,
+        "financing_usd": 58.669435
+      }
+    },
+    {
+      "period": "TRAIN",
+      "head": "flat-7",
+      "openings": 1114,
+      "missed": 26,
+      "trades": 1088,
+      "net": 3936.4497500004672,
+      "ret": 39.364497500004674,
+      "dd": 8.582078736228393,
+      "gross": 8147.178150000476,
+      "costs": {
+        "spread_usd": 1214.64716,
+        "slippage_usd": 1013.23621,
+        "commission_usd": 1850.02846,
+        "financing_usd": 132.81657
+      }
+    },
+    {
+      "period": "TRAIN",
+      "head": "all-7",
+      "openings": 1114,
+      "missed": 30,
+      "trades": 1084,
+      "net": 2260.492440000384,
+      "ret": 22.604924400003835,
+      "dd": 9.978292813331846,
+      "gross": 5915.3825350003835,
+      "costs": {
+        "spread_usd": 1040.721105,
+        "slippage_usd": 889.25229,
+        "commission_usd": 1598.12723,
+        "financing_usd": 126.78947000000001
+      }
+    },
+    {
+      "period": "TRAIN",
+      "head": "flat-19",
+      "openings": 1114,
+      "missed": 32,
+      "trades": 1082,
+      "net": 4291.059385000441,
+      "ret": 42.9105938500044,
+      "dd": 6.529424896060354,
+      "gross": 8295.778020000418,
+      "costs": {
+        "spread_usd": 1159.74264,
+        "slippage_usd": 962.0324800000001,
+        "commission_usd": 1764.7259,
+        "financing_usd": 118.217615
+      }
+    },
+    {
+      "period": "TRAIN",
+      "head": "all-19",
+      "openings": 1114,
+      "missed": 26,
+      "trades": 1088,
+      "net": 2285.2125350003753,
+      "ret": 22.852125350003753,
+      "dd": 7.995472618761401,
+      "gross": 6087.698900000391,
+      "costs": {
+        "spread_usd": 1062.09158,
+        "slippage_usd": 904.91498,
+        "commission_usd": 1624.5502,
+        "financing_usd": 210.929605
+      }
+    },
+    {
+      "period": "TRAIN",
+      "head": "flat-43",
+      "openings": 1114,
+      "missed": 30,
+      "trades": 1084,
+      "net": 1665.1606950003425,
+      "ret": 16.651606950003423,
+      "dd": 8.99841620182672,
+      "gross": 5347.692615000346,
+      "costs": {
+        "spread_usd": 1071.386405,
+        "slippage_usd": 913.7374000000001,
+        "commission_usd": 1630.22916,
+        "financing_usd": 67.178955
+      }
+    },
+    {
+      "period": "TRAIN",
+      "head": "all-43",
+      "openings": 1114,
+      "missed": 35,
+      "trades": 1079,
+      "net": 3303.199155000355,
+      "ret": 33.03199155000355,
+      "dd": 6.634196425288086,
+      "gross": 7228.96897000037,
+      "costs": {
+        "spread_usd": 1119.54999,
+        "slippage_usd": 941.45522,
+        "commission_usd": 1710.51034,
+        "financing_usd": 154.254265
+      }
+    },
+    {
+      "period": "VALIDATION",
+      "head": "native",
+      "openings": 186,
+      "missed": 0,
+      "trades": 186,
+      "net": 1492.231700000042,
+      "ret": 14.92231700000042,
+      "dd": 4.668257427279543,
+      "gross": 2182.710065000048,
+      "costs": {
+        "spread_usd": 199.974685,
+        "slippage_usd": 182.73559,
+        "commission_usd": 326.92716,
+        "financing_usd": -19.15907
+      }
+    },
+    {
+      "period": "VALIDATION",
+      "head": "mirror",
+      "openings": 186,
+      "missed": 9,
+      "trades": 177,
+      "net": -1477.2116699998933,
+      "ret": -14.772116699998934,
+      "dd": 15.22815253197014,
+      "gross": -862.7789149999002,
+      "costs": {
+        "spread_usd": 160.116875,
+        "slippage_usd": 165.03757000000002,
+        "commission_usd": 252.12677,
+        "financing_usd": 37.15154
+      }
+    },
+    {
+      "period": "VALIDATION",
+      "head": "flat-7",
+      "openings": 186,
+      "missed": 3,
+      "trades": 183,
+      "net": -99.91339499991045,
+      "ret": -0.9991339499991045,
+      "dd": 5.872047657404167,
+      "gross": 558.7809500000928,
+      "costs": {
+        "spread_usd": 181.05229,
+        "slippage_usd": 174.822,
+        "commission_usd": 287.71757,
+        "financing_usd": 15.102485
+      }
+    },
+    {
+      "period": "VALIDATION",
+      "head": "all-7",
+      "openings": 186,
+      "missed": 1,
+      "trades": 185,
+      "net": 366.2630250000693,
+      "ret": 3.662630250000693,
+      "dd": 5.931708993010664,
+      "gross": 1051.4912300000801,
+      "costs": {
+        "spread_usd": 192.9504,
+        "slippage_usd": 182.97331,
+        "commission_usd": 310.62318,
+        "financing_usd": -1.3186850000000012
+      }
+    },
+    {
+      "period": "VALIDATION",
+      "head": "flat-19",
+      "openings": 186,
+      "missed": 1,
+      "trades": 185,
+      "net": 146.24630500009698,
+      "ret": 1.4624630500009699,
+      "dd": 4.98279148626859,
+      "gross": 820.4550950000929,
+      "costs": {
+        "spread_usd": 182.221475,
+        "slippage_usd": 174.78127,
+        "commission_usd": 294.20685,
+        "financing_usd": 22.999195
+      }
+    },
+    {
+      "period": "VALIDATION",
+      "head": "all-19",
+      "openings": 186,
+      "missed": 3,
+      "trades": 183,
+      "net": -414.68043499987834,
+      "ret": -4.146804349998783,
+      "dd": 5.812228435069155,
+      "gross": 242.11367000011612,
+      "costs": {
+        "spread_usd": 175.45459,
+        "slippage_usd": 174.37165000000002,
+        "commission_usd": 283.4797,
+        "financing_usd": 23.488165000000002
+      }
+    },
+    {
+      "period": "VALIDATION",
+      "head": "flat-43",
+      "openings": 186,
+      "missed": 2,
+      "trades": 184,
+      "net": 317.6190100000822,
+      "ret": 3.176190100000822,
+      "dd": 4.958906306677724,
+      "gross": 976.3011300000775,
+      "costs": {
+        "spread_usd": 185.26733000000002,
+        "slippage_usd": 175.98163000000002,
+        "commission_usd": 297.41019,
+        "financing_usd": 0.022969999999999602
+      }
+    },
+    {
+      "period": "VALIDATION",
+      "head": "all-43",
+      "openings": 186,
+      "missed": 1,
+      "trades": 185,
+      "net": -575.1124499999114,
+      "ret": -5.751124499999114,
+      "dd": 8.500204711438531,
+      "gross": 85.34516000008546,
+      "costs": {
+        "spread_usd": 180.35781,
+        "slippage_usd": 182.45646000000002,
+        "commission_usd": 290.85742,
+        "financing_usd": 6.78592
+      }
+    }
+  ],
+  "paired": [
+    {
+      "period": "TRAIN",
+      "head": "native",
+      "block": "period",
+      "n": 1114,
+      "changed": 0,
+      "buy": 431,
+      "positive_flips": 0,
+      "nonpositive_flips": 0,
+      "native": 0.07821296678661273,
+      "chosen": 0.07821296678661273,
+      "delta": 0.0,
+      "later": 0.0,
+      "weekly": 0.0
+    },
+    {
+      "period": "TRAIN",
+      "head": "mirror",
+      "block": "period",
+      "n": 1114,
+      "changed": 1114,
+      "buy": 683,
+      "positive_flips": 0,
+      "nonpositive_flips": 0,
+      "native": 0.07821296678661273,
+      "chosen": -7.284358599640524,
+      "delta": -7.362571566427136,
+      "later": -0.26879672800717097,
+      "weekly": -7.631368294434413
+    },
+    {
+      "period": "TRAIN",
+      "head": "flat-7",
+      "block": "period",
+      "n": 1114,
+      "changed": 384,
+      "buy": 583,
+      "positive_flips": 227,
+      "nonpositive_flips": 157,
+      "native": 0.07821296678661273,
+      "chosen": 3.2763930700183033,
+      "delta": 3.1981801032316906,
+      "later": -0.11811776929980854,
+      "weekly": 3.080062333931882
+    },
+    {
+      "period": "TRAIN",
+      "head": "all-7",
+      "block": "period",
+      "n": 1114,
+      "changed": 430,
+      "buy": 575,
+      "positive_flips": 252,
+      "nonpositive_flips": 178,
+      "native": 0.07821296678661273,
+      "chosen": 2.089516633752551,
+      "delta": 2.0113036669659388,
+      "later": -0.3086153321364571,
+      "weekly": 1.702688334829443
+    },
+    {
+      "period": "TRAIN",
+      "head": "flat-19",
+      "block": "period",
+      "n": 1114,
+      "changed": 392,
+      "buy": 565,
+      "positive_flips": 280,
+      "nonpositive_flips": 112,
+      "native": 0.07821296678661273,
+      "chosen": 3.361725300718444,
+      "delta": 3.283512333931832,
+      "later": 0.21249051615797787,
+      "weekly": 3.4960028500898086
+    },
+    {
+      "period": "TRAIN",
+      "head": "all-19",
+      "block": "period",
+      "n": 1114,
+      "changed": 401,
+      "buy": 706,
+      "positive_flips": 252,
+      "nonpositive_flips": 149,
+      "native": 0.07821296678661273,
+      "chosen": 1.9701854578100046,
+      "delta": 1.8919724910233917,
+      "later": -0.034143087971284285,
+      "weekly": 1.8578294030521125
+    },
+    {
+      "period": "TRAIN",
+      "head": "flat-43",
+      "block": "period",
+      "n": 1114,
+      "changed": 376,
+      "buy": 495,
+      "positive_flips": 221,
+      "nonpositive_flips": 155,
+      "native": 0.07821296678661273,
+      "chosen": 1.6013538958710287,
+      "delta": 1.5231409290844167,
+      "later": 0.04438425044883283,
+      "weekly": 1.5675251795332303
+    },
+    {
+      "period": "TRAIN",
+      "head": "all-43",
+      "block": "period",
+      "n": 1114,
+      "changed": 389,
+      "buy": 586,
+      "positive_flips": 241,
+      "nonpositive_flips": 148,
+      "native": 0.07821296678661273,
+      "chosen": 2.8061141337525295,
+      "delta": 2.7279011669659163,
+      "later": 0.0031425314182972,
+      "weekly": 2.731043698384182
+    },
+    {
+      "period": "VALIDATION",
+      "head": "native",
+      "block": "period",
+      "n": 186,
+      "changed": 0,
+      "buy": 40,
+      "positive_flips": 0,
+      "nonpositive_flips": 0,
+      "native": 8.022751075269076,
+      "chosen": 8.022751075269076,
+      "delta": 0.0,
+      "later": 0.0,
+      "weekly": 0.0
+    },
+    {
+      "period": "VALIDATION",
+      "head": "mirror",
+      "block": "period",
+      "n": 186,
+      "changed": 186,
+      "buy": 146,
+      "positive_flips": 0,
+      "nonpositive_flips": 0,
+      "native": 8.022751075269076,
+      "chosen": -9.670062822579919,
+      "delta": -17.692813897848996,
+      "later": 0.2743541129032706,
+      "weekly": -17.41845978494573
+    },
+    {
+      "period": "VALIDATION",
+      "head": "flat-7",
+      "block": "period",
+      "n": 186,
+      "changed": 74,
+      "buy": 100,
+      "positive_flips": 45,
+      "nonpositive_flips": 29,
+      "native": 8.022751075269076,
+      "chosen": -0.5065251344080387,
+      "delta": -8.529276209677114,
+      "later": 0.3132246236559569,
+      "weekly": -8.216051586021079
+    },
+    {
+      "period": "VALIDATION",
+      "head": "all-7",
+      "block": "period",
+      "n": 186,
+      "changed": 61,
+      "buy": 71,
+      "positive_flips": 36,
+      "nonpositive_flips": 25,
+      "native": 8.022751075269076,
+      "chosen": 2.1913863709681944,
+      "delta": -5.831364704300881,
+      "later": 0.6090148924731684,
+      "weekly": -5.222349811827713
+    },
+    {
+      "period": "VALIDATION",
+      "head": "flat-19",
+      "block": "period",
+      "n": 186,
+      "changed": 76,
+      "buy": 100,
+      "positive_flips": 47,
+      "nonpositive_flips": 29,
+      "native": 8.022751075269076,
+      "chosen": 1.1595154838715191,
+      "delta": -6.863235591397557,
+      "later": 1.1385174999999972,
+      "weekly": -5.724718091397511
+    },
+    {
+      "period": "VALIDATION",
+      "head": "all-19",
+      "block": "period",
+      "n": 186,
+      "changed": 90,
+      "buy": 112,
+      "positive_flips": 50,
+      "nonpositive_flips": 40,
+      "native": 8.022751075269076,
+      "chosen": -2.025397150536916,
+      "delta": -10.048148225805992,
+      "later": 1.0981218010752685,
+      "weekly": -8.950026424730666
+    },
+    {
+      "period": "VALIDATION",
+      "head": "flat-43",
+      "block": "period",
+      "n": 186,
+      "changed": 57,
+      "buy": 81,
+      "positive_flips": 29,
+      "nonpositive_flips": 28,
+      "native": 8.022751075269076,
+      "chosen": 1.7455539516133551,
+      "delta": -6.27719712365572,
+      "later": 1.150712338709674,
+      "weekly": -5.126484784946017
+    },
+    {
+      "period": "VALIDATION",
+      "head": "all-43",
+      "block": "period",
+      "n": 186,
+      "changed": 66,
+      "buy": 86,
+      "positive_flips": 34,
+      "nonpositive_flips": 32,
+      "native": 8.022751075269076,
+      "chosen": -3.621447123655391,
+      "delta": -11.644198198924467,
+      "later": 1.159823118279577,
+      "weekly": -10.484375080644845
+    }
+  ]
+}

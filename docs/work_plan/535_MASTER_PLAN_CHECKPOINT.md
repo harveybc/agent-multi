@@ -195,3 +195,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Mezcla frente a resultado interno:** [614](614_opportunity_mix/README.md). En celdas comunes de lado, puntaje y volatilidad, pasar a las frecuencias de 2024 manteniendo resultados TRAIN deja +5,41 USD frente a −2,91 realizados; cambio interno simétrico −9,44 USD. Cobertura 99,5/99,8 %. No recalibrar por mezcla; sin promoción.
 
 **Hora frente a lado:** [615](615_time_side/README.md). En validación 2024, las aperturas adicionales mejoraron al control sin puntaje en +2,28 USD/orden: +0,81 por la hora y +1,47 por el lado. El neto absoluto siguió en −2,93. No promover ni autorizar entradas adicionales.
+
+**Lado en aperturas del 7:** [616](616_native_entry_side/README.md). Sobre las mismas 186 aperturas de 2024, sustituir la dirección nativa perdió 8,20 USD por orden en promedio entre seis cabezales, frente a +2,44 en TRAIN. Ningún sustituto superó al 7 en validación. Cerrar esta variante sin promoción.
