@@ -193,3 +193,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Partes de la ventaja:** [613](613_target_parts/README.md). Por desviación de puntaje, la asociación con la primera orden cayó de +8,57 USD en TRAIN a +0,98 en validación; con la continuación, de +0,49 a −0,42. Las aperturas adicionales pronosticaban cerca de +6 USD en ambos períodos, pero realizaron +5,83 frente a −4,58. Sin promoción.
 
 **Mezcla frente a resultado interno:** [614](614_opportunity_mix/README.md). En celdas comunes de lado, puntaje y volatilidad, pasar a las frecuencias de 2024 manteniendo resultados TRAIN deja +5,41 USD frente a −2,91 realizados; cambio interno simétrico −9,44 USD. Cobertura 99,5/99,8 %. No recalibrar por mezcla; sin promoción.
+
+**Hora frente a lado:** [615](615_time_side/README.md). En validación 2024, las aperturas adicionales mejoraron al control sin puntaje en +2,28 USD/orden: +0,81 por la hora y +1,47 por el lado. El neto absoluto siguió en −2,93. No promover ni autorizar entradas adicionales.
