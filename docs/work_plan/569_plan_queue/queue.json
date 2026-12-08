@@ -32,5 +32,6 @@
   {"id":"605-sequential-open","report":true,"requires":{"604-flipped-side":"direction_train_diagnostic_no_promotion"},"module":"tools.role605_report"},
   {"id":"606-forward-sac","report":true,"requires":{"605-sequential-open":"sequential_train_diagnostic_no_promotion"},"receipt":"docs/work_plan/606_forward_sac/RESULT.json"},
   {"id":"607-stage-stability","report":true,"requires":{"606-forward-sac":"forward_offline_no_promotion"},"receipt":"docs/work_plan/607_stage_stability/RESULT.json"},
-  {"id":"608-flat-disagreements","report":true,"requires":{"607-stage-stability":"stage_stability_train_only_no_promotion"},"receipt":"docs/work_plan/608_flat_disagreements/RESULT.json"}
+  {"id":"608-flat-disagreements","report":true,"requires":{"607-stage-stability":"stage_stability_train_only_no_promotion"},"receipt":"docs/work_plan/608_flat_disagreements/RESULT.json"},
+  {"id":"609-matched-opportunities","report":true,"requires":{"608-flat-disagreements":"flat_disagreement_train_diagnostic_no_promotion"},"receipt":"docs/work_plan/609_matched_opportunities/RESULT.json"}
 ]
