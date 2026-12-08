@@ -12,13 +12,22 @@
     "../617_transversal_validity/README.md",
     "../397_HISTORICAL_61_PREFIX.md",
     "../606_forward_sac/inputs.json",
-    "folds.csv"
+    "folds.csv",
+    "BASE_CONVERGENCE.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
-    "Design weekly runner and D2-D5 tests; verify projections on CPU"
+    "Design D2-D5 and B0 tests including fail-closed dispatch; verify projections on CPU"
   ],
+  "base_qualification": {
+    "required_seeds": [7, 19, 43],
+    "status_by_history_years": {"4": "NOT_RUN", "8": "NOT_RUN"},
+    "prerequisites": ["D1", "D2", "D3", "D4", "D5 logging"],
+    "weekly_refits_require": "B0_PASS on identical history length and versioned recipe"
+  },
   "blocked_actions": [
+    "Weekly F/W/C before recipe-specific B0_PASS",
+    "Early-stopping ablation with unqualified base",
     "Scientific GPU campaign before gates",
     "Promotion, DEAP or new floating selection"
   ],
@@ -26,6 +35,10 @@
     {
       "date": "2026-12-08",
       "event": "Weekly protocol defined; calendar is design only. No training, timing estimate or model promotion."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "B0 moved before weekly execution; stopping for patience alone cannot certify a plateau. Phase 1 keeps feature-level filtering; phase 2 economic qualification requires reproducible training."
     }
   ]
 }
