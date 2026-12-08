@@ -1,0 +1,31 @@
+{
+  "schema": "agent_multi.weekly_qualification_design.v1",
+  "initiative": 618,
+  "current_stage": "S3_ACCEPTANCE_TEST_DESIGN",
+  "prior_stages": {
+    "S0": "Discovery reviewed in 617",
+    "S1": "Requirements and numeric gates in README",
+    "S2": "Normal, late, no-champion and missing-history paths specified"
+  },
+  "traceability": "README.md#barreras-antes-de-gastar-gpu",
+  "evidence": [
+    "../617_transversal_validity/README.md",
+    "../397_HISTORICAL_61_PREFIX.md",
+    "../606_forward_sac/inputs.json",
+    "folds.csv"
+  ],
+  "next_allowed_actions": [
+    "Build and audit D1 real point-in-time manifests",
+    "Design weekly runner and D2-D5 tests; verify projections on CPU"
+  ],
+  "blocked_actions": [
+    "Scientific GPU campaign before gates",
+    "Promotion, DEAP or new floating selection"
+  ],
+  "history": [
+    {
+      "date": "2026-12-08",
+      "event": "Weekly protocol defined; calendar is design only. No training, timing estimate or model promotion."
+    }
+  ]
+}
