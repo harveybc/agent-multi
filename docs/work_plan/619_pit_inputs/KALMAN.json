@@ -1,0 +1,49 @@
+{
+  "scope": "DIAGNOSTIC_ONLY",
+  "common_burn_in": 512,
+  "core_sha256": "c80847bb149c7af1ad50e42301b5cd70608e6c37702ce8cc6a7b9eb70f36d2ca",
+  "all_fit_first": "2010-05-14T15:00:00+00:00",
+  "all_fit_last_available": "2015-12-31T22:00:00+00:00",
+  "runs": {
+    "original_in_sample_reference_only": {
+      "fit_rows": 21809,
+      "converged": true,
+      "boundary": [
+        "q_slope"
+      ],
+      "q_slope": 2.5566456963200593e-24,
+      "r": 2.721127432558399e-08,
+      "q_level": 1.0742657920999552e-06,
+      "std": 2.5328711174319713e-05,
+      "finite": 24383,
+      "abs_q99": 8.950022433855624e-05
+    },
+    "2015": {
+      "fit_rows": 6226,
+      "converged": true,
+      "boundary": [
+        "q_slope",
+        "r"
+      ],
+      "q_slope": 2.70763666226583e-23,
+      "r": 7.703784551376495e-19,
+      "q_level": 2.340754873103178e-06,
+      "std": 3.456673946728098e-16,
+      "finite": 24383,
+      "abs_q99": 1.2281842209915794e-15
+    },
+    "all_pre2016": {
+      "fit_rows": 35154,
+      "converged": true,
+      "boundary": [
+        "q_slope"
+      ],
+      "q_slope": 9.280510640812336e-15,
+      "r": 1.1445627030215821e-08,
+      "q_level": 1.530801860615911e-06,
+      "std": 7.73573602594673e-06,
+      "finite": 24383,
+      "abs_q99": 2.742657126914216e-05
+    }
+  }
+}

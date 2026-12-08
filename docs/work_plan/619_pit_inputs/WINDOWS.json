@@ -1,0 +1,31 @@
+{
+  "scope": "FINITE_SLOTS_ONLY_BEFORE_BUSINESS_RULES_AND_LABELS",
+  "parent_recipe_sha256": "1f9d5ad1c37d5ecea4e84bf10740edfb25258d26c62d4e49bde744fe934548bf",
+  "panel_sha256": "520b484f9d46732b53d7d44f7cb983b2916b1800400ff466e83942bcc5db5f5c",
+  "stats": {
+    "H4_FIT": {
+      "bars": 24895,
+      "selected_windows": 24588,
+      "parent_windows": 24026,
+      "selected_only": 562,
+      "parent_only": 0,
+      "missing_parent_channel_windows_not_additive": {
+        "fac.fx_f1.ret_1": 52,
+        "fac.fx_f1.ret_4": 58,
+        "fac.fx_f1.ret_24": 98,
+        "wv.usd.A4": 562,
+        "hb.eur.phase_cos": 153,
+        "hb.eur.phase_sin": 153,
+        "hb.eur.inst_freq": 153
+      }
+    },
+    "monitor": {
+      "bars": 6175,
+      "selected_windows": 6162,
+      "parent_windows": 6162,
+      "selected_only": 0,
+      "parent_only": 0,
+      "missing_parent_channel_windows_not_additive": {}
+    }
+  }
+}

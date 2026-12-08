@@ -15,7 +15,8 @@
     "folds.csv",
     "BASE_CONVERGENCE.md",
     "../../../tools/role618_curve_review.py",
-    "../../../tests/test_role618_curve_review.py"
+    "../../../tests/test_role618_curve_review.py",
+    "../619_pit_inputs/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
@@ -36,6 +37,10 @@
     "Promotion, DEAP or new floating selection"
   ],
   "history": [
+    {
+      "date": "2026-12-08",
+      "event": "619: real selected61 input reconstruction and Kalman sensitivity; partial D1 only, no B0 or weekly dispatch."
+    },
     {
       "date": "2026-12-08",
       "event": "Weekly protocol defined; calendar is design only. No training, timing estimate or model promotion."

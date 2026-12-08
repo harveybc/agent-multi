@@ -1,0 +1,21 @@
+# 619. Origen temporal del panel de 61 entradas
+
+Trabajo de D1 en [618](../618_weekly_qualification/README.md), no un entrenamiento. El calendario de 52 semanas, la arquitectura de cuatro expertos y el criterio de convergencia entre tres semillas no cambian. No hay nuevo resultado de PnL.
+
+**Defecto encontrado.** Cinco de las 61 entradas de archivo (Kalman y tres probabilidades GMM con su entropia) se emitieron para fechas anteriores al ajuste de los productores que las generaron. Que un filtro no use un suavizador futuro no basta si sus parametros proceden del futuro. Esto invalida el uso point-in-time de ese panel tal cual; no identifica por si solo la causa de no convergencia.
+
+**Reproduccion.** En el host que tiene los archivos verificados por hash, ejecutar `bash tools/run_role619_input_audit.sh <directorio-nuevo>`. No sobrescribe el panel de origen. Corre pruebas, ajusta productores, compara prefijos y ejecuta en dos procesos CPU la reconstruccion de las otras 56 entradas. Produce parquet, parametros, RESULT.json y KALMAN.json. Si falla la paridad, no pasa al contraste siguiente. No programa entrenamientos.
+
+| Comprobacion | Que significa |
+|---|---|
+| Origen | Solo EURUSD Bid H1 real. Para ajustar parametros, exigir barra cerrada estrictamente antes de 2016-01-01 UTC. El GMM usa 2015, 6.202 observaciones completas. |
+| Sensibilidad de Kalman | En el mismo tramo 2020-23, descartando los primeros 512 ticks, el ajuste de 2015 (6.226 barras) produjo nivel menos cierre con std 3,46e-16. La varianza de observacion ajustada quedo en el borde cero. Con todo el historico disponible antes de 2016 (35.154 barras) se obtuvo std 7,74e-6. El ajuste antiguo daba 2,53e-5, solo referencia dentro de muestra. |
+| Decision | Construir el candidato con Kalman ajustado en toda la prehistoria real disponible; no amplificar un residual casi nulo mediante estandarizacion. El GMM no cambia entre los dos paneles candidatos. No se selecciono por PnL, ni se toco el monitor para elegir el ajuste. |
+| Reloj | Los indices identifican aperturas de barra, disponibilidad al cierre +1 h. No rellenar valores no finitos, ni tratarlos como NOP. Reusar sin modificar las otras 56 columnas, verificar el parquet tras releerlo y reproducirlas independientemente con los productores de origen. |
+| Causalidad observada | Cinco series probadas truncando en cuatro cortes; las otras 56 se reconstruyen con y sin las 73 barras finales y con esas 73 barras perturbadas (OHLC x1,2) en cada panel. La cobertura completa de filas no significa probar cada sufijo posible. |
+
+**Limites.** El proveedor historico de precios no es un archivo de todos los vintages de publicacion. El calendario y el conjunto de filas admitidas son entradas de esta comprobacion, no resultados de ella. Las cotizaciones previas a 2016 inicializan el filtro; la serie de emision empieza con calentamiento en 2015. El parquet conserva NaN historicos. Ninguna de estas filas equivale por si sola a una ventana elegible, una etiqueta madura o una orden ejecutable.
+
+**Resultados:** [reconstruccion](RESULT.json), [contraste Kalman](KALMAN.json), [ventanas](WINDOWS.json). En 55.770 barras, 55.508 filas finitas; ninguna discrepancia superior a 1e-9 en el replay de las 56 entradas de archivo. El criterio de finitud de las 13 observaciones para H4 da 24.588 ventanas con 61 columnas frente a 24.026 con el soporte padre: 562 diferencias antes de aplicar reglas de cuenta o purga de etiquetas. En monitor: 6.162 en ambos. No confundir este conteo con el comportamiento de un ejecutor que primero compacte filas validas y despues construya ventanas. No admitir las 562 automaticamente ni asociarlas a una ganancia.
+
+**Siguiente dependencia:** cerrar el manifiesto del primer FIT y monitor H4: soporte del reloj padre frente al de 61 entradas, disponibilidad real de las ventanas de 13 observaciones con stride 2, etiquetas purgadas, version temporal de la tabla de riesgo y hashes del tensor consumido. H8 tiene ademas cuatro exclusiones de investigacion del archivo 397 que no son cierres certificados. No usar la cuota diaria del antiguo generador de demostraciones. D2 debe demostrar con lotes reales actualizaciones de los cuatro expertos completos, no de cabezas sobre embeddings congelados. La evidencia de este paso no autoriza B0 ni F/W/C.

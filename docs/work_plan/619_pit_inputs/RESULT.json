@@ -1,0 +1,107 @@
+{
+  "status": "FIVE_CHANNEL_REPAIR_ONLY",
+  "training_launched": false,
+  "source_hashes": {
+    "h1": "8fb293c3d8f5613ffd0f781abf3da796352d2fb82e0006cb4ba493f5e9d46edb",
+    "m30": "3c5c833d0cb92a0081303e0e7114b37452a5f5c12e79df1d62d946ae9d0a0817",
+    "recipe": "96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021",
+    "spec": "a37df7503445d0eddff3207b08e6f9f5c424d4f64fef1b8dd309472f15d95813",
+    "closures": "71078e8f9a95c4438405a9fa3dafdffdc0f44183bbf27ba828168c18065e8350",
+    "store": "cd0eb8d20c0d0888f7814cda410557a79a927e5cc125e9de5c15dbe073d2f543",
+    "core": "c80847bb149c7af1ad50e42301b5cd70608e6c37702ce8cc6a7b9eb70f36d2ca",
+    "OHLC.parquet": "b4e17a3f6e77a8e89fafadca6a99b706fa9ccb61492472a418cc9750c5054462",
+    "WARMUP_OHLC.parquet": "4988a369192e5367efb70a20cfd1f443496c48be997b0606942d98abcbd37fd6",
+    "FEATURES.parquet": "5291bdf75e1a66e2db45e86e7cfd729a49a78473085173d70c5ba70e408eb0b1",
+    "CLOSURES.json": "86aa56a14ef19b47857e04a790b65884efa00c6f175c9ed1b48411018fee14ba"
+  },
+  "calibration_last_available": "2015-12-31T22:00:00+00:00",
+  "calibration_first": "2015-01-01T22:00:00+00:00",
+  "kalman_rows": 35154,
+  "kalman_fit": "all_pre2016",
+  "kalman_first": "2010-05-14T15:00:00+00:00",
+  "kalman_boundary": [
+    "q_slope"
+  ],
+  "gmm_rows": 6202,
+  "prefix_checks": [
+    "2016-01-03T22:00:00+00:00",
+    "2017-12-27T01:00:00+00:00",
+    "2020-01-02T00:00:00+00:00",
+    "2022-06-30T16:00:00+00:00"
+  ],
+  "unchanged_columns": 56,
+  "repaired_columns": [
+    "kf.lc.level_minus_close",
+    "rg.gmm.p0",
+    "rg.gmm.p1",
+    "rg.gmm.p2",
+    "rg.gmm.entropy"
+  ],
+  "changed_rows": {
+    "kf.lc.level_minus_close": 55770,
+    "rg.gmm.p0": 55766,
+    "rg.gmm.p1": 55770,
+    "rg.gmm.p2": 55673,
+    "rg.gmm.entropy": 55770
+  },
+  "rows": 55770,
+  "years": {
+    "2016": {
+      "rows": 6214,
+      "finite61": 6214
+    },
+    "2017": {
+      "rows": 6182,
+      "finite61": 6182
+    },
+    "2018": {
+      "rows": 6138,
+      "finite61": 6137
+    },
+    "2019": {
+      "rows": 6120,
+      "finite61": 6119
+    },
+    "2020": {
+      "rows": 6232,
+      "finite61": 5974
+    },
+    "2021": {
+      "rows": 6235,
+      "finite61": 6234
+    },
+    "2022": {
+      "rows": 6231,
+      "finite61": 6231
+    },
+    "2023": {
+      "rows": 6197,
+      "finite61": 6197
+    },
+    "2024": {
+      "rows": 6221,
+      "finite61": 6220
+    }
+  },
+  "panel_sha256": "520b484f9d46732b53d7d44f7cb983b2916b1800400ff466e83942bcc5db5f5c",
+  "params_sha256": "41f461be436fc098d240319ff78bbffe427aaa17dd0989711d76c995aa2457ca",
+  "replay56": [
+    {
+      "start": "2016-01-03T22:00:00+00:00",
+      "end": "2019-12-30T23:00:00+00:00",
+      "rows": 24654,
+      "mismatch_archive": {},
+      "mismatch_prefix": {},
+      "mismatch_future": {}
+    },
+    {
+      "start": "2020-01-02T00:00:00+00:00",
+      "end": "2024-12-31T20:00:00+00:00",
+      "rows": 31116,
+      "mismatch_archive": {},
+      "mismatch_prefix": {},
+      "mismatch_future": {}
+    }
+  ],
+  "replay56_pass": true
+}
