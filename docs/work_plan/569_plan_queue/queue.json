@@ -34,5 +34,6 @@
   {"id":"607-stage-stability","report":true,"requires":{"606-forward-sac":"forward_offline_no_promotion"},"receipt":"docs/work_plan/607_stage_stability/RESULT.json"},
   {"id":"608-flat-disagreements","report":true,"requires":{"607-stage-stability":"stage_stability_train_only_no_promotion"},"receipt":"docs/work_plan/608_flat_disagreements/RESULT.json"},
   {"id":"609-matched-opportunities","report":true,"requires":{"608-flat-disagreements":"flat_disagreement_train_diagnostic_no_promotion"},"receipt":"docs/work_plan/609_matched_opportunities/RESULT.json"},
-  {"id":"610-dense-openings","report":true,"requires":{"609-matched-opportunities":"matched_opportunity_train_only_no_promotion"},"receipt":"docs/work_plan/610_dense_openings/RESULT.json"}
+  {"id":"610-dense-openings","report":true,"requires":{"609-matched-opportunities":"matched_opportunity_train_only_no_promotion"},"receipt":"docs/work_plan/610_dense_openings/RESULT.json"},
+  {"id":"611-dense-selector","report":true,"requires":{"610-dense-openings":"dense_opening_labels_audited_no_training"},"receipt":"docs/work_plan/611_dense_selector/RESULT.json"}
 ]

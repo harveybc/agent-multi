@@ -185,3 +185,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Aperturas comparables:** [609](609_matched_opportunities/README.md). En 140 parejas del mismo lado, reloj y volatilidad similar, +4,02 USD/pareja para 19 frente a 7, de los cuales +3,45 provienen de la primera orden. Cobertura del 10,2 %; 2021 invierte el signo. Sin promoción.
 
 **Etiquetas densas de apertura:** [610](610_dense_openings/README.md). 19.197 horas con BUY y SELL ejecutables frente a esperar; 4.489 de ellas con cuenta nativa ocupada. Reproducidos todos los 3.648 desacuerdos de 608. Próximo: selector de dos ventajas, gestor 7 fijo y evaluación en cuenta secuencial; no confundir resultado retrospectivo con rendimiento aprendido.
+
+**Selector planas frente a todas:** [611](611_dense_selector/README.md). En tres semillas de presupuesto igual, añadir horas ocupadas cambió el neto de validación 2024 en −353,50 / +281,04 / −505,83 USD. Los seis selectores operaron más y perdieron; no promover. Próximo: diagnóstico de valor en una sola intervención frente a sustituir toda la política de apertura.
