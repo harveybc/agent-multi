@@ -37,5 +37,6 @@
   {"id":"610-dense-openings","report":true,"requires":{"609-matched-opportunities":"matched_opportunity_train_only_no_promotion"},"receipt":"docs/work_plan/610_dense_openings/RESULT.json"},
   {"id":"611-dense-selector","report":true,"requires":{"610-dense-openings":"dense_opening_labels_audited_no_training"},"receipt":"docs/work_plan/611_dense_selector/RESULT.json"},
   {"id":"612-single-open","report":true,"requires":{"611-dense-selector":"paired_selector_development_only"},"receipt":"docs/work_plan/612_single_open/RESULT.json"},
-  {"id":"613-target-parts","report":true,"requires":{"612-single-open":"single_open_validation_no_promotion"},"receipt":"docs/work_plan/613_target_parts/RESULT.json"}
+  {"id":"613-target-parts","report":true,"requires":{"612-single-open":"single_open_validation_no_promotion"},"receipt":"docs/work_plan/613_target_parts/RESULT.json"},
+  {"id":"614-opportunity-mix","report":true,"requires":{"613-target-parts":"target_parts_diagnostic_no_promotion"},"receipt":"docs/work_plan/614_opportunity_mix/RESULT.json"}
 ]
