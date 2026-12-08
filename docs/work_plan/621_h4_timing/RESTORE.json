@@ -1,0 +1,13 @@
+{
+  "scope": "SCRIPTED_MONITOR_REAL_BATCHES_NOT_FORTY_TRAINING_EPOCHS",
+  "anchor_epoch": 1,
+  "event_epoch": 40,
+  "model_adam_buffers_logits_equal": true,
+  "rng_preserved": true,
+  "learning_rates": [
+    5.9999999999999995e-05,
+    5.9999999999999995e-05,
+    5.9999999999999995e-05,
+    5.9999999999999995e-05
+  ]
+}

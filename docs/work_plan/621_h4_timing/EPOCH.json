@@ -1,0 +1,74 @@
+{
+  "scope": "NON_GOVERNING_CPU_COST_ONLY",
+  "epochs": 1,
+  "workers": [
+    {
+      "role": "OPEN_BUY",
+      "rows": 76196,
+      "batches": 149,
+      "last_batch": 420,
+      "fit_s": 30.968222878989764,
+      "inference_s": 3.7308804159983993,
+      "restore_test_s": 1.2827057719987351,
+      "total_worker_s": 36.05032511398895
+    },
+    {
+      "role": "OPEN_SELL",
+      "rows": 76196,
+      "batches": 149,
+      "last_batch": 420,
+      "fit_s": 37.41560721799033,
+      "inference_s": 3.1428848430223297,
+      "restore_test_s": 1.3331375109846704,
+      "total_worker_s": 41.96142955397954
+    },
+    {
+      "role": "CLOSE_BUY",
+      "rows": 569834,
+      "batches": 1113,
+      "last_batch": 490,
+      "fit_s": 182.52468364298693,
+      "inference_s": 2.7571806560154073,
+      "restore_test_s": 1.3049124050012324,
+      "total_worker_s": 186.74977813201258
+    },
+    {
+      "role": "CLOSE_SELL",
+      "rows": 583453,
+      "batches": 1140,
+      "last_batch": 285,
+      "fit_s": 183.99415426101768,
+      "inference_s": 2.6040786009980366,
+      "restore_test_s": 1.3067541889904533,
+      "total_worker_s": 188.06638528901385
+    }
+  ],
+  "accounts": [
+    {
+      "interval": [
+        "2020-01-01",
+        "2024-01-01"
+      ],
+      "bars": 24894,
+      "entries": 1260,
+      "net_usd": -3058.3538699996943,
+      "dd_pct": 31.106834262385863,
+      "equity_sha256": "d506c7793c53a8f90248abbc85c4a14e22c7d2a0401f625149e9ac3f98280cbf",
+      "actions_sha256": "c675bb066bee7e8454133f93b3733a53580e55c2b3063c14e5b995d25ce75fec"
+    },
+    {
+      "interval": [
+        "2024-01-01",
+        "2024-12-30"
+      ],
+      "bars": 6174,
+      "entries": 50,
+      "net_usd": -96.56793499997912,
+      "dd_pct": 2.4430860353689243,
+      "equity_sha256": "47127b4da85ae8e3b877f9b7f22d59b54a3bbcefbe292048ffc98fd613b0cf41",
+      "actions_sha256": "b2e412f06645d291262b68e457bc99c9047be241e9dcf76aa1d0598c09cd7c64"
+    }
+  ],
+  "accounts_and_engine_load_s": 1.6601127699832432,
+  "elapsed_s": 190.00212972000008
+}

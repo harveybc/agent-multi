@@ -17,7 +17,8 @@
     "../../../tools/role618_curve_review.py",
     "../../../tests/test_role618_curve_review.py",
     "../619_pit_inputs/README.md",
-    "../620_h4_inputs/README.md"
+    "../620_h4_inputs/README.md",
+    "../621_h4_timing/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",

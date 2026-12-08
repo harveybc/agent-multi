@@ -1,0 +1,17 @@
+{
+  "scope": "EXPLANATION_OF_HISTORICAL_MASK_NOT_A_NEW_PRODUCTION_CLOCK",
+  "wavelet_mask_mismatches": 0,
+  "future_perturbation_flips": 3118,
+  "splits": {
+    "fit": {
+      "n": 24026,
+      "clock_sha256": "181b3d3ca54cb2cd1d6244f37ed9ff0028ba24cda0d8769e7329d3cdfb611943",
+      "matches_runtime": true
+    },
+    "monitor": {
+      "n": 6162,
+      "clock_sha256": "07db182a141af4b83f723db1d35e7141321e9244c7da485b5e554769d5c9a86a",
+      "matches_runtime": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "cutoff": "2024-07-01T00:00:00+00:00",
+  "future_clock_changes": 520,
+  "clock_rows_compared": 27728,
+  "labels_compared": {
+    "3": {
+      "OPEN_BUY": 2464,
+      "OPEN_SELL": 2464,
+      "CLOSE_BUY": 17748,
+      "CLOSE_SELL": 17865
+    },
+    "6": {
+      "OPEN_BUY": 2464,
+      "OPEN_SELL": 2464,
+      "CLOSE_BUY": 20978,
+      "CLOSE_SELL": 21330
+    },
+    "12": {
+      "OPEN_BUY": 2464,
+      "OPEN_SELL": 2464,
+      "CLOSE_BUY": 30491,
+      "CLOSE_SELL": 32966
+    },
+    "24": {
+      "OPEN_BUY": 2464,
+      "OPEN_SELL": 2464,
+      "CLOSE_BUY": 39843,
+      "CLOSE_SELL": 41374
+    }
+  },
+  "scope": "stored parent features and market; not a publication vintage audit"
+}
