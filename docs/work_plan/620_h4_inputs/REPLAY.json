@@ -1,0 +1,61 @@
+{
+  "scope": "MONITOR_LABELS_ONLY_NO_TRAINING_OR_SELECTION",
+  "risk": {
+    "sha256": "caeb5a455e3ede90d75bc0e847c300c487840a13e2878eee1b7c31ecea487be8",
+    "profile_sha256": "aa2cb1f8f524db4091f8d3cd3b86b7b0f31af6f2ff71bb5a974f49e9d33d9d96",
+    "fit": [
+      "2020-01-01",
+      "2024-01-01"
+    ],
+    "rows": 8,
+    "status": "ENGINEERING_CONTROLS_NOT_OPTIMIZED"
+  },
+  "parity_2023_h3": {
+    "OPEN_BUY": 4679,
+    "OPEN_SELL": 4679,
+    "CLOSE_BUY": 22153,
+    "CLOSE_SELL": 22473
+  },
+  "monitor": [
+    {
+      "horizon": 3,
+      "sha256": "f8e980decf7deb20d939cf28ce655855a9e35689c836dd5ddbee393f7f290df4",
+      "n": {
+        "OPEN_BUY": 4889,
+        "OPEN_SELL": 4889,
+        "CLOSE_BUY": 33548,
+        "CLOSE_SELL": 33444
+      }
+    },
+    {
+      "horizon": 6,
+      "sha256": "8edea7abb12bf835b5001454739ad19a8d37eceef87ad8bc1179a8ed5d2fd78d",
+      "n": {
+        "OPEN_BUY": 4889,
+        "OPEN_SELL": 4889,
+        "CLOSE_BUY": 39875,
+        "CLOSE_SELL": 40245
+      }
+    },
+    {
+      "horizon": 12,
+      "sha256": "666e0c7d7ccaaf141010d11868394194bf1753588b0e7db0bcf22ab38d9cf005",
+      "n": {
+        "OPEN_BUY": 4889,
+        "OPEN_SELL": 4889,
+        "CLOSE_BUY": 58048,
+        "CLOSE_SELL": 63865
+      }
+    },
+    {
+      "horizon": 24,
+      "sha256": "81bbad0e12ea79f2f09b11cab0c1c2f75abc64d8abb37bae4e5004dd7612d95f",
+      "n": {
+        "OPEN_BUY": 4889,
+        "OPEN_SELL": 4889,
+        "CLOSE_BUY": 74208,
+        "CLOSE_SELL": 80222
+      }
+    }
+  ]
+}
