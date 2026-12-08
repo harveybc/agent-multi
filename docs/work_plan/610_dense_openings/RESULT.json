@@ -1,0 +1,28 @@
+{
+  "decision": "dense_opening_labels_audited_no_training",
+  "hours": 24025,
+  "executable": 19197,
+  "wait": 1252,
+  "buy": 8533,
+  "sell": 8559,
+  "tie": 853,
+  "weeks": 204,
+  "one_side_only": 0,
+  "verified_608": 3648,
+  "executable_while_occupied": 4489,
+  "executable_while_flat_wait": 13594,
+  "mean_advantages": {
+    "adv_buy": -4.274064999739051,
+    "adv_sell": -4.821428208834657
+  },
+  "margin_quantiles": {
+    "0.1": 1.5924619999987044,
+    "0.25": 23.439799999998286,
+    "0.5": 34.39765500000067,
+    "0.75": 40.94944000000032,
+    "0.9": 45.851590000002034
+  },
+  "near_tie_1usd": 1666,
+  "stress_changed": 189,
+  "file_sha256": "4a69e449b1c9de2b726eeb9e5e39888bfe63262f390a37e3bd71c7c766e9762f"
+}

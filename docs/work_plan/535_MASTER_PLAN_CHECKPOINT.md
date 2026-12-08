@@ -183,3 +183,5 @@ Orden y dependencias, **no una lista de jobs en ejecución**. La tarea 1 es la c
 **Tipo de desacuerdo en apertura:** [608](608_flat_disagreements/README.md). Con gestor 7 fijo, operar/esperar explica +6.390,26 USD de +7.043,04 USD en TRAIN. Los lados opuestos valen más por caso, pero sólo hubo 34 horas ejecutables. La continuación redujo el beneficio de esperar de +2,69 a +1,15 USD/caso. Siguiente: controlar lado, hora y volatilidad en la selección de oportunidades; sin promoción.
 
 **Aperturas comparables:** [609](609_matched_opportunities/README.md). En 140 parejas del mismo lado, reloj y volatilidad similar, +4,02 USD/pareja para 19 frente a 7, de los cuales +3,45 provienen de la primera orden. Cobertura del 10,2 %; 2021 invierte el signo. Sin promoción.
+
+**Etiquetas densas de apertura:** [610](610_dense_openings/README.md). 19.197 horas con BUY y SELL ejecutables frente a esperar; 4.489 de ellas con cuenta nativa ocupada. Reproducidos todos los 3.648 desacuerdos de 608. Próximo: selector de dos ventajas, gestor 7 fijo y evaluación en cuenta secuencial; no confundir resultado retrospectivo con rendimiento aprendido.
