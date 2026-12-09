@@ -1,0 +1,178 @@
+"""NON_GOVERNING: same-device process restart witness, not optimizer selection."""
+import argparse
+import json
+import os
+import platform
+import time
+from pathlib import Path
+
+import numpy as np
+import torch
+from gymnasium import spaces
+from torch import nn
+from agent_plugins.double_tcn_probe import DoubleTCNExtractor
+from tools.role620_h4_manifest import CACHE, END, FIT, MON, ROOT, ROLES, align, checked, digest, eligible, read
+
+BUNDLE=Path("/var/tmp/sac399-series/model/61/bundle")
+
+
+class ClassHead(nn.Module):
+    """Classification-only 404 readout; no dependency on its archived SAC trainer."""
+    def __init__(self,width,close):
+        super().__init__()
+        self.n=8 if close else 1
+        self.net=nn.Sequential(nn.Linear(width,8),nn.SiLU(),nn.Linear(8,4*self.n))
+
+    def forward(self,x,h,g):
+        a=self.net(x).reshape(-1,4,self.n,1)[torch.arange(len(h),device=h.device),h]
+        if self.n==8:
+            v=g/(g+g.new_tensor([1.,1.,24.]))
+            b=torch.ones_like(v[:,:1])
+            for c in v.split(1,dim=1):
+                b=torch.cat((b*(1-c),b*c),1)
+            a=a*b[:,:,None]
+        return a.sum(1)
+
+
+def same(a,b):
+    if isinstance(a,torch.Tensor): return torch.equal(a,b)
+    if isinstance(a,dict): return a.keys()==b.keys() and all(same(a[k],b[k]) for k in a)
+    if isinstance(a,(list,tuple)): return len(a)==len(b) and all(same(x,y) for x,y in zip(a,b))
+    return a==b
+
+
+def arrays(source,role,fixture):
+    rec=read(BUNDLE/"RECIPE.json")
+    checked(BUNDLE/"MODEL_CONFIG.json","ec4220fd36ccac2b5cc127ebb4b121dfa0043d7d019b5485c4b0cdc87f166e9c")
+    checked(BUNDLE/"RECIPE.json","96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021")
+    arch=read(BUNDLE/"MODEL_CONFIG.json")["architecture"].copy()
+    if arch.pop("head_width")!=8: raise ValueError("head")
+    if fixture:
+        rng=np.random.default_rng(622)
+        x=rng.normal(size=(1025,13,61)).astype("float32")
+        ix=np.arange(len(x))
+        h=ix%4
+        g=np.abs(x[:,-1,:3]).copy()
+        v=x[:,-1,0].copy()
+    else:
+        cache=source/"label_cache" if (source/"label_cache").is_dir() else CACHE
+        man=read(ROOT/"docs/work_plan/620_h4_inputs/MANIFEST.json")
+        with np.load(source/"H4.npz") as z:
+            x,ts=z["windows"],z["time"]
+            for split,lo,hi in [("fit",FIT,MON),("monitor",MON,END)]:
+                m=(ts>=lo)&(ts<hi)
+                for key,a in [("slots",z["slots"]),("times",ts),("tensor",x)]:
+                    if digest(a[m])!=man["support"][split][key+"_sha256"]:
+                        raise ValueError("source mismatch")
+        checked(cache/"CACHE.json","81ebd747d1de96a8f9c45e5102999fa62fef855e767e03e6a31300a039b3993f")
+        checked(cache/"market.npz",read(cache/"CACHE.json")["sha"])
+        with np.load(cache/"market.npz") as z: old=z["t"]
+        parts=[]
+        valid=np.ones(len(ts),bool)
+        for year in range(2020,2024):
+            for hi,hr in enumerate((3,6,12,24)):
+                key=f"labels-{year}-{hr}"
+                p=cache/key/"rows.npz"
+                checked(p,man["labels"][key])
+                with np.load(p) as z:
+                    ids=z[role+"_id"]
+                    val=z[role]
+                when=old[ids[:,0]]
+                m=eligible(ids[:,1],when,ids[:,2],FIT,MON)
+                parts.append((align(ts,when[m],valid),np.full(m.sum(),hi),val[m,:3],val[m,-2]))
+        ix,h,g,v=map(np.concatenate,zip(*parts))
+        if len(v)!=man["fit_rows"][role]: raise ValueError("partial epoch")
+    means=np.array([[v[(h==j)&(v<=0)].mean(),v[(h==j)&(v>0)].mean()] for j in range(4)])
+    return rec,arch,x,ix,h,g,v,means
+
+
+def run(args):
+    begin=time.monotonic()
+    device="cuda" if args.fixture else "cpu"
+    torch.set_num_threads(2)
+    torch.use_deterministic_algorithms(True)
+    torch.backends.cudnn.benchmark=False
+    torch.backends.cuda.matmul.allow_tf32=False
+    torch.backends.cudnn.allow_tf32=False
+    i=ROLES.index(args.role)
+    torch.manual_seed(621+i)
+    rec,arch,x,ix,h,g,v,means=arrays(args.source,args.role,args.fixture)
+    enc=DoubleTCNExtractor(spaces.Dict({"features":spaces.Box(-np.inf,np.inf,(13,61),np.float32)}),rec,**arch)
+    head=ClassHead(enc.features_dim,i>=2)
+    net=nn.ModuleList([enc,head]).to(device).train()
+    opt=torch.optim.AdamW(net.parameters(),lr=.0003,weight_decay=.001)
+    features,idx,h,g,y=[torch.from_numpy(a).to(device) for a in (x,ix,h,g,(v>0).astype("float32"))]
+    file=args.out/"anchor.pt"
+    order=torch.randperm(len(y),generator=torch.Generator().manual_seed(7621+i))
+    bs=128 if args.fixture else 512
+    steps=(len(y)+bs-1)//bs
+    cut=steps-min(5,steps//2)
+    start=0
+    def rng():
+        return torch.cuda.get_rng_state() if args.fixture else torch.get_rng_state()
+    def snapshot(cursor):
+        return dict(net=net.state_dict(),adam=opt.state_dict(),rng=rng(),cpu=torch.get_rng_state(),
+                    cursor=cursor,order=order,role=args.role,device=device,batch=bs,order_hash=digest(order.numpy()))
+    if args.mode=="resume":
+        st=torch.load(file,weights_only=True,map_location="cpu")
+        if (st["role"],st["device"],st["batch"],st["cursor"],st["order_hash"])!=(args.role,device,bs,cut,digest(order.numpy())):
+            raise ValueError("wrong checkpoint")
+        order=st["order"]
+        if digest(order.numpy())!=st["order_hash"]: raise ValueError("permutation")
+        net.load_state_dict(st["net"])
+        opt.load_state_dict(st["adam"])
+        torch.set_rng_state(st["cpu"])
+        if args.fixture: torch.cuda.set_rng_state(st["rng"])
+        start=st["cursor"]
+    hashes=[]
+    for n in range(start,steps):
+        if args.mode=="reference" and n==cut:
+            temp=file.with_suffix(".tmp")
+            torch.save(snapshot(n),temp)
+            temp.replace(file)
+        b=order[n*bs:(n+1)*bs]
+        if n>=cut: hashes.append(digest(b.numpy()))
+        b=b.to(device)
+        opt.zero_grad(set_to_none=True)
+        pred=head(enc({"features":features[idx[b]]}),h[b],g[b]).flatten()
+        loss=nn.functional.binary_cross_entropy_with_logits(pred,y[b])
+        if not torch.isfinite(loss): raise ValueError("nonfinite loss")
+        loss.backward()
+        opt.step()
+    net.eval()
+    with torch.inference_mode():
+        values=torch.cat([head.net(enc({"features":chunk})).reshape(len(chunk),4,head.n) for chunk in features.split(512)]).cpu().numpy()
+    if not np.isfinite(values).all(): raise ValueError("nonfinite scores")
+    final=args.out/"reference.pt"
+    state=snapshot(steps)
+    if args.mode=="reference":
+        torch.save(dict(state=state,batches=hashes,pid=os.getpid()),final)
+    else:
+        ref=torch.load(final,weights_only=True,map_location=device)
+        # Serialize to CPU for comparisons of model, Adam, cursor and both RNG states.
+        import io
+        def portable(s):
+            f=io.BytesIO();torch.save(s,f);f.seek(0)
+            return torch.load(f,weights_only=True,map_location="cpu")
+        if ref["pid"]==os.getpid() or ref["batches"]!=hashes or not same(portable(state),portable(ref["state"])):
+            raise ValueError("process restart diverged")
+        with np.load(args.out/"reference.npz") as z:
+            np.testing.assert_array_equal(z["scores"],values)
+            np.testing.assert_array_equal(z["means"],means)
+    np.savez_compressed(args.out/(args.mode+".npz"),scores=values,means=means)
+    data=dict(mode=args.mode,role=args.role,device=torch.cuda.get_device_name() if args.fixture else "CPU",
+              fixture=args.fixture,rows=len(v),epoch_batches=steps,executed_batches=steps-start,
+              cut=cut,score_hash=digest(values),elapsed_seconds=time.monotonic()-begin,
+              torch=str(torch.__version__),host=platform.node(),pid=os.getpid())
+    (args.out/(args.mode+".json")).write_text(json.dumps(data,indent=2))
+    print(data,flush=True)
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("source",type=Path);p.add_argument("out",type=Path)
+    p.add_argument("role",choices=ROLES);p.add_argument("mode",choices=["reference","resume"])
+    p.add_argument("--fixture",action="store_true")
+    a=p.parse_args()
+    a.out.mkdir(exist_ok=True,parents=True)
+    run(a)
