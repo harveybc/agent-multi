@@ -1,0 +1,15 @@
+{
+  "same_seed_fresh_launches": 2,
+  "experts_per_launch": 4,
+  "same_device_scores_equal": true,
+  "native_books_equal_cpu": true,
+  "weight_deltas_equal": true,
+  "seconds_to_books": [
+    34.15341806411743,
+    33.51725697517395
+  ],
+  "seconds_to_restarted_books": [
+    50.06411361694336,
+    51.19091582298279
+  ]
+}

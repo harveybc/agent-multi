@@ -88,7 +88,10 @@ def arrays(source,role,fixture):
 
 def run(args):
     begin=time.monotonic()
-    device="cuda" if args.fixture else "cpu"
+    real_cuda=getattr(args,"real_cuda",False)
+    device="cuda" if args.fixture or real_cuda else "cpu"
+    if real_cuda and (args.fixture or args.expect_gpu not in torch.cuda.get_device_name()):
+        raise ValueError("wrong CUDA assignment or synthetic input")
     torch.set_num_threads(2)
     torch.use_deterministic_algorithms(True)
     torch.backends.cudnn.benchmark=False
@@ -97,11 +100,14 @@ def run(args):
     i=ROLES.index(args.role)
     torch.manual_seed(621+i)
     rec,arch,x,ix,h,g,v,means=arrays(args.source,args.role,args.fixture)
+    loaded=time.monotonic()
     enc=DoubleTCNExtractor(spaces.Dict({"features":spaces.Box(-np.inf,np.inf,(13,61),np.float32)}),rec,**arch)
     head=ClassHead(enc.features_dim,i>=2)
     net=nn.ModuleList([enc,head]).to(device).train()
     opt=torch.optim.AdamW(net.parameters(),lr=.0003,weight_decay=.001)
     features,idx,h,g,y=[torch.from_numpy(a).to(device) for a in (x,ix,h,g,(v>0).astype("float32"))]
+    if real_cuda: torch.cuda.synchronize()
+    staged=time.monotonic()
     file=args.out/"anchor.pt"
     order=torch.randperm(len(y),generator=torch.Generator().manual_seed(7621+i))
     bs=128 if args.fixture else 512
@@ -109,7 +115,7 @@ def run(args):
     cut=steps-min(5,steps//2)
     start=0
     def rng():
-        return torch.cuda.get_rng_state() if args.fixture else torch.get_rng_state()
+        return torch.cuda.get_rng_state() if device=="cuda" else torch.get_rng_state()
     def snapshot(cursor):
         return dict(net=net.state_dict(),adam=opt.state_dict(),rng=rng(),cpu=torch.get_rng_state(),
                     cursor=cursor,order=order,role=args.role,device=device,batch=bs,order_hash=digest(order.numpy()))
@@ -122,15 +128,17 @@ def run(args):
         net.load_state_dict(st["net"])
         opt.load_state_dict(st["adam"])
         torch.set_rng_state(st["cpu"])
-        if args.fixture: torch.cuda.set_rng_state(st["rng"])
+        if device=="cuda": torch.cuda.set_rng_state(st["rng"])
         start=st["cursor"]
     hashes=[]
+    visits=np.zeros(len(v),np.uint8) if real_cuda else None
     for n in range(start,steps):
         if args.mode=="reference" and n==cut:
             temp=file.with_suffix(".tmp")
             torch.save(snapshot(n),temp)
             temp.replace(file)
         b=order[n*bs:(n+1)*bs]
+        if real_cuda: np.add.at(visits,b.numpy(),1)
         if n>=cut: hashes.append(digest(b.numpy()))
         b=b.to(device)
         opt.zero_grad(set_to_none=True)
@@ -139,10 +147,15 @@ def run(args):
         if not torch.isfinite(loss): raise ValueError("nonfinite loss")
         loss.backward()
         opt.step()
+    if real_cuda:
+        torch.cuda.synchronize()
+        if not np.all(visits==1) and args.mode=="reference": raise ValueError("incomplete coverage")
+    fitted=time.monotonic()
     net.eval()
     with torch.inference_mode():
         values=torch.cat([head.net(enc({"features":chunk})).reshape(len(chunk),4,head.n) for chunk in features.split(512)]).cpu().numpy()
     if not np.isfinite(values).all(): raise ValueError("nonfinite scores")
+    inferred=time.monotonic()
     final=args.out/"reference.pt"
     state=snapshot(steps)
     if args.mode=="reference":
@@ -160,10 +173,16 @@ def run(args):
             np.testing.assert_array_equal(z["scores"],values)
             np.testing.assert_array_equal(z["means"],means)
     np.savez_compressed(args.out/(args.mode+".npz"),scores=values,means=means)
-    data=dict(mode=args.mode,role=args.role,device=torch.cuda.get_device_name() if args.fixture else "CPU",
+    data=dict(mode=args.mode,role=args.role,device=torch.cuda.get_device_name() if device=="cuda" else "CPU",
               fixture=args.fixture,rows=len(v),epoch_batches=steps,executed_batches=steps-start,
               cut=cut,score_hash=digest(values),elapsed_seconds=time.monotonic()-begin,
               torch=str(torch.__version__),host=platform.node(),pid=os.getpid())
+    if real_cuda:
+        data.update(real_cuda=True,unique_rows_visited=int(np.count_nonzero(visits)),
+                    last_batch=len(order[(steps-1)*bs:]),inference_rows=len(values),
+                    timings_s=dict(load_verify=loaded-begin,init_and_stage=staged-loaded,
+                                   fit_including_anchor=fitted-staged,inference_and_copy=inferred-fitted,
+                                   save_verify=data["elapsed_seconds"]-(inferred-begin)))
     (args.out/(args.mode+".json")).write_text(json.dumps(data,indent=2))
     print(data,flush=True)
 
@@ -173,6 +192,8 @@ if __name__=="__main__":
     p.add_argument("source",type=Path);p.add_argument("out",type=Path)
     p.add_argument("role",choices=ROLES);p.add_argument("mode",choices=["reference","resume"])
     p.add_argument("--fixture",action="store_true")
+    p.add_argument("--real-cuda",action="store_true")
+    p.add_argument("--expect-gpu",default="UNSPECIFIED")
     a=p.parse_args()
     a.out.mkdir(exist_ok=True,parents=True)
     run(a)

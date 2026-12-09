@@ -1,0 +1,46 @@
+{
+  "OPEN_BUY": {
+    "rows": 76196,
+    "ticks": 19049,
+    "horizons": [
+      19049,
+      19049,
+      19049,
+      19049
+    ],
+    "inference_rows": 30188
+  },
+  "OPEN_SELL": {
+    "rows": 76196,
+    "ticks": 19049,
+    "horizons": [
+      19049,
+      19049,
+      19049,
+      19049
+    ],
+    "inference_rows": 30188
+  },
+  "CLOSE_BUY": {
+    "rows": 569834,
+    "ticks": 18392,
+    "horizons": [
+      86032,
+      106355,
+      164537,
+      212910
+    ],
+    "inference_rows": 30188
+  },
+  "CLOSE_SELL": {
+    "rows": 583453,
+    "ticks": 18416,
+    "horizons": [
+      86129,
+      105993,
+      172944,
+      218387
+    ],
+    "inference_rows": 30188
+  }
+}

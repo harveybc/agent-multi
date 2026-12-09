@@ -1,0 +1,131 @@
+{
+  "scope": "NON_GOVERNING_REAL_CUDA_TIMING",
+  "workers": {
+    "OPEN_BUY": {
+      "mode": "resume",
+      "role": "OPEN_BUY",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "fixture": false,
+      "rows": 76196,
+      "epoch_batches": 149,
+      "executed_batches": 5,
+      "cut": 144,
+      "score_hash": "e7b8677eb694e600cbeeb7b78d0a7ec0e257ac55bfa0ce483d5896770774e562",
+      "elapsed_seconds": 3.0433717319974676,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 2468,
+      "last_batch": 420,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 1.2062640030053444,
+        "init_and_stage": 0.16458188800606877,
+        "fit_including_anchor": 0.7760025059978943,
+        "inference_and_copy": 0.5695908179914113,
+        "save_verify": 0.32693251699674875
+      }
+    },
+    "OPEN_SELL": {
+      "mode": "resume",
+      "role": "OPEN_SELL",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "fixture": false,
+      "rows": 76196,
+      "epoch_batches": 149,
+      "executed_batches": 5,
+      "cut": 144,
+      "score_hash": "beb0e9b617f680750227038f9391b239723646bcc4221ee2f7164208d94dc688",
+      "elapsed_seconds": 2.9862671220034827,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 2468,
+      "last_batch": 420,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 1.1238469800155144,
+        "init_and_stage": 0.16596882900921628,
+        "fit_including_anchor": 0.7860153779911343,
+        "inference_and_copy": 0.5825060099887196,
+        "save_verify": 0.32792992499889806
+      }
+    },
+    "CLOSE_BUY": {
+      "mode": "resume",
+      "role": "CLOSE_BUY",
+      "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "fixture": false,
+      "rows": 569834,
+      "epoch_batches": 1113,
+      "executed_batches": 5,
+      "cut": 1108,
+      "score_hash": "52112188787d05b05b67593bdc404f18cdc7d765b519c2a88472fc851a5ce86f",
+      "elapsed_seconds": 2.4613991429796442,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 2538,
+      "last_batch": 490,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 1.0421794609865174,
+        "init_and_stage": 0.1940886900119949,
+        "fit_including_anchor": 0.6581570569833275,
+        "inference_and_copy": 0.28734613899723627,
+        "save_verify": 0.2796277960005682
+      }
+    },
+    "CLOSE_SELL": {
+      "mode": "resume",
+      "role": "CLOSE_SELL",
+      "device": "NVIDIA GeForce RTX 5090",
+      "fixture": false,
+      "rows": 583453,
+      "epoch_batches": 1140,
+      "executed_batches": 5,
+      "cut": 1135,
+      "score_hash": "5254c1443e46fdc1eca573652caa473b7e73437bcd520c29ca4908a585285785",
+      "elapsed_seconds": 2.4962072880007327,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 2333,
+      "last_batch": 285,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 0.9392979590047617,
+        "init_and_stage": 0.3258076290076133,
+        "fit_including_anchor": 0.6464758479851298,
+        "inference_and_copy": 0.2927855720045045,
+        "save_verify": 0.2918402799987234
+      }
+    }
+  },
+  "books": [
+    {
+      "interval": [
+        "2020-01-01",
+        "2024-01-01"
+      ],
+      "bars": 24894,
+      "entries": 1260,
+      "net_usd": -3058.3538699996943,
+      "dd_pct": 31.106834262385863,
+      "equity_sha256": "d506c7793c53a8f90248abbc85c4a14e22c7d2a0401f625149e9ac3f98280cbf",
+      "actions_sha256": "c675bb066bee7e8454133f93b3733a53580e55c2b3063c14e5b995d25ce75fec"
+    },
+    {
+      "interval": [
+        "2024-01-01",
+        "2024-12-30"
+      ],
+      "bars": 6174,
+      "entries": 50,
+      "net_usd": -96.56793499997912,
+      "dd_pct": 2.4430860353689243,
+      "equity_sha256": "47127b4da85ae8e3b877f9b7f22d59b54a3bbcefbe292048ffc98fd613b0cf41",
+      "actions_sha256": "b2e412f06645d291262b68e457bc99c9047be241e9dcf76aa1d0598c09cd7c64"
+    }
+  ],
+  "native_book_seconds": 1.2468241280002985,
+  "wall_from_dispatch_s": 50.06411361694336,
+  "dataset_transport": "prepositioned_hash_verified",
+  "B0_dispatched": false
+}

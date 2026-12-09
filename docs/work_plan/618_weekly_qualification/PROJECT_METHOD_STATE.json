@@ -19,7 +19,8 @@
     "../619_pit_inputs/README.md",
     "../620_h4_inputs/README.md",
     "../621_h4_timing/README.md",
-    "../622_distributed_restart/README.md"
+    "../622_distributed_restart/README.md",
+    "../623_real_cuda/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
