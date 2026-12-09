@@ -1,0 +1,35 @@
+{
+  "scope": "NON_GOVERNING_H4_BOUNDARY_RECOVERY",
+  "epoch": 41,
+  "natural_restore_verified": true,
+  "early_restart_verified": true,
+  "restored_champion": 4,
+  "lr_used": 5.9999999999999995e-05,
+  "books": [
+    {
+      "interval": [
+        "2020-01-01",
+        "2024-01-01"
+      ],
+      "bars": 24894,
+      "entries": 3910,
+      "net_usd": 8517.019995002254,
+      "dd_pct": 8.98434439005733,
+      "equity_sha256": "42b3191eeef3936de6309bc27d2417f80d61d69cf7786b5d4b20af19fe0383da",
+      "actions_sha256": "0d0ab561694718a6b47d07c8f03df9501ee82c2624e1d902e49bfd28316c7e3b"
+    },
+    {
+      "interval": [
+        "2024-01-01",
+        "2024-12-30"
+      ],
+      "bars": 6174,
+      "entries": 875,
+      "net_usd": -2151.307914999723,
+      "dd_pct": 24.034397750707935,
+      "equity_sha256": "11390a94bf81c3b7a2bc15b254985df6daef828a1090f6e6e7391f883d5ef27a",
+      "actions_sha256": "c4d45d04c5dbbccb32d7ee690664f27228af45ac8f9d73d21a8902be103bd433"
+    }
+  ],
+  "qualification": false
+}

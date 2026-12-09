@@ -1,0 +1,22 @@
+{
+  "run": "role626.Ye3zXe",
+  "next": 41,
+  "event": "restore_and_reduce",
+  "champion": 4,
+  "best": -19.356815011437146,
+  "lr": 5.9999999999999995e-05,
+  "lr_wait": 0,
+  "es_wait": 0,
+  "timeline": {
+    "OPEN_BUY": "71a161d17433f54cebf7b3ca92d48fcab538b77bbc5256c965b10936778a6862",
+    "OPEN_SELL": "433a6a5f5d901c74c8186e97e691b6228e429f6fbae0ccabbc40a8ca68dc7e45",
+    "CLOSE_BUY": "f835882a3785565e88d7984ecbcd7b869cec2710a8e5f530dea78195b1b8e378",
+    "CLOSE_SELL": "6a1437019712a2d49ea29124938673e3bd325b357e60e7a9d5545ac63a90e656"
+  },
+  "weights": {
+    "OPEN_BUY": "48b821750750140c2599aa343d1614fc772ccdabef164953c9278e337d5de36d",
+    "OPEN_SELL": "4f65eb1accb860b16dcbd6a4300087427ffc8bd02579fe5939c1820045998d70",
+    "CLOSE_BUY": "a1d247232eb69b36e71260a203ba2f3b62baa2b831427d70d2e32e9a130b7cbd",
+    "CLOSE_SELL": "4b40c04c7b9c09b78185fe093ecd25499ff31365fc72e3c50c8aa7ea292f1ef3"
+  }
+}

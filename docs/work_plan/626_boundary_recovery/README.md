@@ -19,6 +19,31 @@ canonica. Cuenta inicial 10.000 USD: FIT +6.384,87 USD con 3.917 entradas;
 monitor -1.929,74 USD con 853 entradas. Esta diferencia no demuestra convergencia.
 La reduccion tardia **no** esta acreditada por la epoca 4.
 
+**Cierre del ensayo:** [recibo final](FINAL.json), [instruccion para la epoca
+41](GRANT41.json), [resultado por rol](EPOCH41.json), [curva CSV](CURVE.csv)
+y [grafico](CURVE.png). Al final de la epoca 40 se agoto la paciencia de LR:
+se restauro el campeon activo 4, con sus momentos de Adam, y se paso de 3e-4
+a 6e-5. El cursor y el RNG continuaron desde 40. Tras reiniciar el coordinador
+se obtuvo la misma epoca 41 que en la rama de referencia. Se reabrieron en CPU
+los checkpoints de ambos equipos para verificar los hashes de los origenes y
+la igualdad del estado final de los cuatro roles, incluidos los dos RNG, el
+optimizador y los lotes. Otro replay nativo de las proyecciones guardadas dio
+los mismos libros, incluidos los hashes de acciones y patrimonio. La curva
+contiene 42 observaciones contiguas, de 0 a 41 inclusive, sin duplicar referencias.
+
+| Epoca | Neto FIT (USD) | Neto monitor (USD) | Entradas monitor | DD monitor |
+|---:|---:|---:|---:|---:|
+| 4 (campeon) | +6.384,87 | -1.929,74 | 853 | 20,94% |
+| 40 (antes de restaurar) | +12.036.688,59 | -3.374,35 | 1.342 | 35,37% |
+| 41 (tras restaurar y actualizar) | +8.517,02 | -2.151,31 | 875 | 24,03% |
+
+El monitor recupero 1.223,04 USD contra 40, pero quedo 221,57 USD por debajo
+del campeon. El gran neto FIT de 40 no se reprodujo en monitor. Esta prueba
+no separa el efecto del LR del efecto de volver al campeon y no demuestra
+convergencia ni rentabilidad. Termino al cumplir el objetivo de recuperacion,
+no por early stopping; el [observador de convergencia](REVIEW.json) no califica
+una trayectoria de esta longitud.
+
 **Reproducir:** crear una salida vacia con `mktemp -d /var/tmp/role626.XXXXXX`;
 ejecutar `DUAL_HOST=<equipo-dual> bash tools/run_role626.sh supervise <replica-622> <salida-625> <salida-nueva>`.
 Se necesitan las dos replicas originales con los checkpoints por rol en el mismo

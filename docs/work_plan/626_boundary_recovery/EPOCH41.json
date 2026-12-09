@@ -1,0 +1,153 @@
+{
+  "epoch": 41,
+  "workers": {
+    "OPEN_BUY": {
+      "mode": "reference",
+      "role": "OPEN_BUY",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "fixture": false,
+      "rows": 76196,
+      "epoch_batches": 149,
+      "executed_batches": 149,
+      "cut": 144,
+      "score_hash": "e3ca7778c3616f74f5d15e1218c0b6cc044a8ebf8eec90728fc0349a91c545e1",
+      "elapsed_seconds": 6.284436467976775,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 76196,
+      "technical_epoch": 41,
+      "lr": 5.9999999999999995e-05,
+      "order_hash": "b95979c7b050fa8949891aeef8397cb0c9155845773bdc44fb930cc8d21dd20b",
+      "weights_from_epoch": 4,
+      "last_batch": 420,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 1.0552489419933408,
+        "init_and_stage": 0.27382990400656126,
+        "fit_including_anchor": 4.367994688975159,
+        "inference_and_copy": 0.5394379480276257,
+        "save_verify": 0.04792498497408815
+      },
+      "snapshot_sha256": "254e33f8b52d9327b775d843e19af5c5206fe157df3bb3cc8bebcba93e636179",
+      "same_reference_state": true
+    },
+    "OPEN_SELL": {
+      "mode": "reference",
+      "role": "OPEN_SELL",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "fixture": false,
+      "rows": 76196,
+      "epoch_batches": 149,
+      "executed_batches": 149,
+      "cut": 144,
+      "score_hash": "fb8bf0d92fca0220c094ec81fafbd0243e2d43f2d3cfe5146f797d5ec7664e99",
+      "elapsed_seconds": 6.314198080013739,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 76196,
+      "technical_epoch": 41,
+      "lr": 5.9999999999999995e-05,
+      "order_hash": "d2c1c778d0906a58d03c98232354a83c70e7a0c8c1c8bee39d54babb815daa06",
+      "weights_from_epoch": 4,
+      "last_batch": 420,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 0.9922242450120393,
+        "init_and_stage": 0.2592605930112768,
+        "fit_including_anchor": 4.438267414981965,
+        "inference_and_copy": 0.5746840890205931,
+        "save_verify": 0.04976173798786476
+      },
+      "snapshot_sha256": "dd05a4fcc378f25612d5fec768103f54582ac6ad25576ef7f31c46610d726c8a",
+      "same_reference_state": true
+    },
+    "CLOSE_BUY": {
+      "mode": "reference",
+      "role": "CLOSE_BUY",
+      "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "fixture": false,
+      "rows": 569834,
+      "epoch_batches": 1113,
+      "executed_batches": 1113,
+      "cut": 1108,
+      "score_hash": "d37a2d284014e0ae04d9ce74c85f6e51b99ecf8af8012639f074f8ba2ae0d394",
+      "elapsed_seconds": 23.668657862988766,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 569834,
+      "technical_epoch": 41,
+      "lr": 5.9999999999999995e-05,
+      "order_hash": "6a7e8a31e63748ee7449d5ae322cbc54f04109100796bb82914bedd30bd42579",
+      "weights_from_epoch": 4,
+      "last_batch": 490,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 1.0538585339963902,
+        "init_and_stage": 0.2597052450000774,
+        "fit_including_anchor": 21.93826325298869,
+        "inference_and_copy": 0.2979235220118426,
+        "save_verify": 0.1189073089917656
+      },
+      "snapshot_sha256": "059e5d911d4cef1077018f2bc126d53bf0a0f2df888b49e2a82ca0f1a41f686f",
+      "same_reference_state": true
+    },
+    "CLOSE_SELL": {
+      "mode": "reference",
+      "role": "CLOSE_SELL",
+      "device": "NVIDIA GeForce RTX 5090",
+      "fixture": false,
+      "rows": 583453,
+      "epoch_batches": 1140,
+      "executed_batches": 1140,
+      "cut": 1135,
+      "score_hash": "105197927eab472692bc065819a12600dea9b6df4c48e8051fa88930c0d9ae5b",
+      "elapsed_seconds": 19.931423323985655,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 583453,
+      "technical_epoch": 41,
+      "lr": 5.9999999999999995e-05,
+      "order_hash": "a3f18608ef7920cce4c342d26d089bcca22c1270c8d0029d8bfcc9a82e49cdb8",
+      "weights_from_epoch": 4,
+      "last_batch": 285,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 0.9368292029830627,
+        "init_and_stage": 0.41032921700389124,
+        "fit_including_anchor": 18.158851217012852,
+        "inference_and_copy": 0.2988531239971053,
+        "save_verify": 0.12656056298874319
+      },
+      "snapshot_sha256": "a5558dc0acedb1fd7ca964a48c760d66cd54b663ab0d569f4e685b01c1fd90a4",
+      "same_reference_state": true
+    }
+  },
+  "books": [
+    {
+      "interval": [
+        "2020-01-01",
+        "2024-01-01"
+      ],
+      "bars": 24894,
+      "entries": 3910,
+      "net_usd": 8517.019995002254,
+      "dd_pct": 8.98434439005733,
+      "equity_sha256": "42b3191eeef3936de6309bc27d2417f80d61d69cf7786b5d4b20af19fe0383da",
+      "actions_sha256": "0d0ab561694718a6b47d07c8f03df9501ee82c2624e1d902e49bfd28316c7e3b"
+    },
+    {
+      "interval": [
+        "2024-01-01",
+        "2024-12-30"
+      ],
+      "bars": 6174,
+      "entries": 875,
+      "net_usd": -2151.307914999723,
+      "dd_pct": 24.034397750707935,
+      "equity_sha256": "11390a94bf81c3b7a2bc15b254985df6daef828a1090f6e6e7391f883d5ef27a",
+      "actions_sha256": "c4d45d04c5dbbccb32d7ee690664f27228af45ac8f9d73d21a8902be103bd433"
+    }
+  ],
+  "elapsed_s": 29.688579559326172,
+  "restored_process_verified": true
+}
