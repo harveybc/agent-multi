@@ -110,7 +110,8 @@ def run(args):
     if zero and not (real_cuda and epoch==0 and args.mode=="reference"):
         raise ValueError("invalid initialization witness")
     if not zero and (epoch!=1 or getattr(args,"timeline",None) is not None):
-        if not real_cuda or args.mode!="reference" or epoch not in (1,2,3):
+        late=getattr(args,"late_witness",False)
+        if not real_cuda or args.mode!="reference" or not (1<=epoch<=(101 if late else 3)):
             raise ValueError("invalid continuation witness")
         def prior(folder,want):
             st=torch.load(folder/"reference.pt",weights_only=True,map_location="cpu")["state"]
@@ -118,12 +119,14 @@ def run(args):
                 raise ValueError("wrong parent state")
             return st
         timeline=prior(args.timeline,epoch-1)
-        weights=prior(args.anchor,1) if args.anchor else timeline
-        if args.anchor and epoch!=3: raise ValueError("wrong rollback boundary")
+        anchor_epoch=getattr(args,"anchor_epoch",1)
+        weights=prior(args.anchor,anchor_epoch) if args.anchor else timeline
+        if args.anchor and not ((late and 1<=anchor_epoch<epoch-1) or (not late and epoch==3 and anchor_epoch==1)):
+            raise ValueError("wrong rollback boundary")
         net.load_state_dict(weights["net"])
         opt.load_state_dict(weights["adam"])
         if args.anchor:
-            if args.reduced_lr!=timeline["adam"]["param_groups"][0]["lr"]/5: raise ValueError("rollback LR")
+            if args.reduced_lr!=max(4.8e-7,timeline["adam"]["param_groups"][0]["lr"]/5): raise ValueError("rollback LR")
             for group in opt.param_groups: group["lr"]=args.reduced_lr
         torch.set_rng_state(timeline["cpu"])
         torch.cuda.set_rng_state(timeline["rng"])
@@ -203,7 +206,7 @@ def run(args):
     if real_cuda:
         data.update(real_cuda=True,unique_rows_visited=int(np.count_nonzero(visits)),
                     technical_epoch=epoch,lr=opt.param_groups[0]["lr"],order_hash=digest(order.numpy()),
-                    weights_from_epoch=(1 if getattr(args,"anchor",None) else epoch-1),
+                    weights_from_epoch=(getattr(args,"anchor_epoch",1) if getattr(args,"anchor",None) else epoch-1),
                     last_batch=len(order[(steps-1)*bs:]),inference_rows=len(values),
                     timings_s=dict(load_verify=loaded-begin,init_and_stage=staged-loaded,
                                    fit_including_anchor=fitted-staged,inference_and_copy=inferred-fitted,

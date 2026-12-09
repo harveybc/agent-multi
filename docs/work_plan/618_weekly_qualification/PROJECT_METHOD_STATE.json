@@ -22,7 +22,8 @@
     "../622_distributed_restart/README.md",
     "../623_real_cuda/README.md",
     "../624_continuation/README.md",
-    "../625_epoch_barrier/README.md"
+    "../625_epoch_barrier/README.md",
+    "../626_boundary_recovery/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
