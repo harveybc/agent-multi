@@ -86,7 +86,7 @@ def arrays(source,role,fixture):
     return rec,arch,x,ix,h,g,v,means
 
 
-def run(args):
+def run(args, *, load_arrays=arrays, witness=None):
     begin=time.monotonic()
     real_cuda=getattr(args,"real_cuda",False)
     device="cuda" if args.fixture or real_cuda else "cpu"
@@ -99,7 +99,7 @@ def run(args):
     torch.backends.cudnn.allow_tf32=False
     i=ROLES.index(args.role)
     torch.manual_seed(621+i)
-    rec,arch,x,ix,h,g,v,means=arrays(args.source,args.role,args.fixture)
+    rec,arch,x,ix,h,g,v,means=load_arrays(args.source,args.role,args.fixture)
     loaded=time.monotonic()
     enc=DoubleTCNExtractor(spaces.Dict({"features":spaces.Box(-np.inf,np.inf,(13,61),np.float32)}),rec,**arch)
     head=ClassHead(enc.features_dim,i>=2)
@@ -143,6 +143,8 @@ def run(args):
     bs=128 if args.fixture else 512
     steps=(len(y)+bs-1)//bs
     cut=steps-min(5,steps//2)
+    if witness is not None:
+        witness.initialize(net,steps)
     start=0
     def rng():
         return torch.cuda.get_rng_state() if device=="cuda" else torch.get_rng_state()
@@ -172,11 +174,16 @@ def run(args):
         if n>=cut: hashes.append(digest(b.numpy()))
         b=b.to(device)
         opt.zero_grad(set_to_none=True)
-        pred=head(enc({"features":features[idx[b]]}),h[b],g[b]).flatten()
+        raw=features[idx[b]]
+        observe=witness is not None and witness.selected(n)
+        if observe: raw.requires_grad_(True)
+        pred=head(enc({"features":raw}),h[b],g[b]).flatten()
         loss=nn.functional.binary_cross_entropy_with_logits(pred,y[b])
         if not torch.isfinite(loss): raise ValueError("nonfinite loss")
         loss.backward()
+        if observe: witness.before(net,raw,n)
         opt.step()
+        if observe: witness.after(net,n)
     if real_cuda:
         torch.cuda.synchronize()
         if not np.all(visits==(0 if zero else 1)) and args.mode=="reference": raise ValueError("incomplete coverage")

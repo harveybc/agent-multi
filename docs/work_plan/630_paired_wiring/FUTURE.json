@@ -1,0 +1,70 @@
+{
+  "scope": "FIXED_WEIGHTS_PUBLISHED_PANEL_TO_LOGITS_NOT_SOURCE_RECEIPTS",
+  "cut": "2024-07-01 00:00:00+00:00",
+  "windows_compared_before": 3090,
+  "score_ticks_before": 128,
+  "score_ticks_after": 128,
+  "position_geometry": [
+    0.5,
+    1.5,
+    12.0
+  ],
+  "results": [
+    {
+      "role": "OPEN_BUY",
+      "years": 4,
+      "checkpoint": "fc7989ab48d51f1e07df18b9a087e48262249a83df7b6e3290ad17e7cbe74f1c",
+      "max_prior": 0.0,
+      "max_after": 0.322563111782074
+    },
+    {
+      "role": "OPEN_BUY",
+      "years": 8,
+      "checkpoint": "b7befbe639af489af4600db4871f26b9092e81f628503859948515121774c14c",
+      "max_prior": 0.0,
+      "max_after": 0.632304310798645
+    },
+    {
+      "role": "OPEN_SELL",
+      "years": 4,
+      "checkpoint": "5f1c90657ba97f5dd1651c427db8a828faa3aa376d4f7e6dd531a442a841f193",
+      "max_prior": 0.0,
+      "max_after": 0.3789798617362976
+    },
+    {
+      "role": "OPEN_SELL",
+      "years": 8,
+      "checkpoint": "55806bbaea4d85c18fb2882ae4a545f98f714c0ee0d0a4c0b28c43b6ae0e8bd6",
+      "max_prior": 0.0,
+      "max_after": 0.42841440439224243
+    },
+    {
+      "role": "CLOSE_BUY",
+      "years": 4,
+      "checkpoint": "9489b1e1e4f20777703a788fde3a129a6a68306f539dfbdb159644db2aeae741",
+      "max_prior": 0.0,
+      "max_after": 1.8621207475662231
+    },
+    {
+      "role": "CLOSE_BUY",
+      "years": 8,
+      "checkpoint": "49c7485c2c20d28f566d9f4fcd7bd9329dc1c42209f08404298c6ed215f15706",
+      "max_prior": 0.0,
+      "max_after": 3.299455165863037
+    },
+    {
+      "role": "CLOSE_SELL",
+      "years": 4,
+      "checkpoint": "b4962bc7ab895d6f1dcb0bf3e148500cc5bf76e07ea72e11cb723a344ce54b9a",
+      "max_prior": 0.0,
+      "max_after": 3.445183038711548
+    },
+    {
+      "role": "CLOSE_SELL",
+      "years": 8,
+      "checkpoint": "ab789e9336d14176bc50464960ed39c47e81ba2455e2546c7783886a1c0099c7",
+      "max_prior": 0.0,
+      "max_after": 11.19826602935791
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "scope": "13_SLOT_EVENT_CLOCK_NOT_RECEIPT_OR_257_BAR_WARMUP",
+  "legs": {
+    "audusd": {
+      "prefix": {
+        "distinct_slot_bars": 24136,
+        "windows": 24040,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 1,
+        "exceptional_bar_starts": [
+          "2016-09-02 17:00:00+00:00"
+        ]
+      },
+      "common": {
+        "distinct_slot_bars": 24122,
+        "windows": 24026,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 13,
+        "exceptional_bar_starts": [
+          "2023-09-25 10:00:00+00:00"
+        ]
+      },
+      "monitor": {
+        "distinct_slot_bars": 6198,
+        "windows": 6162,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 13,
+        "exceptional_bar_starts": [
+          "2024-10-09 23:00:00+00:00"
+        ]
+      }
+    },
+    "gbpusd": {
+      "prefix": {
+        "distinct_slot_bars": 24136,
+        "windows": 24040,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 1,
+        "exceptional_bar_starts": [
+          "2016-09-02 17:00:00+00:00"
+        ]
+      },
+      "common": {
+        "distinct_slot_bars": 24122,
+        "windows": 24026,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 13,
+        "exceptional_bar_starts": [
+          "2023-09-25 10:00:00+00:00"
+        ]
+      },
+      "monitor": {
+        "distinct_slot_bars": 6198,
+        "windows": 6162,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 13,
+        "exceptional_bar_starts": [
+          "2024-10-09 23:00:00+00:00"
+        ]
+      }
+    },
+    "usdchf": {
+      "prefix": {
+        "distinct_slot_bars": 24136,
+        "windows": 24040,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 1,
+        "exceptional_bar_starts": [
+          "2016-09-02 17:00:00+00:00"
+        ]
+      },
+      "common": {
+        "distinct_slot_bars": 24122,
+        "windows": 24026,
+        "missing_m30": 8,
+        "finite_disagreements": 0,
+        "affected_windows": 104,
+        "exceptional_bar_starts": [
+          "2021-08-01 21:00:00+00:00",
+          "2021-11-28 22:00:00+00:00",
+          "2022-05-15 21:00:00+00:00",
+          "2022-06-26 21:00:00+00:00",
+          "2022-08-21 21:00:00+00:00",
+          "2022-10-16 21:00:00+00:00",
+          "2022-10-30 21:00:00+00:00",
+          "2023-09-25 10:00:00+00:00"
+        ]
+      },
+      "monitor": {
+        "distinct_slot_bars": 6198,
+        "windows": 6162,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 13,
+        "exceptional_bar_starts": [
+          "2024-10-09 23:00:00+00:00"
+        ]
+      }
+    },
+    "usdjpy": {
+      "prefix": {
+        "distinct_slot_bars": 24136,
+        "windows": 24040,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 1,
+        "exceptional_bar_starts": [
+          "2016-09-02 17:00:00+00:00"
+        ]
+      },
+      "common": {
+        "distinct_slot_bars": 24122,
+        "windows": 24026,
+        "missing_m30": 2,
+        "finite_disagreements": 0,
+        "affected_windows": 26,
+        "exceptional_bar_starts": [
+          "2022-06-26 21:00:00+00:00",
+          "2023-09-25 10:00:00+00:00"
+        ]
+      },
+      "monitor": {
+        "distinct_slot_bars": 6198,
+        "windows": 6162,
+        "missing_m30": 1,
+        "finite_disagreements": 0,
+        "affected_windows": 13,
+        "exceptional_bar_starts": [
+          "2024-10-09 23:00:00+00:00"
+        ]
+      }
+    }
+  },
+  "receipt_time_certified": false
+}
