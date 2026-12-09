@@ -1,0 +1,221 @@
+{
+  "scope": "NON_GOVERNING_SINGLE_BOUNDARY",
+  "cells": {
+    "open4_close4": {
+      "fit": {
+        "book": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 3917,
+          "net_usd": 6384.868205001887,
+          "dd_pct": 10.42917544256139,
+          "equity_sha256": "c3ee3e24593060dc1c964eb40c4db6da666f6692a8689904d3822d13372f0665",
+          "actions_sha256": "e9140ee7fe93dec1d5712c802eec39cdbb33afdb328aaecbb68bbe1a52958141"
+        },
+        "sides": {
+          "buy": {
+            "entries": 1718,
+            "wins": 830,
+            "net_usd": 799.4944700010271
+          },
+          "sell": {
+            "entries": 2199,
+            "wins": 960,
+            "net_usd": 5585.373735000844
+          }
+        }
+      },
+      "monitor": {
+        "book": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 853,
+          "net_usd": -1929.7418599996608,
+          "dd_pct": 20.941230592701242,
+          "equity_sha256": "88e1c5fef69533883227878b425ff0e12f8ee063a235b2fb8145036be70cf76e",
+          "actions_sha256": "937fd63d4c9ec2d727eb96d8896623d25b500137d8a41f517f18d82f2dbd678b"
+        },
+        "sides": {
+          "buy": {
+            "entries": 138,
+            "wins": 50,
+            "net_usd": -448.63744999993327
+          },
+          "sell": {
+            "entries": 715,
+            "wins": 258,
+            "net_usd": -1481.1044099997441
+          }
+        }
+      }
+    },
+    "open4_close40": {
+      "fit": {
+        "book": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 3728,
+          "net_usd": 41264.04363500334,
+          "dd_pct": 4.896195484906018,
+          "equity_sha256": "2eab94992598c28d51296e60a0b8000271c1a441f00dabf9087da632bc0171cb",
+          "actions_sha256": "e5c8090437106719a773c14b7ffec4dc02ad8fcaaf78df0159c89cfd141e7fdd"
+        },
+        "sides": {
+          "buy": {
+            "entries": 1580,
+            "wins": 861,
+            "net_usd": 11068.014720001755
+          },
+          "sell": {
+            "entries": 2148,
+            "wins": 1062,
+            "net_usd": 30196.028915001505
+          }
+        }
+      },
+      "monitor": {
+        "book": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 888,
+          "net_usd": -2216.084669999729,
+          "dd_pct": 23.7306688645484,
+          "equity_sha256": "4126025158bc98c0bbc72ae502f74c2acedfda91b3e75c484e226825c50559ad",
+          "actions_sha256": "ab088456a2066c82ea2ef6706ecbcf92e4213b8a36dcbbc7faabb7a673716779"
+        },
+        "sides": {
+          "buy": {
+            "entries": 161,
+            "wins": 56,
+            "net_usd": -596.574099999932
+          },
+          "sell": {
+            "entries": 727,
+            "wins": 268,
+            "net_usd": -1619.5105699997648
+          }
+        }
+      }
+    },
+    "open40_close4": {
+      "fit": {
+        "book": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 3796,
+          "net_usd": 2885660.434170069,
+          "dd_pct": 1.900768029449762,
+          "equity_sha256": "521f0b33f44c678cf5fdf4aad1217d71cea3a26f0284c7dff5c2cabe005149a3",
+          "actions_sha256": "93e925546fe3ea41b7d74e367318f4faf7299ad97d8ac89bb4f6335f7a505559"
+        },
+        "sides": {
+          "buy": {
+            "entries": 2085,
+            "wins": 1255,
+            "net_usd": 1353793.7589300417
+          },
+          "sell": {
+            "entries": 1711,
+            "wins": 1145,
+            "net_usd": 1531866.6752400277
+          }
+        }
+      },
+      "monitor": {
+        "book": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 1279,
+          "net_usd": -3600.1084349994344,
+          "dd_pct": 37.64173752184926,
+          "equity_sha256": "13ec5e3ee5db5b741e20487e7ce783886e9b500c47198eafe56c88bb27961bba",
+          "actions_sha256": "b099fb8f9db060cc214b9b425187f6ff77dda4b264c5f6da5eab5ed50f101fad"
+        },
+        "sides": {
+          "buy": {
+            "entries": 761,
+            "wins": 256,
+            "net_usd": -2477.62861999965
+          },
+          "sell": {
+            "entries": 518,
+            "wins": 179,
+            "net_usd": -1122.4798149997616
+          }
+        }
+      }
+    },
+    "open40_close40": {
+      "fit": {
+        "book": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 3015,
+          "net_usd": 12036688.588295154,
+          "dd_pct": 1.3055167641187748,
+          "equity_sha256": "c91fb1bfe7e5578f64cff01a041a9dda0cd456f398e3285fffeebc166308d334",
+          "actions_sha256": "53128a175e1e274c6fb77712c4d6805be2ec91ee77d255e4e8b7d0304a9b88f6"
+        },
+        "sides": {
+          "buy": {
+            "entries": 1667,
+            "wins": 1208,
+            "net_usd": 5568481.124760117
+          },
+          "sell": {
+            "entries": 1348,
+            "wins": 1090,
+            "net_usd": 6468207.463535042
+          }
+        }
+      },
+      "monitor": {
+        "book": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 1342,
+          "net_usd": -3374.3459999994257,
+          "dd_pct": 35.36737259046402,
+          "equity_sha256": "cc3535e9e6cdd1aa1d117f44115ee2fd1cc6e60d5b65bef43f5c3f1c1c163d8b",
+          "actions_sha256": "27dbb8bbeb0c88a37585ddd10c185dc9127731f5f2292c077a2fc6d0989a6f86"
+        },
+        "sides": {
+          "buy": {
+            "entries": 795,
+            "wins": 287,
+            "net_usd": -2315.0533999996164
+          },
+          "sell": {
+            "entries": 547,
+            "wins": 207,
+            "net_usd": -1059.2925999997851
+          }
+        }
+      }
+    }
+  }
+}

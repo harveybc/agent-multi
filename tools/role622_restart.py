@@ -125,7 +125,12 @@ def run(args):
             raise ValueError("wrong rollback boundary")
         net.load_state_dict(weights["net"])
         opt.load_state_dict(weights["adam"])
-        if args.anchor:
+        probe_lr=getattr(args,"factorial_lr",None)
+        if probe_lr is not None:
+            if not late or epoch!=41 or probe_lr not in (.0003,.0003/5) or (args.anchor and anchor_epoch!=4):
+                raise ValueError("invalid isolated factorial arm")
+            for group in opt.param_groups: group["lr"]=probe_lr
+        elif args.anchor:
             if args.reduced_lr!=max(4.8e-7,timeline["adam"]["param_groups"][0]["lr"]/5): raise ValueError("rollback LR")
             for group in opt.param_groups: group["lr"]=args.reduced_lr
         torch.set_rng_state(timeline["cpu"])

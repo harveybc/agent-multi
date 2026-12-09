@@ -1,0 +1,355 @@
+{
+  "scope": "NON_GOVERNING_SINGLE_BOUNDARY",
+  "cells": {
+    "late_high": {
+      "fit": {
+        "book": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 3040,
+          "net_usd": 10955929.447295131,
+          "dd_pct": 1.8798917650724167,
+          "equity_sha256": "2b97f7b633e691d7a0319eb37a338c2b88f577bbde23f5d62ed80d1e6cc60fb5",
+          "actions_sha256": "c0c4b4285ba6e874a453ba7810d93b16deb9eb116f13cd94569abcdfc430cbd3"
+        },
+        "sides": {
+          "buy": {
+            "entries": 1606,
+            "wins": 1189,
+            "net_usd": 5006122.087420096
+          },
+          "sell": {
+            "entries": 1434,
+            "wins": 1119,
+            "net_usd": 5949807.359875029
+          }
+        }
+      },
+      "monitor": {
+        "book": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 1355,
+          "net_usd": -3419.039169999478,
+          "dd_pct": 35.5033327583668,
+          "equity_sha256": "80485f2af31dc6b2d6c1c9dec674981e4fe530fc2775fc76f2a41890422efab5",
+          "actions_sha256": "22ac32536fb3e3ed4a4faa8faae0e4f271f6cbcd5e8771d42ece74ccff14da34"
+        },
+        "sides": {
+          "buy": {
+            "entries": 723,
+            "wins": 261,
+            "net_usd": -2179.2510699997038
+          },
+          "sell": {
+            "entries": 632,
+            "wins": 237,
+            "net_usd": -1239.7880999997788
+          }
+        }
+      }
+    },
+    "late_low": {
+      "fit": {
+        "book": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 3006,
+          "net_usd": 12090073.250680117,
+          "dd_pct": 1.2334629470581837,
+          "equity_sha256": "fe05aefbbf442081a6a4d18702675ec8956d182b1ed6a1b21dd5de0970b92689",
+          "actions_sha256": "c254938a47fbdc8e2d2010a105abbaf8ac2e1ead320c878fe9627926e8e187c9"
+        },
+        "sides": {
+          "buy": {
+            "entries": 1489,
+            "wins": 1138,
+            "net_usd": 5560185.849280082
+          },
+          "sell": {
+            "entries": 1517,
+            "wins": 1158,
+            "net_usd": 6529887.401400043
+          }
+        }
+      },
+      "monitor": {
+        "book": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 1339,
+          "net_usd": -2533.875489999471,
+          "dd_pct": 28.64255817212188,
+          "equity_sha256": "5eb66944a3b1ddcee0cad0645919084bdb14c8665c42f660c30aec803bdb40fb",
+          "actions_sha256": "7be03be24a03d5021526aa0e28c5a9e0f3c8b7a631d8040cdd04117df1d7f9f8"
+        },
+        "sides": {
+          "buy": {
+            "entries": 669,
+            "wins": 246,
+            "net_usd": -1813.9673299997114
+          },
+          "sell": {
+            "entries": 670,
+            "wins": 260,
+            "net_usd": -719.9081599997626
+          }
+        }
+      }
+    },
+    "early_high": {
+      "fit": {
+        "book": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 3980,
+          "net_usd": 8788.94517000252,
+          "dd_pct": 7.192373612230806,
+          "equity_sha256": "f463c978077bc6b25448b65539ce5c87026a19d2f45c073714eb9237e0ce07fc",
+          "actions_sha256": "0edc65e85c6c722fc641528d5497836c17511aa9138522af303a0437ec64408c"
+        },
+        "sides": {
+          "buy": {
+            "entries": 2356,
+            "wins": 1130,
+            "net_usd": 1676.5485000016433
+          },
+          "sell": {
+            "entries": 1624,
+            "wins": 773,
+            "net_usd": 7112.396670000864
+          }
+        }
+      },
+      "monitor": {
+        "book": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 897,
+          "net_usd": -2928.8385599996564,
+          "dd_pct": 30.800905542446255,
+          "equity_sha256": "45e1ac2a389186f7f089315abf84a290281b7e6ff7839c1bca94133e1949975d",
+          "actions_sha256": "1c0305928f8152df40ce9490ee673abbccd8de07acab52730d5730c81e8c0869"
+        },
+        "sides": {
+          "buy": {
+            "entries": 376,
+            "wins": 126,
+            "net_usd": -1454.296909999838
+          },
+          "sell": {
+            "entries": 521,
+            "wins": 189,
+            "net_usd": -1474.5416499997991
+          }
+        }
+      }
+    },
+    "early_low": {
+      "fit": {
+        "book": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 3910,
+          "net_usd": 8517.019995002254,
+          "dd_pct": 8.98434439005733,
+          "equity_sha256": "42b3191eeef3936de6309bc27d2417f80d61d69cf7786b5d4b20af19fe0383da",
+          "actions_sha256": "0d0ab561694718a6b47d07c8f03df9501ee82c2624e1d902e49bfd28316c7e3b"
+        },
+        "sides": {
+          "buy": {
+            "entries": 1790,
+            "wins": 885,
+            "net_usd": 1418.5842900012194
+          },
+          "sell": {
+            "entries": 2120,
+            "wins": 959,
+            "net_usd": 7098.4357050010685
+          }
+        }
+      },
+      "monitor": {
+        "book": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 875,
+          "net_usd": -2151.307914999723,
+          "dd_pct": 24.034397750707935,
+          "equity_sha256": "11390a94bf81c3b7a2bc15b254985df6daef828a1090f6e6e7391f883d5ef27a",
+          "actions_sha256": "c4d45d04c5dbbccb32d7ee690664f27228af45ac8f9d73d21a8902be103bd433"
+        },
+        "sides": {
+          "buy": {
+            "entries": 177,
+            "wins": 69,
+            "net_usd": -598.3529099999209
+          },
+          "sell": {
+            "entries": 698,
+            "wins": 255,
+            "net_usd": -1552.9550049998152
+          }
+        }
+      }
+    }
+  },
+  "net_usd_effects": {
+    "fit": {
+      "lower_lr_from_late": 1134143.8033849858,
+      "lower_lr_from_early": -271.9251750002659,
+      "rollback_at_high_lr": -10947140.50212513,
+      "rollback_at_low_lr": -12081556.230685115,
+      "interaction": -1134415.728559986
+    },
+    "monitor": {
+      "lower_lr_from_late": 885.1636800000069,
+      "lower_lr_from_early": 777.5306449999334,
+      "rollback_at_high_lr": 490.2006099998216,
+      "rollback_at_low_lr": 382.5675749997481,
+      "interaction": -107.6330350000735
+    }
+  },
+  "paired_workers": {
+    "OPEN_BUY": {
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "rows": 76196,
+      "last_batch": 420,
+      "order_hash": "b95979c7b050fa8949891aeef8397cb0c9155845773bdc44fb930cc8d21dd20b",
+      "batches": 149,
+      "arms": {
+        "late_high": {
+          "score_hash": "bedb281e8129b269037edd3cb7c79ad21b34b93212e2a2d81449d3275e6fdfcc",
+          "weights_from_epoch": 40,
+          "lr": 0.0003
+        },
+        "late_low": {
+          "score_hash": "d66a5cd3afdc8b2f47a8d663ec5861d56356a9af1bbe7978e7bad176beaad3e1",
+          "weights_from_epoch": 40,
+          "lr": 5.9999999999999995e-05
+        },
+        "early_high": {
+          "score_hash": "a0c5c35d5218d3e02fc19cc17793e6c73393aaa33259bbcbd681b65498ee2201",
+          "weights_from_epoch": 4,
+          "lr": 0.0003
+        },
+        "early_low": {
+          "score_hash": "e3ca7778c3616f74f5d15e1218c0b6cc044a8ebf8eec90728fc0349a91c545e1",
+          "weights_from_epoch": 4,
+          "lr": 5.9999999999999995e-05
+        }
+      }
+    },
+    "OPEN_SELL": {
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "rows": 76196,
+      "last_batch": 420,
+      "order_hash": "d2c1c778d0906a58d03c98232354a83c70e7a0c8c1c8bee39d54babb815daa06",
+      "batches": 149,
+      "arms": {
+        "late_high": {
+          "score_hash": "09d85602b779541f20389cbaa95e7c9f18e08178ffc0e56b462f9f015536e3a0",
+          "weights_from_epoch": 40,
+          "lr": 0.0003
+        },
+        "late_low": {
+          "score_hash": "115c956ba1dda88cecf388e2a6192bb7d7b3ab223ae1356d44f5485ca47eca62",
+          "weights_from_epoch": 40,
+          "lr": 5.9999999999999995e-05
+        },
+        "early_high": {
+          "score_hash": "0e2c2d197962ffd67939035859a4b23c7bd0b9b024f999d08e9ecb668fab136b",
+          "weights_from_epoch": 4,
+          "lr": 0.0003
+        },
+        "early_low": {
+          "score_hash": "fb8bf0d92fca0220c094ec81fafbd0243e2d43f2d3cfe5146f797d5ec7664e99",
+          "weights_from_epoch": 4,
+          "lr": 5.9999999999999995e-05
+        }
+      }
+    },
+    "CLOSE_BUY": {
+      "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "rows": 569834,
+      "last_batch": 490,
+      "order_hash": "6a7e8a31e63748ee7449d5ae322cbc54f04109100796bb82914bedd30bd42579",
+      "batches": 1113,
+      "arms": {
+        "late_high": {
+          "score_hash": "454f4df1b1edbecaa927d7eb0decca6b8bee749c62e360aefcf5485147de2d68",
+          "weights_from_epoch": 40,
+          "lr": 0.0003
+        },
+        "late_low": {
+          "score_hash": "4e257f7c751e512753cdddada71e35affd861542f77d5431fa4762558ac8dc7f",
+          "weights_from_epoch": 40,
+          "lr": 5.9999999999999995e-05
+        },
+        "early_high": {
+          "score_hash": "3b832ea5190306e93394e1b4db9296abbfaa2ea573d5c0a86ca222d3f15bd4f1",
+          "weights_from_epoch": 4,
+          "lr": 0.0003
+        },
+        "early_low": {
+          "score_hash": "d37a2d284014e0ae04d9ce74c85f6e51b99ecf8af8012639f074f8ba2ae0d394",
+          "weights_from_epoch": 4,
+          "lr": 5.9999999999999995e-05
+        }
+      }
+    },
+    "CLOSE_SELL": {
+      "device": "NVIDIA GeForce RTX 5090",
+      "rows": 583453,
+      "last_batch": 285,
+      "order_hash": "a3f18608ef7920cce4c342d26d089bcca22c1270c8d0029d8bfcc9a82e49cdb8",
+      "batches": 1140,
+      "arms": {
+        "late_high": {
+          "score_hash": "57c6f49e214804f3ef375273baf2e1946fd0ba2e190be2cd6b807a87502993cd",
+          "weights_from_epoch": 40,
+          "lr": 0.0003
+        },
+        "late_low": {
+          "score_hash": "6fae880fb2e3e2ad7d2ef93720370c0a091faea3f6d7aaead2d0e3c167586efe",
+          "weights_from_epoch": 40,
+          "lr": 5.9999999999999995e-05
+        },
+        "early_high": {
+          "score_hash": "f918772982eee7979f5ff769f064310beac74575af02960a2e72a008521e13c9",
+          "weights_from_epoch": 4,
+          "lr": 0.0003
+        },
+        "early_low": {
+          "score_hash": "105197927eab472692bc065819a12600dea9b6df4c48e8051fa88930c0d9ae5b",
+          "weights_from_epoch": 4,
+          "lr": 5.9999999999999995e-05
+        }
+      }
+    }
+  }
+}
