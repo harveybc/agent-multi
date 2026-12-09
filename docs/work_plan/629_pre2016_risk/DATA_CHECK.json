@@ -1,0 +1,59 @@
+{
+  "budget": {
+    "generations": 300,
+    "horizons": [
+      3,
+      6,
+      12,
+      24
+    ],
+    "pivots": 3,
+    "population": 20,
+    "seeds": [
+      7,
+      19,
+      43
+    ]
+  },
+  "code_sha256": {
+    "app/zigzag_opportunities.py": "62d698f635a7bb4394decaaebdfadb4f21d77cabf4a8b91630ac501cdc93aee7",
+    "app/zigzag_risk_profiles.py": "19c329fc172421b1ed1bf152ee4ee56b4b0a9576e20f199855db3528fd25bab1",
+    "tools/role629_risk.py": "ce7c78996476b49411f3fd565e795b21c6a595a90288bdb92c1e96828bdede1e",
+    "tools/verify_horizon_risk_rules.py": "7f0bfdaf46384a2f8b6bae03e7969e84993e763b0ab777c454c1a3b1a3abfaad",
+    "tools/zigzag_opportunity_deap.py": "a8995b0a7dfaa11ff0ebe4fbd7b11d7f7cd467314532efccf1cded42c683507a"
+  },
+  "engine_sha256": {
+    "calendar.py": "cf980cbf63308cb5e93a6bec1544e378e8df2e56b65111393df05901badafaf1",
+    "execution.py": "05179b244b9c095e4b541f5337ee9157b071aea78c8fe002c045f7625c39ff07",
+    "zigzag.py": "565f6be21e78b49a5f9e35385c2bae18e357b2bdc5a6d9efae180f6c2169c98f"
+  },
+  "from_close": "2012-01-08 23:00:00+00:00",
+  "hours_by_year": {
+    "2012": 6000,
+    "2013": 5880,
+    "2014": 6000,
+    "2015": 5880
+  },
+  "input_hours": 24948,
+  "input_source_sha256": {
+    "h1": "8fb293c3d8f5613ffd0f781abf3da796352d2fb82e0006cb4ba493f5e9d46edb",
+    "m30": "3c5c833d0cb92a0081303e0e7114b37452a5f5c12e79df1d62d946ae9d0a0817",
+    "recipe": "96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021"
+  },
+  "last_close": "2015-12-18 22:00:00+00:00",
+  "origins": 19008,
+  "scope": "RESEARCH_COMPLETE_ORDINARY_WEEKS_NOT_VENUE_CERTIFICATE",
+  "software": {
+    "deap": "1.4.4",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "pyarrow": "25.0.0"
+  },
+  "weeks": {
+    "crosses_cut": 1,
+    "included": 198,
+    "missing_or_invalid_m30": 2,
+    "research_holiday_exclusion": 8
+  },
+  "weeks_sha256": "7e2f504e1596659c72b01c87c9ad654778a1395f7bad9db1df2c820ff6409484"
+}
