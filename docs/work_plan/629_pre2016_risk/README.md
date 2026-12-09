@@ -30,6 +30,20 @@ y `musashi629-labels.path` (activada por la publicacion atomica de `RISK.json`).
 Estado terminal del replay: `paired-labels/LABELS.json`; una etiqueta parcial
 no habilita ninguna etapa. No se ha programado un reentrenamiento semanal.
 
+**Resultado de la calibracion.** Las 12 cadenas (4 horizontes x 3 semillas)
+terminaron. En 129.208 caminos completos auditados, maximo error absoluto 0.
+Tiempo de pared incluido el control de datos: 298 s. [Perfiles](PROFILES.json)
+y [tabla que consume el simulador](RISK.json). Las referencias son medianas en
+pips de los caminos positivos compatibles con el calendario: TP bruto y maxima
+excursion adversa desde la entrada (MAE), no el SL colocado por el motor.
+
+| Horizonte | Depth / backstep | Fitness del oraculo | BUY TP / MAE | SELL TP / MAE |
+|---|---|---:|---:|---:|
+| 3 h | 3 / 1 | 0,27121 | 24,1 / 9,1 | 22,8 / 9,4 |
+| 6 h | 4 / 3 | 0,22867 | 30,9 / 11,1 | 29,2 / 10,9 |
+| 12 h | 8 / 4 | 0,15978 | 41,0 / 13,9 | 40,1 / 14,2 |
+| 24 h | 12 / 11 | 0,10132 | 51,4 / 19,0 | 52,0 / 18,1 |
+
 **Comprobacion separada de los cuatro blackouts de 397.** En las ventanas
 2018-12-24/27, 2018-12-31/2019-01-03, 2019-12-24/27 y 2019-12-31/2020-01-02
 (fin exclusivo, UTC), el archivo H1 contiene 58, 49, 58 y 24 barras. El
