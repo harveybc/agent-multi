@@ -1,0 +1,260 @@
+{
+  "scope": "H4_FEATURE_FAMILIES_AND_FOUR_PARENT_CLOCK_LEGS",
+  "legs": {
+    "gbpusd": {
+      "h1_columns": [
+        "timestamp",
+        "open",
+        "high",
+        "low",
+        "close",
+        "m30_exact",
+        "source"
+      ],
+      "m30_columns": [
+        "Time",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "timestamp_ms"
+      ],
+      "m30_sha256": "2161592a9e20f8a05061f5aa9049bbb61080d884e6beed7ac5791e75278c5a9e",
+      "splits": {
+        "fit": {
+          "decisions": 24026,
+          "quotes_present": 24026,
+          "exact_from_two_m30": 24025,
+          "missing_or_mismatch": 1,
+          "incomplete_m30": 1,
+          "complete_but_different": 0,
+          "exceptions_utc": [
+            "2023-09-25 11:00:00+00:00"
+          ]
+        },
+        "monitor": {
+          "decisions": 6162,
+          "quotes_present": 6162,
+          "exact_from_two_m30": 6161,
+          "missing_or_mismatch": 1,
+          "incomplete_m30": 1,
+          "complete_but_different": 0,
+          "exceptions_utc": [
+            "2024-10-10 00:00:00+00:00"
+          ]
+        }
+      }
+    },
+    "audusd": {
+      "h1_columns": [
+        "timestamp",
+        "open",
+        "high",
+        "low",
+        "close",
+        "m30_exact",
+        "source"
+      ],
+      "m30_columns": [
+        "Time",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "timestamp_ms"
+      ],
+      "m30_sha256": "dc9ff146db45f757a5ffecf0e769b63a37fbba624c33a6f126d3ce2991e00710",
+      "splits": {
+        "fit": {
+          "decisions": 24026,
+          "quotes_present": 24026,
+          "exact_from_two_m30": 24025,
+          "missing_or_mismatch": 1,
+          "incomplete_m30": 1,
+          "complete_but_different": 0,
+          "exceptions_utc": [
+            "2023-09-25 11:00:00+00:00"
+          ]
+        },
+        "monitor": {
+          "decisions": 6162,
+          "quotes_present": 6162,
+          "exact_from_two_m30": 6161,
+          "missing_or_mismatch": 1,
+          "incomplete_m30": 1,
+          "complete_but_different": 0,
+          "exceptions_utc": [
+            "2024-10-10 00:00:00+00:00"
+          ]
+        }
+      }
+    },
+    "usdchf": {
+      "h1_columns": [
+        "timestamp",
+        "open",
+        "high",
+        "low",
+        "close",
+        "m30_exact",
+        "source"
+      ],
+      "m30_columns": [
+        "Time",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "timestamp_ms"
+      ],
+      "m30_sha256": "fb1d838ccfc87b686f868088bb951f1ac830cdc5608f4ce120001aa10da7da94",
+      "splits": {
+        "fit": {
+          "decisions": 24026,
+          "quotes_present": 24026,
+          "exact_from_two_m30": 24018,
+          "missing_or_mismatch": 8,
+          "incomplete_m30": 8,
+          "complete_but_different": 0,
+          "exceptions_utc": [
+            "2021-08-01 22:00:00+00:00",
+            "2021-11-28 23:00:00+00:00",
+            "2022-05-15 22:00:00+00:00",
+            "2022-06-26 22:00:00+00:00",
+            "2022-08-21 22:00:00+00:00",
+            "2022-10-16 22:00:00+00:00",
+            "2022-10-30 22:00:00+00:00",
+            "2023-09-25 11:00:00+00:00"
+          ]
+        },
+        "monitor": {
+          "decisions": 6162,
+          "quotes_present": 6162,
+          "exact_from_two_m30": 6161,
+          "missing_or_mismatch": 1,
+          "incomplete_m30": 1,
+          "complete_but_different": 0,
+          "exceptions_utc": [
+            "2024-10-10 00:00:00+00:00"
+          ]
+        }
+      }
+    },
+    "usdjpy": {
+      "h1_columns": [
+        "timestamp",
+        "open",
+        "high",
+        "low",
+        "close",
+        "m30_exact",
+        "source"
+      ],
+      "m30_columns": [
+        "Time",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "timestamp_ms"
+      ],
+      "m30_sha256": "250aa3d18404136be024bc05af37ecf45c5a780da5e1d478d66ea548cf4168ee",
+      "splits": {
+        "fit": {
+          "decisions": 24026,
+          "quotes_present": 24026,
+          "exact_from_two_m30": 24024,
+          "missing_or_mismatch": 2,
+          "incomplete_m30": 2,
+          "complete_but_different": 0,
+          "exceptions_utc": [
+            "2022-06-26 22:00:00+00:00",
+            "2023-09-25 11:00:00+00:00"
+          ]
+        },
+        "monitor": {
+          "decisions": 6162,
+          "quotes_present": 6162,
+          "exact_from_two_m30": 6161,
+          "missing_or_mismatch": 1,
+          "incomplete_m30": 1,
+          "complete_but_different": 0,
+          "exceptions_utc": [
+            "2024-10-10 00:00:00+00:00"
+          ]
+        }
+      }
+    }
+  },
+  "neural_input_dependencies": {
+    "OPEN@diff": "EURUSD_market_transform",
+    "RAW_BAR_LOG_RETURN": "EURUSD_market_transform",
+    "RAW_LOG_RANGE@log": "EURUSD_market_transform",
+    "RAW_CLOSE_LOG_RETURN": "EURUSD_market_transform",
+    "ATR": "EURUSD_market_transform",
+    "BB_Width": "EURUSD_market_transform",
+    "ATR_ratio": "EURUSD_market_transform",
+    "rolling_std_24": "EURUSD_market_transform",
+    "Stochastic_D": "EURUSD_market_transform",
+    "CCI": "EURUSD_market_transform",
+    "BB_position": "EURUSD_market_transform",
+    "cal.utc_session_europe": "calendar_or_session_clock",
+    "cal.london_hod_sin": "calendar_or_session_clock",
+    "cal.london_hod_cos": "calendar_or_session_clock",
+    "px.logret_1": "EURUSD_market_transform",
+    "px.logret_4": "EURUSD_market_transform",
+    "px.logret_24": "EURUSD_market_transform",
+    "px.range_1@log": "EURUSD_market_transform",
+    "px.range_2@log": "EURUSD_market_transform",
+    "px.range_4@log": "EURUSD_market_transform",
+    "px.range_6@log": "EURUSD_market_transform",
+    "px.range_48": "EURUSD_market_transform",
+    "px.close_loc_1": "EURUSD_market_transform",
+    "px.close_loc_4": "EURUSD_market_transform",
+    "px.close_loc_12": "EURUSD_market_transform",
+    "px.close_loc_24": "EURUSD_market_transform",
+    "px.close_loc_48": "EURUSD_market_transform",
+    "px.er_2": "EURUSD_market_transform",
+    "px.er_6": "EURUSD_market_transform",
+    "px.er_12": "EURUSD_market_transform",
+    "px.er_48": "EURUSD_market_transform",
+    "px.hours_since_session_open": "calendar_or_session_clock",
+    "cdl.body_pips": "EURUSD_market_transform",
+    "cdl.lower_wick_pips@asinh": "EURUSD_market_transform",
+    "cdl.range_pips@asinh": "EURUSD_market_transform",
+    "cdl.close_minus_low_pips@asinh": "EURUSD_market_transform",
+    "cdl.high_minus_close_pips@asinh": "EURUSD_market_transform",
+    "ev.tokyo_fix.hours_since": "calendar_or_session_clock",
+    "ev.tokyo_fix.hours_to": "calendar_or_session_clock",
+    "ev.london_fix.hours_to": "calendar_or_session_clock",
+    "ev.ny_cut.hours_to": "calendar_or_session_clock",
+    "ssa.c2_pips": "EURUSD_market_transform",
+    "ssa.c3_pips": "EURUSD_market_transform",
+    "wv.lc.A4@diff": "EURUSD_market_transform",
+    "wv.lc.D4": "EURUSD_market_transform",
+    "wv.lc.D3": "EURUSD_market_transform",
+    "wv.lc.D2": "EURUSD_market_transform",
+    "wv.lc.energy_D2@log": "EURUSD_market_transform",
+    "wv.lc.energy_D1@diff": "EURUSD_market_transform",
+    "wv.r1.D3": "EURUSD_market_transform",
+    "wv.r1.energy_D3@log": "EURUSD_market_transform",
+    "wv.r1.energy_D2@log": "EURUSD_market_transform",
+    "wv.r1.energy_D1@diff": "EURUSD_market_transform",
+    "hb.r1.phase_cos": "EURUSD_market_transform",
+    "hb.r1.phase_sin": "EURUSD_market_transform",
+    "hb.lc_detr.inst_freq": "EURUSD_market_transform",
+    "kf.lc.level_minus_close": "EURUSD_plus_prefit_parameter_vintage",
+    "rg.gmm.p0": "EURUSD_plus_prefit_parameter_vintage",
+    "rg.gmm.p1": "EURUSD_plus_prefit_parameter_vintage",
+    "rg.gmm.p2": "EURUSD_plus_prefit_parameter_vintage",
+    "rg.gmm.entropy": "EURUSD_plus_prefit_parameter_vintage"
+  },
+  "calibration_evidence": "../619_pit_inputs/RESULT.json",
+  "exchange_event_times_only": true,
+  "receipt_at_original_decision": "NOT_ESTABLISHED",
+  "authorizes_B0": false
+}

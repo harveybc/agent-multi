@@ -105,11 +105,30 @@ def run(args):
     head=ClassHead(enc.features_dim,i>=2)
     net=nn.ModuleList([enc,head]).to(device).train()
     opt=torch.optim.AdamW(net.parameters(),lr=.0003,weight_decay=.001)
+    epoch=getattr(args,"technical_epoch",1)
+    if epoch!=1:
+        if not real_cuda or args.mode!="reference" or epoch not in (2,3):
+            raise ValueError("invalid continuation witness")
+        def prior(folder,want):
+            st=torch.load(folder/"reference.pt",weights_only=True,map_location="cpu")["state"]
+            if (st.get("epoch",1),st["role"],st["batch"],st["cursor"])!=(want,args.role,512,(len(v)+511)//512):
+                raise ValueError("wrong parent state")
+            return st
+        timeline=prior(args.timeline,epoch-1)
+        weights=prior(args.anchor,1) if args.anchor else timeline
+        if args.anchor and epoch!=3: raise ValueError("wrong rollback boundary")
+        net.load_state_dict(weights["net"])
+        opt.load_state_dict(weights["adam"])
+        if args.anchor:
+            if args.reduced_lr!=timeline["adam"]["param_groups"][0]["lr"]/5: raise ValueError("rollback LR")
+            for group in opt.param_groups: group["lr"]=args.reduced_lr
+        torch.set_rng_state(timeline["cpu"])
+        torch.cuda.set_rng_state(timeline["rng"])
     features,idx,h,g,y=[torch.from_numpy(a).to(device) for a in (x,ix,h,g,(v>0).astype("float32"))]
     if real_cuda: torch.cuda.synchronize()
     staged=time.monotonic()
     file=args.out/"anchor.pt"
-    order=torch.randperm(len(y),generator=torch.Generator().manual_seed(7621+i))
+    order=torch.randperm(len(y),generator=torch.Generator().manual_seed(7621+i+100*(epoch-1)))
     bs=128 if args.fixture else 512
     steps=(len(y)+bs-1)//bs
     cut=steps-min(5,steps//2)
@@ -117,7 +136,7 @@ def run(args):
     def rng():
         return torch.cuda.get_rng_state() if device=="cuda" else torch.get_rng_state()
     def snapshot(cursor):
-        return dict(net=net.state_dict(),adam=opt.state_dict(),rng=rng(),cpu=torch.get_rng_state(),
+        return dict(net=net.state_dict(),adam=opt.state_dict(),rng=rng(),cpu=torch.get_rng_state(),epoch=epoch,
                     cursor=cursor,order=order,role=args.role,device=device,batch=bs,order_hash=digest(order.numpy()))
     if args.mode=="resume":
         st=torch.load(file,weights_only=True,map_location="cpu")
@@ -179,6 +198,8 @@ def run(args):
               torch=str(torch.__version__),host=platform.node(),pid=os.getpid())
     if real_cuda:
         data.update(real_cuda=True,unique_rows_visited=int(np.count_nonzero(visits)),
+                    technical_epoch=epoch,lr=opt.param_groups[0]["lr"],order_hash=digest(order.numpy()),
+                    weights_from_epoch=(1 if getattr(args,"anchor",None) else epoch-1),
                     last_batch=len(order[(steps-1)*bs:]),inference_rows=len(values),
                     timings_s=dict(load_verify=loaded-begin,init_and_stage=staged-loaded,
                                    fit_including_anchor=fitted-staged,inference_and_copy=inferred-fitted,
