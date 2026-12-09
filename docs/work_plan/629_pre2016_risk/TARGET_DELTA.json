@@ -1,0 +1,70 @@
+{
+  "prefix_delta": {
+    "OPEN_BUY": {
+      "old": 76272,
+      "new": 76272,
+      "removed": 0,
+      "added": 0,
+      "any_value_changed": 76220,
+      "target_changed": 76220,
+      "sign_changed": 14408,
+      "maturity_changed": 0,
+      "positive": 21917
+    },
+    "OPEN_SELL": {
+      "old": 76272,
+      "new": 76272,
+      "removed": 0,
+      "added": 0,
+      "any_value_changed": 76101,
+      "target_changed": 76097,
+      "sign_changed": 14807,
+      "maturity_changed": 0,
+      "positive": 23802
+    },
+    "CLOSE_BUY": {
+      "old": 633905,
+      "new": 530995,
+      "removed": 201578,
+      "added": 98668,
+      "any_value_changed": 432327,
+      "target_changed": 432151,
+      "sign_changed": 66489,
+      "maturity_changed": 0,
+      "positive": 327842
+    },
+    "CLOSE_SELL": {
+      "old": 662484,
+      "new": 554323,
+      "removed": 213626,
+      "added": 105465,
+      "any_value_changed": 448858,
+      "target_changed": 448686,
+      "sign_changed": 75997,
+      "maturity_changed": 0,
+      "positive": 321182
+    }
+  },
+  "labels_sha256": "51ee8cd205319201badc1d21541407058de22c209e8ff5dd28c185b3be5cc076",
+  "risk_sha256": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+  "row_count_by_source": {
+    "fit4": {
+      "OPEN_BUY": 76196,
+      "OPEN_SELL": 76196,
+      "CLOSE_BUY": 494785,
+      "CLOSE_SELL": 475384
+    },
+    "fit8": {
+      "OPEN_BUY": 152468,
+      "OPEN_SELL": 152468,
+      "CLOSE_BUY": 1025780,
+      "CLOSE_SELL": 1029707
+    },
+    "monitor": {
+      "OPEN_BUY": 19556,
+      "OPEN_SELL": 19556,
+      "CLOSE_BUY": 180866,
+      "CLOSE_SELL": 196529
+    }
+  }
+}

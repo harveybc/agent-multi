@@ -44,6 +44,16 @@ excursion adversa desde la entrada (MAE), no el SL colocado por el motor.
 | 12 h | 8 / 4 | 0,15978 | 41,0 / 13,9 | 40,1 / 14,2 |
 | 24 h | 12 / 11 | 0,10132 | 51,4 / 19,0 | 52,0 / 18,1 |
 
+**Replay terminado.** [Manifiesto de las etiquetas](LABELS.json): 32 archivos
+de FIT de H8 (16 compartidos exactamente con H4), cuatro de monitor y un
+control adicional de paridad superado. En 2016-2019, con el mismo reloj de
+628, **29.215 de 152.544** etiquetas de apertura cambiaron entre ventaja
+positiva y no positiva. Para cierre (mismo horizonte, tick y origen de la
+posicion), cambiaron de signo 66.489 de 432.327 filas comunes BUY y 75.997 de
+448.858 SELL. Otras alternativas desaparecen o aparecen al variar cuando se
+liquida la posicion. [Desglose por rol](TARGET_DELTA.json). Son alternativas
+contrafactuales, no operaciones independientes ni rendimiento del modelo.
+
 **Comprobacion separada de los cuatro blackouts de 397.** En las ventanas
 2018-12-24/27, 2018-12-31/2019-01-03, 2019-12-24/27 y 2019-12-31/2020-01-02
 (fin exclusivo, UTC), el archivo H1 contiene 58, 49, 58 y 24 barras. El

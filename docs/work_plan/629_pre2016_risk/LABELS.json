@@ -1,0 +1,1112 @@
+{
+  "fit4": [
+    "2020-h3.npz",
+    "2020-h6.npz",
+    "2020-h12.npz",
+    "2020-h24.npz",
+    "2021-h3.npz",
+    "2021-h6.npz",
+    "2021-h12.npz",
+    "2021-h24.npz",
+    "2022-h3.npz",
+    "2022-h6.npz",
+    "2022-h12.npz",
+    "2022-h24.npz",
+    "2023-h3.npz",
+    "2023-h6.npz",
+    "2023-h12.npz",
+    "2023-h24.npz"
+  ],
+  "fit8": [
+    "2016-h3.npz",
+    "2016-h6.npz",
+    "2016-h12.npz",
+    "2016-h24.npz",
+    "2017-h3.npz",
+    "2017-h6.npz",
+    "2017-h12.npz",
+    "2017-h24.npz",
+    "2018-h3.npz",
+    "2018-h6.npz",
+    "2018-h12.npz",
+    "2018-h24.npz",
+    "2019-h3.npz",
+    "2019-h6.npz",
+    "2019-h12.npz",
+    "2019-h24.npz",
+    "2020-h3.npz",
+    "2020-h6.npz",
+    "2020-h12.npz",
+    "2020-h24.npz",
+    "2021-h3.npz",
+    "2021-h6.npz",
+    "2021-h12.npz",
+    "2021-h24.npz",
+    "2022-h3.npz",
+    "2022-h6.npz",
+    "2022-h12.npz",
+    "2022-h24.npz",
+    "2023-h3.npz",
+    "2023-h6.npz",
+    "2023-h12.npz",
+    "2023-h24.npz"
+  ],
+  "h8_sha256": "a3bd18f10894618e7ecba0bba15d593dedf7755d78f84fad762c8239434f54b2",
+  "monitor": [
+    "2024-h3.npz",
+    "2024-h6.npz",
+    "2024-h12.npz",
+    "2024-h24.npz"
+  ],
+  "parity": "2023 H3 all roles: joined/real id, geometry, target, maturity exact",
+  "replay_code": "7bd4610a0dfd83c92baaffb0ed347d96121a561215d172487509cfe1b7659790",
+  "risk_sha256": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+  "rows": [
+    {
+      "control": false,
+      "file": "2016-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 8040,
+          "rows": 14153,
+          "ticks": 3645
+        },
+        "CLOSE_SELL": {
+          "positive": 7933,
+          "rows": 13691,
+          "ticks": 3590
+        },
+        "OPEN_BUY": {
+          "positive": 1373,
+          "rows": 4697,
+          "ticks": 4697
+        },
+        "OPEN_SELL": {
+          "positive": 1341,
+          "rows": 4697,
+          "ticks": 4697
+        }
+      },
+      "sha256": "27d1694e6d89fd669c1b2137d2898f52e39ec1ab9204848cca68e0c0a1fb34c8",
+      "year": 2016
+    },
+    {
+      "control": false,
+      "file": "2016-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 11256,
+          "rows": 19691,
+          "ticks": 3979
+        },
+        "CLOSE_SELL": {
+          "positive": 10877,
+          "rows": 18383,
+          "ticks": 3924
+        },
+        "OPEN_BUY": {
+          "positive": 1383,
+          "rows": 4697,
+          "ticks": 4697
+        },
+        "OPEN_SELL": {
+          "positive": 1310,
+          "rows": 4697,
+          "ticks": 4697
+        }
+      },
+      "sha256": "822151d585e6fb494e8c6f58b6149a2e502e6fd7a3eebf44437abb7cdd47fa30",
+      "year": 2016
+    },
+    {
+      "control": false,
+      "file": "2016-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 16832,
+          "rows": 28910,
+          "ticks": 4270
+        },
+        "CLOSE_SELL": {
+          "positive": 18026,
+          "rows": 28379,
+          "ticks": 4241
+        },
+        "OPEN_BUY": {
+          "positive": 1407,
+          "rows": 4697,
+          "ticks": 4697
+        },
+        "OPEN_SELL": {
+          "positive": 1285,
+          "rows": 4697,
+          "ticks": 4697
+        }
+      },
+      "sha256": "50ac8adc84a4320acdf651067e5cfa8e5fe5383acef5e878b9abef1863e41914",
+      "year": 2016
+    },
+    {
+      "control": false,
+      "file": "2016-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 23435,
+          "rows": 42551,
+          "ticks": 4458
+        },
+        "CLOSE_SELL": {
+          "positive": 27313,
+          "rows": 41887,
+          "ticks": 4420
+        },
+        "OPEN_BUY": {
+          "positive": 1572,
+          "rows": 4697,
+          "ticks": 4697
+        },
+        "OPEN_SELL": {
+          "positive": 1403,
+          "rows": 4697,
+          "ticks": 4697
+        }
+      },
+      "sha256": "955402fd7805fcd67c3a691606ec7488ae8782b093e5650cbaaf2dcca8d780ef",
+      "year": 2016
+    },
+    {
+      "control": false,
+      "file": "2017-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 10118,
+          "rows": 17012,
+          "ticks": 4032
+        },
+        "CLOSE_SELL": {
+          "positive": 10191,
+          "rows": 17000,
+          "ticks": 4074
+        },
+        "OPEN_BUY": {
+          "positive": 1402,
+          "rows": 4897,
+          "ticks": 4897
+        },
+        "OPEN_SELL": {
+          "positive": 1381,
+          "rows": 4897,
+          "ticks": 4897
+        }
+      },
+      "sha256": "77dfb12acfefe4b819437bb1883486fa36097ce1e8c9c03ce4cd7afcbd133197",
+      "year": 2017
+    },
+    {
+      "control": false,
+      "file": "2017-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 13865,
+          "rows": 23853,
+          "ticks": 4343
+        },
+        "CLOSE_SELL": {
+          "positive": 13618,
+          "rows": 23335,
+          "ticks": 4327
+        },
+        "OPEN_BUY": {
+          "positive": 1441,
+          "rows": 4897,
+          "ticks": 4897
+        },
+        "OPEN_SELL": {
+          "positive": 1390,
+          "rows": 4897,
+          "ticks": 4897
+        }
+      },
+      "sha256": "d6b5a8b73a93f8b899d32c26ea21725fc16fefc341bb36f973fd50ded8a7a886",
+      "year": 2017
+    },
+    {
+      "control": false,
+      "file": "2017-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 19580,
+          "rows": 34533,
+          "ticks": 4565
+        },
+        "CLOSE_SELL": {
+          "positive": 21519,
+          "rows": 35819,
+          "ticks": 4564
+        },
+        "OPEN_BUY": {
+          "positive": 1508,
+          "rows": 4897,
+          "ticks": 4897
+        },
+        "OPEN_SELL": {
+          "positive": 1401,
+          "rows": 4897,
+          "ticks": 4897
+        }
+      },
+      "sha256": "702665ab5771c4643a1b7d2301b61dcf7b7bd66e88d3c6832484a36f7b3ee889",
+      "year": 2017
+    },
+    {
+      "control": false,
+      "file": "2017-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 27743,
+          "rows": 50271,
+          "ticks": 4727
+        },
+        "CLOSE_SELL": {
+          "positive": 31561,
+          "rows": 51952,
+          "ticks": 4689
+        },
+        "OPEN_BUY": {
+          "positive": 1708,
+          "rows": 4897,
+          "ticks": 4897
+        },
+        "OPEN_SELL": {
+          "positive": 1537,
+          "rows": 4897,
+          "ticks": 4897
+        }
+      },
+      "sha256": "d8d86bfbfaa01b68aebdaabd5b53cb76ec4fdc5e170e3f0074bf64c7955c7d9f",
+      "year": 2017
+    },
+    {
+      "control": false,
+      "file": "2018-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 8589,
+          "rows": 14178,
+          "ticks": 3813
+        },
+        "CLOSE_SELL": {
+          "positive": 8093,
+          "rows": 13884,
+          "ticks": 3797
+        },
+        "OPEN_BUY": {
+          "positive": 1288,
+          "rows": 4885,
+          "ticks": 4885
+        },
+        "OPEN_SELL": {
+          "positive": 1472,
+          "rows": 4885,
+          "ticks": 4885
+        }
+      },
+      "sha256": "fd5c83e170e9f07325fa3a152fdc5be92a14211a368b55401bdafd33208141c1",
+      "year": 2018
+    },
+    {
+      "control": false,
+      "file": "2018-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 12041,
+          "rows": 19550,
+          "ticks": 4147
+        },
+        "CLOSE_SELL": {
+          "positive": 10898,
+          "rows": 18670,
+          "ticks": 4155
+        },
+        "OPEN_BUY": {
+          "positive": 1278,
+          "rows": 4885,
+          "ticks": 4885
+        },
+        "OPEN_SELL": {
+          "positive": 1454,
+          "rows": 4885,
+          "ticks": 4885
+        }
+      },
+      "sha256": "39225d4e150474c3a414ea8534165e8196c8533c8c45546c4d8e4579ece4f767",
+      "year": 2018
+    },
+    {
+      "control": false,
+      "file": "2018-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 18585,
+          "rows": 28041,
+          "ticks": 4476
+        },
+        "CLOSE_SELL": {
+          "positive": 15980,
+          "rows": 28005,
+          "ticks": 4497
+        },
+        "OPEN_BUY": {
+          "positive": 1232,
+          "rows": 4885,
+          "ticks": 4885
+        },
+        "OPEN_SELL": {
+          "positive": 1508,
+          "rows": 4885,
+          "ticks": 4885
+        }
+      },
+      "sha256": "cc8dc060d0c4133eb717a9e31b02ec83eb404c5ad8a7f9067f32d4b5c9f8c52f",
+      "year": 2018
+    },
+    {
+      "control": false,
+      "file": "2018-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 26703,
+          "rows": 41207,
+          "ticks": 4671
+        },
+        "CLOSE_SELL": {
+          "positive": 22816,
+          "rows": 40668,
+          "ticks": 4665
+        },
+        "OPEN_BUY": {
+          "positive": 1344,
+          "rows": 4885,
+          "ticks": 4885
+        },
+        "OPEN_SELL": {
+          "positive": 1616,
+          "rows": 4885,
+          "ticks": 4885
+        }
+      },
+      "sha256": "09967a3b9a3c3608e3b21b718c6b4a4f89b7604413d6be3cf597a451c9a3d52e",
+      "year": 2018
+    },
+    {
+      "control": false,
+      "file": "2019-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 19837,
+          "rows": 28794,
+          "ticks": 4185
+        },
+        "CLOSE_SELL": {
+          "positive": 17818,
+          "rows": 31343,
+          "ticks": 4209
+        },
+        "OPEN_BUY": {
+          "positive": 1138,
+          "rows": 4589,
+          "ticks": 4589
+        },
+        "OPEN_SELL": {
+          "positive": 1543,
+          "rows": 4589,
+          "ticks": 4589
+        }
+      },
+      "sha256": "b0f6a21511b1c220a6d046d4d99845ee03b3821dfb53a8c680dfa5e704ad035c",
+      "year": 2019
+    },
+    {
+      "control": false,
+      "file": "2019-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 25951,
+          "rows": 38397,
+          "ticks": 4334
+        },
+        "CLOSE_SELL": {
+          "positive": 24592,
+          "rows": 42239,
+          "ticks": 4343
+        },
+        "OPEN_BUY": {
+          "positive": 1204,
+          "rows": 4589,
+          "ticks": 4589
+        },
+        "OPEN_SELL": {
+          "positive": 1582,
+          "rows": 4589,
+          "ticks": 4589
+        }
+      },
+      "sha256": "e12ba0352d45ffbd042274d70393465789049f6602e1f3a884b1da6945d89d9b",
+      "year": 2019
+    },
+    {
+      "control": false,
+      "file": "2019-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 36401,
+          "rows": 53541,
+          "ticks": 4439
+        },
+        "CLOSE_SELL": {
+          "positive": 34771,
+          "rows": 62518,
+          "ticks": 4445
+        },
+        "OPEN_BUY": {
+          "positive": 1224,
+          "rows": 4589,
+          "ticks": 4589
+        },
+        "OPEN_SELL": {
+          "positive": 1716,
+          "rows": 4589,
+          "ticks": 4589
+        }
+      },
+      "sha256": "f1a1c9fbf59896894d4a07f9f8a6dc6f698f9573ac0d7b7e7b12706ebdc337e0",
+      "year": 2019
+    },
+    {
+      "control": false,
+      "file": "2019-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 48866,
+          "rows": 76313,
+          "ticks": 4491
+        },
+        "CLOSE_SELL": {
+          "positive": 45176,
+          "rows": 86550,
+          "ticks": 4491
+        },
+        "OPEN_BUY": {
+          "positive": 1415,
+          "rows": 4589,
+          "ticks": 4589
+        },
+        "OPEN_SELL": {
+          "positive": 1863,
+          "rows": 4589,
+          "ticks": 4589
+        }
+      },
+      "sha256": "b920eac5b6cdd6001e04e4921cb010f5e74d25b16184c9e9b61df7e80bf74dab",
+      "year": 2019
+    },
+    {
+      "control": false,
+      "file": "2020-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 9058,
+          "rows": 15148,
+          "ticks": 3605
+        },
+        "CLOSE_SELL": {
+          "positive": 9074,
+          "rows": 15267,
+          "ticks": 3498
+        },
+        "OPEN_BUY": {
+          "positive": 1377,
+          "rows": 4696,
+          "ticks": 4696
+        },
+        "OPEN_SELL": {
+          "positive": 1332,
+          "rows": 4696,
+          "ticks": 4696
+        }
+      },
+      "sha256": "ccb88e94279a994986e826a70541c796b32103b407465889a58ce72282436232",
+      "year": 2020
+    },
+    {
+      "control": false,
+      "file": "2020-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 12464,
+          "rows": 20841,
+          "ticks": 3951
+        },
+        "CLOSE_SELL": {
+          "positive": 12942,
+          "rows": 21127,
+          "ticks": 3868
+        },
+        "OPEN_BUY": {
+          "positive": 1414,
+          "rows": 4696,
+          "ticks": 4696
+        },
+        "OPEN_SELL": {
+          "positive": 1295,
+          "rows": 4696,
+          "ticks": 4696
+        }
+      },
+      "sha256": "d3cdf816ff8175449256342f42d0edf8bad35dfd9bf60af89f5697a09acae033",
+      "year": 2020
+    },
+    {
+      "control": false,
+      "file": "2020-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 18494,
+          "rows": 30064,
+          "ticks": 4242
+        },
+        "CLOSE_SELL": {
+          "positive": 19119,
+          "rows": 30892,
+          "ticks": 4202
+        },
+        "OPEN_BUY": {
+          "positive": 1454,
+          "rows": 4696,
+          "ticks": 4696
+        },
+        "OPEN_SELL": {
+          "positive": 1319,
+          "rows": 4696,
+          "ticks": 4696
+        }
+      },
+      "sha256": "b0e8a7fcdc74e7d95d533985bed7d75c40940e462446025ce2fa84933794c1d5",
+      "year": 2020
+    },
+    {
+      "control": false,
+      "file": "2020-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 25851,
+          "rows": 43806,
+          "ticks": 4434
+        },
+        "CLOSE_SELL": {
+          "positive": 26499,
+          "rows": 44620,
+          "ticks": 4403
+        },
+        "OPEN_BUY": {
+          "positive": 1610,
+          "rows": 4696,
+          "ticks": 4696
+        },
+        "OPEN_SELL": {
+          "positive": 1388,
+          "rows": 4696,
+          "ticks": 4696
+        }
+      },
+      "sha256": "d2cd29b5eeb8aa4b571ae0570fb695f650bb22996fca599fabda7ecdf01f8435",
+      "year": 2020
+    },
+    {
+      "control": false,
+      "file": "2021-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 14870,
+          "rows": 23814,
+          "ticks": 4424
+        },
+        "CLOSE_SELL": {
+          "positive": 13338,
+          "rows": 22757,
+          "ticks": 4367
+        },
+        "OPEN_BUY": {
+          "positive": 1314,
+          "rows": 4937,
+          "ticks": 4937
+        },
+        "OPEN_SELL": {
+          "positive": 1559,
+          "rows": 4937,
+          "ticks": 4937
+        }
+      },
+      "sha256": "c72b9557785d4ffafe55b5fee4f5cab97c9f368a8271bbefce0610d7451194ee",
+      "year": 2021
+    },
+    {
+      "control": false,
+      "file": "2021-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 21267,
+          "rows": 33387,
+          "ticks": 4614
+        },
+        "CLOSE_SELL": {
+          "positive": 18104,
+          "rows": 31506,
+          "ticks": 4583
+        },
+        "OPEN_BUY": {
+          "positive": 1330,
+          "rows": 4937,
+          "ticks": 4937
+        },
+        "OPEN_SELL": {
+          "positive": 1583,
+          "rows": 4937,
+          "ticks": 4937
+        }
+      },
+      "sha256": "994c82d480c9c0faf166f4b2e1bdfddf51a49e40f97c280218518178b2bae102",
+      "year": 2021
+    },
+    {
+      "control": false,
+      "file": "2021-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 30146,
+          "rows": 49423,
+          "ticks": 4734
+        },
+        "CLOSE_SELL": {
+          "positive": 28817,
+          "rows": 47440,
+          "ticks": 4753
+        },
+        "OPEN_BUY": {
+          "positive": 1416,
+          "rows": 4937,
+          "ticks": 4937
+        },
+        "OPEN_SELL": {
+          "positive": 1628,
+          "rows": 4937,
+          "ticks": 4937
+        }
+      },
+      "sha256": "f136f34acec754851319ea7f0c8d0c5c1a50a680f8569e710ebb42b906101aa3",
+      "year": 2021
+    },
+    {
+      "control": false,
+      "file": "2021-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 41817,
+          "rows": 70505,
+          "ticks": 4818
+        },
+        "CLOSE_SELL": {
+          "positive": 40522,
+          "rows": 66214,
+          "ticks": 4832
+        },
+        "OPEN_BUY": {
+          "positive": 1632,
+          "rows": 4937,
+          "ticks": 4937
+        },
+        "OPEN_SELL": {
+          "positive": 1729,
+          "rows": 4937,
+          "ticks": 4937
+        }
+      },
+      "sha256": "be9381a460321ff31d71cf1a7ab4ed8c1b584222fef001222ca678b9d8f0558a",
+      "year": 2021
+    },
+    {
+      "control": false,
+      "file": "2022-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 6122,
+          "rows": 10691,
+          "ticks": 3275
+        },
+        "CLOSE_SELL": {
+          "positive": 6219,
+          "rows": 10228,
+          "ticks": 3313
+        },
+        "OPEN_BUY": {
+          "positive": 1338,
+          "rows": 4737,
+          "ticks": 4737
+        },
+        "OPEN_SELL": {
+          "positive": 1439,
+          "rows": 4737,
+          "ticks": 4737
+        }
+      },
+      "sha256": "ef188ff892a77e167c0faeb9b290cb630e1a920a45b61b784654feed868697a0",
+      "year": 2022
+    },
+    {
+      "control": false,
+      "file": "2022-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 8921,
+          "rows": 15161,
+          "ticks": 3709
+        },
+        "CLOSE_SELL": {
+          "positive": 8625,
+          "rows": 14146,
+          "ticks": 3725
+        },
+        "OPEN_BUY": {
+          "positive": 1301,
+          "rows": 4737,
+          "ticks": 4737
+        },
+        "OPEN_SELL": {
+          "positive": 1391,
+          "rows": 4737,
+          "ticks": 4737
+        }
+      },
+      "sha256": "2b23dfb19e22510b9d566b96ac78b66b62a8cd118e8864d8631e4ba255ad7f41",
+      "year": 2022
+    },
+    {
+      "control": false,
+      "file": "2022-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 14228,
+          "rows": 22826,
+          "ticks": 4107
+        },
+        "CLOSE_SELL": {
+          "positive": 13613,
+          "rows": 22101,
+          "ticks": 4122
+        },
+        "OPEN_BUY": {
+          "positive": 1266,
+          "rows": 4737,
+          "ticks": 4737
+        },
+        "OPEN_SELL": {
+          "positive": 1401,
+          "rows": 4737,
+          "ticks": 4737
+        }
+      },
+      "sha256": "784b96213963bd3b72e5453146f438223d3f9ed59cb72a3b51fda67ad58556d5",
+      "year": 2022
+    },
+    {
+      "control": false,
+      "file": "2022-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 20702,
+          "rows": 34231,
+          "ticks": 4401
+        },
+        "CLOSE_SELL": {
+          "positive": 19062,
+          "rows": 31910,
+          "ticks": 4378
+        },
+        "OPEN_BUY": {
+          "positive": 1377,
+          "rows": 4737,
+          "ticks": 4737
+        },
+        "OPEN_SELL": {
+          "positive": 1482,
+          "rows": 4737,
+          "ticks": 4737
+        }
+      },
+      "sha256": "0e64525ec1a142c588ceff9e2da71e12012108e9ccd892b7eeda1321e9afedeb",
+      "year": 2022
+    },
+    {
+      "control": false,
+      "file": "2023-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 10377,
+          "rows": 18202,
+          "ticks": 3934
+        },
+        "CLOSE_SELL": {
+          "positive": 9739,
+          "rows": 16428,
+          "ticks": 3869
+        },
+        "OPEN_BUY": {
+          "positive": 1346,
+          "rows": 4679,
+          "ticks": 4679
+        },
+        "OPEN_SELL": {
+          "positive": 1386,
+          "rows": 4679,
+          "ticks": 4679
+        }
+      },
+      "sha256": "0e567ff95eefc33c12b79766203e75ec56cb226840f6fa10258b1e16f17cf2f1",
+      "year": 2023
+    },
+    {
+      "control": false,
+      "file": "2023-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 14613,
+          "rows": 24471,
+          "ticks": 4186
+        },
+        "CLOSE_SELL": {
+          "positive": 13301,
+          "rows": 21717,
+          "ticks": 4123
+        },
+        "OPEN_BUY": {
+          "positive": 1334,
+          "rows": 4679,
+          "ticks": 4679
+        },
+        "OPEN_SELL": {
+          "positive": 1345,
+          "rows": 4679,
+          "ticks": 4679
+        }
+      },
+      "sha256": "d1c756120bcd214a14b96f5f47258eb251ba4fa86c55956586337581f0f8e178",
+      "year": 2023
+    },
+    {
+      "control": false,
+      "file": "2023-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 19355,
+          "rows": 33571,
+          "ticks": 4387
+        },
+        "CLOSE_SELL": {
+          "positive": 18717,
+          "rows": 31814,
+          "ticks": 4375
+        },
+        "OPEN_BUY": {
+          "positive": 1377,
+          "rows": 4679,
+          "ticks": 4679
+        },
+        "OPEN_SELL": {
+          "positive": 1436,
+          "rows": 4679,
+          "ticks": 4679
+        }
+      },
+      "sha256": "3a9fe2cf305570292840f1deef2b64f3cec4342d1b53b7a1db7743040a95f64e",
+      "year": 2023
+    },
+    {
+      "control": false,
+      "file": "2023-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 27753,
+          "rows": 48644,
+          "ticks": 4524
+        },
+        "CLOSE_SELL": {
+          "positive": 26229,
+          "rows": 47217,
+          "ticks": 4499
+        },
+        "OPEN_BUY": {
+          "positive": 1504,
+          "rows": 4679,
+          "ticks": 4679
+        },
+        "OPEN_SELL": {
+          "positive": 1569,
+          "rows": 4679,
+          "ticks": 4679
+        }
+      },
+      "sha256": "e8d6d8b730a664092f6212519d64f0043b91431e58046fba9a08000f8cdb782d",
+      "year": 2023
+    },
+    {
+      "control": false,
+      "file": "2024-h3.npz",
+      "horizon": 3,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 16686,
+          "rows": 27474,
+          "ticks": 4381
+        },
+        "CLOSE_SELL": {
+          "positive": 15605,
+          "rows": 27017,
+          "ticks": 4374
+        },
+        "OPEN_BUY": {
+          "positive": 1351,
+          "rows": 4889,
+          "ticks": 4889
+        },
+        "OPEN_SELL": {
+          "positive": 1576,
+          "rows": 4889,
+          "ticks": 4889
+        }
+      },
+      "sha256": "150d226ec6a172f4c10c60c839ee9553a33cd00a71818138d5947019141794a7",
+      "year": 2024
+    },
+    {
+      "control": false,
+      "file": "2024-h6.npz",
+      "horizon": 6,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 22104,
+          "rows": 35816,
+          "ticks": 4533
+        },
+        "CLOSE_SELL": {
+          "positive": 22020,
+          "rows": 35857,
+          "ticks": 4550
+        },
+        "OPEN_BUY": {
+          "positive": 1326,
+          "rows": 4889,
+          "ticks": 4889
+        },
+        "OPEN_SELL": {
+          "positive": 1536,
+          "rows": 4889,
+          "ticks": 4889
+        }
+      },
+      "sha256": "3ed73357fd9230048d5b8a6cc090f8c1587f44e8083e6d7acdc45a0f82a7f3b8",
+      "year": 2024
+    },
+    {
+      "control": false,
+      "file": "2024-h12.npz",
+      "horizon": 12,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 30002,
+          "rows": 48848,
+          "ticks": 4666
+        },
+        "CLOSE_SELL": {
+          "positive": 31483,
+          "rows": 54193,
+          "ticks": 4693
+        },
+        "OPEN_BUY": {
+          "positive": 1372,
+          "rows": 4889,
+          "ticks": 4889
+        },
+        "OPEN_SELL": {
+          "positive": 1630,
+          "rows": 4889,
+          "ticks": 4889
+        }
+      },
+      "sha256": "8832518efa339a8d04128cc92880eb882bb568eb1212801fa885618a71490053",
+      "year": 2024
+    },
+    {
+      "control": false,
+      "file": "2024-h24.npz",
+      "horizon": 24,
+      "roles": {
+        "CLOSE_BUY": {
+          "positive": 40072,
+          "rows": 68728,
+          "ticks": 4770
+        },
+        "CLOSE_SELL": {
+          "positive": 44502,
+          "rows": 79462,
+          "ticks": 4767
+        },
+        "OPEN_BUY": {
+          "positive": 1539,
+          "rows": 4889,
+          "ticks": 4889
+        },
+        "OPEN_SELL": {
+          "positive": 1827,
+          "rows": 4889,
+          "ticks": 4889
+        }
+      },
+      "sha256": "8039b6205eff992259b2123b1e27340f9bc482fb25312bdc31b683a9192c851f",
+      "year": 2024
+    }
+  ],
+  "scope": "NON_GOVERNING_PAIRED_TARGETS",
+  "training": false
+}
