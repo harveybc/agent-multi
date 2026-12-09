@@ -1,0 +1,1017 @@
+{
+  "panel": "520b484f9d46732b53d7d44f7cb983b2916b1800400ff466e83942bcc5db5f5c",
+  "recipe": "recipe_e99f0b5b1def6f54",
+  "prefix": {
+    "2016": {
+      "raw": 6214,
+      "valid61": 6190,
+      "eligible": 5909
+    },
+    "2017": {
+      "raw": 6182,
+      "valid61": 6182,
+      "eligible": 6182
+    },
+    "2018": {
+      "raw": 6138,
+      "valid61": 6125,
+      "eligible": 6125
+    },
+    "2019": {
+      "raw": 6120,
+      "valid61": 6107,
+      "eligible": 5824
+    }
+  },
+  "changed_after_perturbation": 8874,
+  "common": {
+    "fit": {
+      "windows": 24026,
+      "slots_sha256": "03ee2f5577ce5770485f408b8302af0d7de186a78273bfe7e3692e2e8fc63b5f",
+      "tensor_sha256": "8400259681fbe78b62c894f693ca7985331600656f0fd317b5e55432a9ad6349",
+      "times_sha256": "181b3d3ca54cb2cd1d6244f37ed9ff0028ba24cda0d8769e7329d3cdfb611943"
+    },
+    "monitor": {
+      "windows": 6162,
+      "slots_sha256": "290530db263af80803eda29bd3b343ece6551648d2cdbe97460b49ced06800ea",
+      "tensor_sha256": "9d8236366573c13e07062ec6542b69efe85b97307f1d6a4cb76c14cc664a6057",
+      "times_sha256": "07db182a141af4b83f723db1d35e7141321e9244c7da485b5e554769d5c9a86a"
+    }
+  },
+  "fit_windows": 48066,
+  "monitor_windows": 6162,
+  "h8_sha256": "a3bd18f10894618e7ecba0bba15d593dedf7755d78f84fad762c8239434f54b2",
+  "scope": "RETROSPECTIVE_FIXED_RISK_NOT_HISTORICAL_2016_POLICY",
+  "risk": {
+    "sha256": "caeb5a455e3ede90d75bc0e847c300c487840a13e2878eee1b7c31ecea487be8",
+    "profile_sha256": "aa2cb1f8f524db4091f8d3cd3b86b7b0f31af6f2ff71bb5a974f49e9d33d9d96",
+    "fit": [
+      "2020-01-01",
+      "2024-01-01"
+    ],
+    "rows": 8,
+    "status": "ENGINEERING_CONTROLS_NOT_OPTIMIZED"
+  },
+  "prefix_distinct_ticks": {
+    "OPEN_BUY": 19068,
+    "OPEN_SELL": 19068,
+    "CLOSE_BUY": 18519,
+    "CLOSE_SELL": 18541
+  },
+  "replay": [
+    {
+      "year": 2016,
+      "horizon": 3,
+      "old_sha256": "ebb5b8cee4afce56b94d96d2c2ea3cce8ef1a22da98797a0f7038f4c571dabbc",
+      "new_sha256": "79a5b229aa9a31b3e4ff75c3b94ba912f8523b4ddf7a22c7455df55bf23881a9",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4916,
+          "new": 4697,
+          "removed": 219,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2693,
+          "unique_decisions": 4697
+        },
+        "OPEN_SELL": {
+          "old": 4916,
+          "new": 4697,
+          "removed": 219,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2602,
+          "unique_decisions": 4697
+        },
+        "CLOSE_BUY": {
+          "old": 20097,
+          "new": 18858,
+          "removed": 1239,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 8650,
+          "unique_decisions": 3952
+        },
+        "CLOSE_SELL": {
+          "old": 20346,
+          "new": 19110,
+          "removed": 1236,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 9820,
+          "unique_decisions": 3980
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "horizon": 6,
+      "old_sha256": "98b77603762eb1f895b98817755d873d545c84c321d1e84166eea330168ae49d",
+      "new_sha256": "8a8ed31af739270deb3304cd58c9037acfab863ee2fb8687287d4bcbbe60173b",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4916,
+          "new": 4697,
+          "removed": 219,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2525,
+          "unique_decisions": 4697
+        },
+        "OPEN_SELL": {
+          "old": 4916,
+          "new": 4697,
+          "removed": 219,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2456,
+          "unique_decisions": 4697
+        },
+        "CLOSE_BUY": {
+          "old": 24788,
+          "new": 23394,
+          "removed": 1394,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 10945,
+          "unique_decisions": 4163
+        },
+        "CLOSE_SELL": {
+          "old": 24572,
+          "new": 23221,
+          "removed": 1351,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 12346,
+          "unique_decisions": 4174
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "horizon": 12,
+      "old_sha256": "ce7646b96b2e848b564fec9b1dc1ec0b5a237809cb0160c26e8df557f71164ca",
+      "new_sha256": "da93f649e962e27030501ca801b526cf628aa81b8aabd12ee8a2d41f22c835b7",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4916,
+          "new": 4697,
+          "removed": 219,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2251,
+          "unique_decisions": 4697
+        },
+        "OPEN_SELL": {
+          "old": 4916,
+          "new": 4697,
+          "removed": 219,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2099,
+          "unique_decisions": 4697
+        },
+        "CLOSE_BUY": {
+          "old": 38985,
+          "new": 36752,
+          "removed": 2233,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 17779,
+          "unique_decisions": 4433
+        },
+        "CLOSE_SELL": {
+          "old": 40106,
+          "new": 37975,
+          "removed": 2131,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 21853,
+          "unique_decisions": 4446
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "horizon": 24,
+      "old_sha256": "02ba38bf139b1418afb3339ee38c9900e44be53767a18b922fb1f875905ef62f",
+      "new_sha256": "42d31a61f24c3c27e902d657eb001c0be8da49ccff18330524724167ccf4cf76",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4916,
+          "new": 4697,
+          "removed": 219,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2260,
+          "unique_decisions": 4697
+        },
+        "OPEN_SELL": {
+          "old": 4916,
+          "new": 4697,
+          "removed": 219,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2037,
+          "unique_decisions": 4697
+        },
+        "CLOSE_BUY": {
+          "old": 50628,
+          "new": 47607,
+          "removed": 3021,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 22458,
+          "unique_decisions": 4513
+        },
+        "CLOSE_SELL": {
+          "old": 52244,
+          "new": 49465,
+          "removed": 2779,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 29730,
+          "unique_decisions": 4513
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "horizon": 3,
+      "old_sha256": "87d52a778044098922d1b920ad214982cf644d4b751e6c891bd34fdfbed06e9c",
+      "new_sha256": "bcf3c72cc1fe2800b888e0ad407886f3e958f16981ffe3e26ed4e9ea28c1df33",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4897,
+          "new": 4897,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2655,
+          "unique_decisions": 4897
+        },
+        "OPEN_SELL": {
+          "old": 4897,
+          "new": 4897,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2664,
+          "unique_decisions": 4897
+        },
+        "CLOSE_BUY": {
+          "old": 23325,
+          "new": 23325,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 11202,
+          "unique_decisions": 4374
+        },
+        "CLOSE_SELL": {
+          "old": 22546,
+          "new": 22546,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 10936,
+          "unique_decisions": 4336
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "horizon": 6,
+      "old_sha256": "4816b65d533d1af5e4183af1f745f5458397ad6fe031ffc6c62057504a860fba",
+      "new_sha256": "d2cbb28f31a61cf322e38304498fddffa070a6031c888ff4055b5ebb341d1006",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4897,
+          "new": 4897,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2454,
+          "unique_decisions": 4897
+        },
+        "OPEN_SELL": {
+          "old": 4897,
+          "new": 4897,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2497,
+          "unique_decisions": 4897
+        },
+        "CLOSE_BUY": {
+          "old": 28887,
+          "new": 28887,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 14374,
+          "unique_decisions": 4516
+        },
+        "CLOSE_SELL": {
+          "old": 28388,
+          "new": 28388,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 14193,
+          "unique_decisions": 4519
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "horizon": 12,
+      "old_sha256": "7a7edc15242cd81fe83f43808eab95ebbbe9125acb912900837469d160583dcb",
+      "new_sha256": "c856e2327c3929200246a1673f6a25d16690b0fb4779ed870b19ff86f233dc14",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4897,
+          "new": 4897,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2166,
+          "unique_decisions": 4897
+        },
+        "OPEN_SELL": {
+          "old": 4897,
+          "new": 4897,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2166,
+          "unique_decisions": 4897
+        },
+        "CLOSE_BUY": {
+          "old": 44324,
+          "new": 44324,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 23334,
+          "unique_decisions": 4722
+        },
+        "CLOSE_SELL": {
+          "old": 47075,
+          "new": 47075,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 24316,
+          "unique_decisions": 4726
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "horizon": 24,
+      "old_sha256": "21ae5e16722ba9553f98aa8b526e19b250778f4d46cf0e5f2779da91b88bf19b",
+      "new_sha256": "bd68ae21463668b6e26770a13a03280a6ea047a9e41aa911e41bba8bc6fb1a2c",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4897,
+          "new": 4897,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2158,
+          "unique_decisions": 4897
+        },
+        "OPEN_SELL": {
+          "old": 4897,
+          "new": 4897,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2149,
+          "unique_decisions": 4897
+        },
+        "CLOSE_BUY": {
+          "old": 56401,
+          "new": 56401,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 29863,
+          "unique_decisions": 4776
+        },
+        "CLOSE_SELL": {
+          "old": 60643,
+          "new": 60643,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 31792,
+          "unique_decisions": 4767
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "horizon": 3,
+      "old_sha256": "68db91c4431f19c0f2e0442c02d7ee2a5976dde0587c74ae61c87f6846cf5525",
+      "new_sha256": "cfb09d7662d6bb8cdd60e2a0f0ab90f726264b704d1d47984d625dedd5ec7f98",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4885,
+          "new": 4885,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2530,
+          "unique_decisions": 4885
+        },
+        "OPEN_SELL": {
+          "old": 4885,
+          "new": 4885,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2878,
+          "unique_decisions": 4885
+        },
+        "CLOSE_BUY": {
+          "old": 19116,
+          "new": 19116,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 9768,
+          "unique_decisions": 4167
+        },
+        "CLOSE_SELL": {
+          "old": 19085,
+          "new": 19085,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 8418,
+          "unique_decisions": 4166
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "horizon": 6,
+      "old_sha256": "34307eec503d8ccc3c8239c429d53286e62d2d4d0b5f2fe0c2f7b1a84cdf7eb6",
+      "new_sha256": "7c73b3dc12fb9d630c5b19aba0de8c31cd7a473c1e825884ff37100fe20ca20b",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4885,
+          "new": 4885,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2307,
+          "unique_decisions": 4885
+        },
+        "OPEN_SELL": {
+          "old": 4885,
+          "new": 4885,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2708,
+          "unique_decisions": 4885
+        },
+        "CLOSE_BUY": {
+          "old": 23324,
+          "new": 23324,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 12309,
+          "unique_decisions": 4398
+        },
+        "CLOSE_SELL": {
+          "old": 23139,
+          "new": 23139,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 10705,
+          "unique_decisions": 4374
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "horizon": 12,
+      "old_sha256": "65cdcf109ceaec4e5604e82189a09e360942849cedfb07fc7fa001691a4f91aa",
+      "new_sha256": "2a99d9f37f5f8f34813c5eaa9e0421d7e873b93bddf4aedb55fe9d85ce42d90c",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4885,
+          "new": 4885,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 1964,
+          "unique_decisions": 4885
+        },
+        "OPEN_SELL": {
+          "old": 4885,
+          "new": 4885,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2358,
+          "unique_decisions": 4885
+        },
+        "CLOSE_BUY": {
+          "old": 35214,
+          "new": 35214,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 19837,
+          "unique_decisions": 4658
+        },
+        "CLOSE_SELL": {
+          "old": 36631,
+          "new": 36631,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 18420,
+          "unique_decisions": 4682
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "horizon": 24,
+      "old_sha256": "f1210fabd551ede8144082f92b5bdc8b790c59d7a22a1161ceec511134f586eb",
+      "new_sha256": "16293df91ceb59891ceb019eda4f4a809b1996a74d6832742b710a72f2d11626",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4885,
+          "new": 4885,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 1902,
+          "unique_decisions": 4885
+        },
+        "OPEN_SELL": {
+          "old": 4885,
+          "new": 4885,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2315,
+          "unique_decisions": 4885
+        },
+        "CLOSE_BUY": {
+          "old": 45569,
+          "new": 45569,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 26506,
+          "unique_decisions": 4729
+        },
+        "CLOSE_SELL": {
+          "old": 46783,
+          "new": 46783,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 23303,
+          "unique_decisions": 4747
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "horizon": 3,
+      "old_sha256": "02ef228b285e9647666bd9c38bb590531b14b84d509d6f676487368d6a22ecce",
+      "new_sha256": "c82f779f244676e90de1913eebee6c074d4e1cf139136e21fb11539567a7666f",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4813,
+          "new": 4589,
+          "removed": 224,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 1923,
+          "unique_decisions": 4589
+        },
+        "OPEN_SELL": {
+          "old": 4813,
+          "new": 4589,
+          "removed": 224,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2498,
+          "unique_decisions": 4589
+        },
+        "CLOSE_BUY": {
+          "old": 38678,
+          "new": 37041,
+          "removed": 1637,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 22466,
+          "unique_decisions": 4318
+        },
+        "CLOSE_SELL": {
+          "old": 38645,
+          "new": 36843,
+          "removed": 1802,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 15635,
+          "unique_decisions": 4325
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "horizon": 6,
+      "old_sha256": "f966bf264d7efe318158fc0980e1114acdd20c8a1337d0de9f3c0cd3d09892da",
+      "new_sha256": "110f35a1ffe03896ca0838ffe189db984c2f5e6958ce84ab5facc10aebfde9e7",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4813,
+          "new": 4589,
+          "removed": 224,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 1804,
+          "unique_decisions": 4589
+        },
+        "OPEN_SELL": {
+          "old": 4813,
+          "new": 4589,
+          "removed": 224,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2357,
+          "unique_decisions": 4589
+        },
+        "CLOSE_BUY": {
+          "old": 45714,
+          "new": 43724,
+          "removed": 1990,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 26825,
+          "unique_decisions": 4394
+        },
+        "CLOSE_SELL": {
+          "old": 48228,
+          "new": 45930,
+          "removed": 2298,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 21166,
+          "unique_decisions": 4388
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "horizon": 12,
+      "old_sha256": "6365fef74314e9fe4dedcec6c70526730cce4eb4017bc838d354c7eddb807e61",
+      "new_sha256": "848d9b75ca14f30eba5da06fd4b024381652d19e62b4f99940daabf99f5ccea6",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4813,
+          "new": 4589,
+          "removed": 224,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 1630,
+          "unique_decisions": 4589
+        },
+        "OPEN_SELL": {
+          "old": 4813,
+          "new": 4589,
+          "removed": 224,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2209,
+          "unique_decisions": 4589
+        },
+        "CLOSE_BUY": {
+          "old": 69219,
+          "new": 65983,
+          "removed": 3236,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 40703,
+          "unique_decisions": 4477
+        },
+        "CLOSE_SELL": {
+          "old": 76838,
+          "new": 73334,
+          "removed": 3504,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 34570,
+          "unique_decisions": 4485
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "horizon": 24,
+      "old_sha256": "948d7d7d9a79dd0768723e0d067837fa9cd8cbb6433a934c735ead984b80bfe3",
+      "new_sha256": "ce22501757952d037f006ca8c5363982124a7327fbcb41e3ad6e39856bcefb85",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4813,
+          "new": 4589,
+          "removed": 224,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 1611,
+          "unique_decisions": 4589
+        },
+        "OPEN_SELL": {
+          "old": 4813,
+          "new": 4589,
+          "removed": 224,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2224,
+          "unique_decisions": 4589
+        },
+        "CLOSE_BUY": {
+          "old": 88256,
+          "new": 84386,
+          "removed": 3870,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 52747,
+          "unique_decisions": 4501
+        },
+        "CLOSE_SELL": {
+          "old": 96681,
+          "new": 92316,
+          "removed": 4365,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 43011,
+          "unique_decisions": 4514
+        }
+      }
+    },
+    {
+      "year": 2023,
+      "horizon": 3,
+      "old_sha256": "fa5217020928bc5efdaa17931cbe59c90e06065612c860728ca64ddd333507a0",
+      "new_sha256": "0a6d4d93d773b526c454e15fd89fb606d66374313b23a13fa66ddbc5bda3dce6",
+      "roles": {
+        "OPEN_BUY": {
+          "old": 4679,
+          "new": 4679,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2520,
+          "unique_decisions": 4679
+        },
+        "OPEN_SELL": {
+          "old": 4679,
+          "new": 4679,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 2514,
+          "unique_decisions": 4679
+        },
+        "CLOSE_BUY": {
+          "old": 22153,
+          "new": 22153,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 10236,
+          "unique_decisions": 4168
+        },
+        "CLOSE_SELL": {
+          "old": 22473,
+          "new": 22473,
+          "removed": 0,
+          "added": 0,
+          "any_value_changed": 0,
+          "target_changed": 0,
+          "sign_changed": 0,
+          "maturity_changed": 0,
+          "positive": 11328,
+          "unique_decisions": 4157
+        }
+      }
+    }
+  ],
+  "training": false,
+  "b0": false
+}

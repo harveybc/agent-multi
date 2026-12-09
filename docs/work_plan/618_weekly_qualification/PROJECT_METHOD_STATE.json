@@ -24,7 +24,8 @@
     "../624_continuation/README.md",
     "../625_epoch_barrier/README.md",
     "../626_boundary_recovery/README.md",
-    "../627_overfit_factorial/README.md"
+    "../627_overfit_factorial/README.md",
+    "../628_h8_admission/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
