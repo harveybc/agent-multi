@@ -1,0 +1,147 @@
+{
+  "epoch": 0,
+  "books": [
+    {
+      "interval": [
+        "2020-01-01",
+        "2024-01-01"
+      ],
+      "bars": 24894,
+      "entries": 2339,
+      "net_usd": -5782.259869999963,
+      "dd_pct": 61.05470663258765,
+      "equity_sha256": "1f01a0415d0870aecaf1caadc31845563109f285779ce9e6581f086ff67e85ab",
+      "actions_sha256": "e5bab108ee3f05519b03ad47991999ad2dae22d901652d5aa3216133ed7145ff"
+    },
+    {
+      "interval": [
+        "2024-01-01",
+        "2024-12-30"
+      ],
+      "bars": 6174,
+      "entries": 385,
+      "net_usd": -623.2036950000002,
+      "dd_pct": 12.566395322476275,
+      "equity_sha256": "be1e8b8cc85e8bd1c598fed5832b83a549accd22a8eecaa4b17bdf767595d093",
+      "actions_sha256": "cc109f8e0bf8d781183dafe97f4d6d92d8c73abd4251dbde786d20f77fdf7069"
+    }
+  ],
+  "workers": {
+    "OPEN_BUY": {
+      "mode": "reference",
+      "role": "OPEN_BUY",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "fixture": false,
+      "rows": 76196,
+      "epoch_batches": 149,
+      "executed_batches": 0,
+      "cut": 144,
+      "score_hash": "4ae957c06b4ac754e7d6d779bdd948b6494c084ed7707bf666a5497433a482a0",
+      "elapsed_seconds": 2.255437231011456,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 0,
+      "technical_epoch": 0,
+      "lr": 0.0003,
+      "order_hash": "998212ababe13438ef3fe1971b892daf2ebe3f8ad73489d0eb3d23ae853a8421",
+      "weights_from_epoch": -1,
+      "last_batch": 420,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 1.198531747009838,
+        "init_and_stage": 0.14782018499681726,
+        "fit_including_anchor": 0.0006001679867040366,
+        "inference_and_copy": 0.8752414770133328,
+        "save_verify": 0.03324365400476381
+      },
+      "snapshot_sha256": "33921df7bb74088a12ed791bb7d2543c205502992c5f4def6ab73c5d0be90090"
+    },
+    "OPEN_SELL": {
+      "mode": "reference",
+      "role": "OPEN_SELL",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "fixture": false,
+      "rows": 76196,
+      "epoch_batches": 149,
+      "executed_batches": 0,
+      "cut": 144,
+      "score_hash": "f976e69dae6eb617bcf51eb1771b7f093ff505b866aba4b17a895d064da1c921",
+      "elapsed_seconds": 2.1417238239955623,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 0,
+      "technical_epoch": 0,
+      "lr": 0.0003,
+      "order_hash": "d3ea7a31f069db591ee7fd5d4982a2f8f86304dfd1090d3f4be376eaeca343c6",
+      "weights_from_epoch": -1,
+      "last_batch": 420,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 1.0849440860038158,
+        "init_and_stage": 0.14686941498075612,
+        "fit_including_anchor": 0.0005616359994746745,
+        "inference_and_copy": 0.8790583370137028,
+        "save_verify": 0.030290349997812882
+      },
+      "snapshot_sha256": "254b2a46c34aa9e747c8914c17ef853010fac9125a23d9f6ae24069804a5372e"
+    },
+    "CLOSE_BUY": {
+      "mode": "reference",
+      "role": "CLOSE_BUY",
+      "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "fixture": false,
+      "rows": 569834,
+      "epoch_batches": 1113,
+      "executed_batches": 0,
+      "cut": 1108,
+      "score_hash": "bc96d7b3eaab7cc17f25951d43f702ec7bbdd87ef6882f65b38f8a73f13a337a",
+      "elapsed_seconds": 4.233992708002916,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 0,
+      "technical_epoch": 0,
+      "lr": 0.0003,
+      "order_hash": "7c301c6e3909279d9dbe688d34d232439239ef7ea070df827374cb0a23f73e2b",
+      "weights_from_epoch": -1,
+      "last_batch": 490,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 3.3347790380066726,
+        "init_and_stage": 0.11280264999368228,
+        "fit_including_anchor": 0.004026356997201219,
+        "inference_and_copy": 0.6652571159938816,
+        "save_verify": 0.11712754701147787
+      },
+      "snapshot_sha256": "8fe7589e8bbcc9eb0df0ba4acc61c0241879f3b8e5ff8e3d746bbcf8cc34c4f5"
+    },
+    "CLOSE_SELL": {
+      "mode": "reference",
+      "role": "CLOSE_SELL",
+      "device": "NVIDIA GeForce RTX 5090",
+      "fixture": false,
+      "rows": 583453,
+      "epoch_batches": 1140,
+      "executed_batches": 0,
+      "cut": 1135,
+      "score_hash": "e7aceb87227428d3a6c1934f723645b05162f555a4d8c8f865febc8bb3f8b342",
+      "elapsed_seconds": 4.3978818859905005,
+      "torch": "2.13.0+cu130",
+      "real_cuda": true,
+      "unique_rows_visited": 0,
+      "technical_epoch": 0,
+      "lr": 0.0003,
+      "order_hash": "36c04a5fa9f722fe38ecb671eb2a3184267312ac0a7fd23c874072db39a2e617",
+      "weights_from_epoch": -1,
+      "last_batch": 285,
+      "inference_rows": 30188,
+      "timings_s": {
+        "load_verify": 3.452647694008192,
+        "init_and_stage": 0.2315178839780856,
+        "fit_including_anchor": 0.004473884997423738,
+        "inference_and_copy": 0.5892051020055078,
+        "save_verify": 0.12003732100129128
+      },
+      "snapshot_sha256": "b3ce5fa3793ae31534f8cb5c67ea7136ca3e8b8631f412496627efd4cc71fddb"
+    }
+  }
+}

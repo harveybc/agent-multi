@@ -8,7 +8,7 @@ import numpy as np
 from tools.role622_restart import BUNDLE, ROLES, arrays, digest, read
 
 
-def run(mode, src, out, start=0):
+def run(mode, src, out, start=0, initial_eval=False):
     if mode == "audit":
         result = {}
         for role in ROLES:
@@ -34,8 +34,9 @@ def run(mode, src, out, start=0):
                 r["inference_rows"] == audit[role]["inference_rows"] == len(base.TS) and
                 r["rows"] == n and r["epoch_batches"] == (n+511)//512 and
                 r["last_batch"] == (n-1)%512+1 and
-                r["executed_batches"] == (r["epoch_batches"] if mode=="reference" else 5) and
-                r["unique_rows_visited"] == (n if mode=="reference" else 4*512+r["last_batch"])):
+                (not initial_eval or (mode=="reference" and r["technical_epoch"]==0)) and
+                r["executed_batches"] == (0 if initial_eval else r["epoch_batches"] if mode=="reference" else 5) and
+                r["unique_rows_visited"] == (0 if initial_eval else n if mode=="reference" else 4*512+r["last_batch"])):
             raise ValueError("coverage/dispatch failure: "+role)
         with np.load(out/role/(mode+".npz")) as z:
             s = z["scores"]

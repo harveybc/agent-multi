@@ -1,0 +1,10 @@
+{
+  "qualification": false,
+  "reason": "planned_three_epoch_integration_witness",
+  "curve_review": {
+    "scope": "NON_GOVERNING",
+    "stop_reason": "interrupted",
+    "shape": "not_evaluable",
+    "reason": "incomplete_or_unknown_stop"
+  }
+}

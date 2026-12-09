@@ -1,0 +1,276 @@
+{
+  "scanned_files": {
+    ".json": 144,
+    ".parquet": 269,
+    ".csv": 18,
+    ".duckdb": 7
+  },
+  "field_names": {
+    "admitted-core-eurusd-v2/ADMISSION.json": [
+      "consolidated_receipt_sha256"
+    ],
+    "admitted-core-eurusd-v2/BINDING.json": [
+      "consolidated_receipt_sha256"
+    ],
+    "admitted-core-eurusd-v2/STATUS.json": [
+      "consolidated_receipt_sha256"
+    ],
+    "admitted-core-eurusd-v2/eurusd.parquet": [
+      "available_at"
+    ],
+    "admitted-core-eurusd-v3/ADMISSION.json": [
+      "consolidated_receipt_sha256"
+    ],
+    "admitted-core-eurusd-v3/BINDING.json": [
+      "consolidated_receipt_sha256"
+    ],
+    "admitted-core-eurusd-v3/STATUS.json": [
+      "consolidated_receipt_sha256"
+    ],
+    "admitted-core-eurusd-v3/eurusd.parquet": [
+      "available_at"
+    ],
+    "admitted-core-fx-v1/BINDING.json": [
+      "consolidated_receipt_sha256"
+    ],
+    "admitted-core-fx-v1/STATUS.json": [
+      "consolidated_receipt_sha256"
+    ],
+    "admitted-core-fx-v1/eurusd.parquet": [
+      "available_at"
+    ],
+    "fx-consolidated-v1/BINDING.json": [
+      "boundary_receipt_sha256",
+      "normalized_receipt_sha256"
+    ],
+    "fx-consolidated-v1/STATUS.json": [
+      "boundary_receipt_sha256",
+      "normalized_receipt_sha256"
+    ],
+    "fx-consolidated-v1/eurusd.parquet": [
+      "available_at"
+    ],
+    "fx-consolidated-v1/gbpusd.parquet": [
+      "available_at"
+    ],
+    "fx-consolidated-v2/BINDING.json": [
+      "boundary_receipt_sha256",
+      "normalized_receipt_sha256"
+    ],
+    "fx-consolidated-v2/STATUS.json": [
+      "boundary_receipt_sha256",
+      "normalized_receipt_sha256"
+    ],
+    "fx-consolidated-v2/eurusd.parquet": [
+      "available_at"
+    ],
+    "fx-consolidated-v2/gbpusd.parquet": [
+      "available_at"
+    ],
+    "fxcm-2023/eurusd/2023-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-2023/eurusd/2023-1min.parquet": [
+      "available_at"
+    ],
+    "fxcm-2023/eurusd/2023-5min.parquet": [
+      "available_at"
+    ],
+    "fxcm-2023/gbpusd/2023-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-2023/gbpusd/2023-1min.parquet": [
+      "available_at"
+    ],
+    "fxcm-2023/gbpusd/2023-5min.parquet": [
+      "available_at"
+    ],
+    "fxcm-boundary-2020-v1/eurusd-2020-boundary-candidate.parquet": [
+      "available_at"
+    ],
+    "fxcm-boundary-2020-v1/gbpusd-2020-boundary-candidate.parquet": [
+      "available_at"
+    ],
+    "fxcm-boundary-2020-v2/eurusd-2020-boundary-candidate.parquet": [
+      "available_at"
+    ],
+    "fxcm-boundary-2020-v2/gbpusd-2020-boundary-candidate.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly/2023/eurusd/2023-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly/2023/gbpusd/2023-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2020/eurusd/2020-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2020/gbpusd/2020-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2021/eurusd/2021-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2021/gbpusd/2021-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2022/eurusd/2022-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2022/gbpusd/2022-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2023/eurusd/2023-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2023/gbpusd/2023-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2024/eurusd/2024-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2024/gbpusd/2024-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2025/eurusd/2025-1h.parquet": [
+      "available_at"
+    ],
+    "fxcm-native-hourly-bid/2025/gbpusd/2025-1h.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v1/eurusd-2023.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v1/eurusd-2024.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v1/eurusd-2025.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v1/gbpusd-2023.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v1/gbpusd-2024.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v1/gbpusd-2025.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v2/eurusd-2023.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v2/eurusd-2024.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v2/eurusd-2025.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v2/gbpusd-2023.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v2/gbpusd-2024.parquet": [
+      "available_at"
+    ],
+    "histdata-clock-corrected-v2/gbpusd-2025.parquet": [
+      "available_at"
+    ],
+    "histdata-ticks-2023-07/hourly_US_Eastern.parquet": [
+      "available_at_utc",
+      "publication_available_at_utc"
+    ],
+    "histdata-ticks-2023-07/hourly_fixedEST.parquet": [
+      "available_at_utc",
+      "publication_available_at_utc"
+    ],
+    "histdata-ticks-2023-07/hourly_native_plus5_London.parquet": [
+      "available_at_utc",
+      "publication_available_at_utc"
+    ],
+    "independent-hf-crosses/STATUS.json": [
+      "downloads"
+    ],
+    "independent-hf-h1/dataset_api.json": [
+      "downloads"
+    ],
+    "independent-hf-h1/report.json": [
+      "downloads",
+      "m30_download_gate"
+    ],
+    "provider-probes/fxmacro-daily-gbpusd.json": [
+      "alias_of",
+      "assumed_release_time_count",
+      "bounded_release_time_count",
+      "has_assumed_release_times",
+      "publisher",
+      "retrieval_complete",
+      "unbounded_release_time_count",
+      "unverified_vintage_count"
+    ],
+    "raw-rl-eurusd-v3/RECEIPT.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ],
+    "raw-rl-eurusd-v3/train.manifest.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ],
+    "raw-rl-eurusd-v3/validation.manifest.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ],
+    "raw-rl-eurusd-v3-cost-assumption-v1/RECEIPT.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ],
+    "raw-rl-eurusd-v3-cost-assumption-v1/train.manifest.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ],
+    "raw-rl-eurusd-v3-cost-assumption-v1/validation.manifest.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ],
+    "raw-rl-eurusd-v4/RECEIPT.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ],
+    "raw-rl-eurusd-v4/train.manifest.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ],
+    "raw-rl-eurusd-v4/validation.manifest.json": [
+      "consolidated_receipt_sha256",
+      "warmup_excluded_available_at"
+    ]
+  },
+  "fxcm_h1_2020_2024": {
+    "eurusd": {
+      "year_files": 5,
+      "rows": 30729,
+      "available_at_exactly_bar_close": 30729
+    },
+    "gbpusd": {
+      "year_files": 5,
+      "rows": 30684,
+      "available_at_exactly_bar_close": 30684
+    },
+    "audusd": {
+      "year_files": 0,
+      "rows": 0,
+      "available_at_exactly_bar_close": 0
+    },
+    "usdchf": {
+      "year_files": 0,
+      "rows": 0,
+      "available_at_exactly_bar_close": 0
+    },
+    "usdjpy": {
+      "year_files": 0,
+      "rows": 0,
+      "available_at_exactly_bar_close": 0
+    }
+  },
+  "scope": "archive metadata names only; not payloads of compressed source packages",
+  "original_receipt_proven": false
+}

@@ -1,0 +1,16 @@
+{
+  "run": "role625.AG9xsp",
+  "next": 4,
+  "previous_book_digest": "0e1b06d134d455fb48b075332ab5632386cb50181438ac51bd3c4f69e9acecf8",
+  "event": "continue",
+  "champion": 2,
+  "lr": 0.0003,
+  "lr_wait": 0,
+  "es_wait": 0,
+  "parents": {
+    "OPEN_BUY": "2a8ffe6a7e847d15e558f4bf968c0df359b0670fae47cf6b59a24be16bf4555d",
+    "OPEN_SELL": "fa520f1411917eadf8ac7420d771b342683fa777ceffeab23fc6e6e3f2eb1ded",
+    "CLOSE_BUY": "667a108034480657af6ec2d8c5dd2656af2d29ae34cf88b4ec223faf87cf1a0c",
+    "CLOSE_SELL": "be3ff6b542abf37c5c14174f72085ddec163212ba2be63563dcd23f1b659fafb"
+  }
+}

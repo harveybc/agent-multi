@@ -106,12 +106,15 @@ def run(args):
     net=nn.ModuleList([enc,head]).to(device).train()
     opt=torch.optim.AdamW(net.parameters(),lr=.0003,weight_decay=.001)
     epoch=getattr(args,"technical_epoch",1)
-    if epoch!=1:
-        if not real_cuda or args.mode!="reference" or epoch not in (2,3):
+    zero=getattr(args,"initial_eval",False)
+    if zero and not (real_cuda and epoch==0 and args.mode=="reference"):
+        raise ValueError("invalid initialization witness")
+    if not zero and (epoch!=1 or getattr(args,"timeline",None) is not None):
+        if not real_cuda or args.mode!="reference" or epoch not in (1,2,3):
             raise ValueError("invalid continuation witness")
         def prior(folder,want):
             st=torch.load(folder/"reference.pt",weights_only=True,map_location="cpu")["state"]
-            if (st.get("epoch",1),st["role"],st["batch"],st["cursor"])!=(want,args.role,512,(len(v)+511)//512):
+            if (st.get("epoch",1),st["role"],st["batch"],st["cursor"])!=(want,args.role,512,(len(v)+511)//512 if want else 0):
                 raise ValueError("wrong parent state")
             return st
         timeline=prior(args.timeline,epoch-1)
@@ -151,7 +154,7 @@ def run(args):
         start=st["cursor"]
     hashes=[]
     visits=np.zeros(len(v),np.uint8) if real_cuda else None
-    for n in range(start,steps):
+    for n in range(start,0 if zero else steps):
         if args.mode=="reference" and n==cut:
             temp=file.with_suffix(".tmp")
             torch.save(snapshot(n),temp)
@@ -168,7 +171,7 @@ def run(args):
         opt.step()
     if real_cuda:
         torch.cuda.synchronize()
-        if not np.all(visits==1) and args.mode=="reference": raise ValueError("incomplete coverage")
+        if not np.all(visits==(0 if zero else 1)) and args.mode=="reference": raise ValueError("incomplete coverage")
     fitted=time.monotonic()
     net.eval()
     with torch.inference_mode():
@@ -176,7 +179,8 @@ def run(args):
     if not np.isfinite(values).all(): raise ValueError("nonfinite scores")
     inferred=time.monotonic()
     final=args.out/"reference.pt"
-    state=snapshot(steps)
+    state=snapshot(0 if zero else steps)
+    if zero and state["adam"]["state"]: raise ValueError("initial weights already updated")
     if args.mode=="reference":
         torch.save(dict(state=state,batches=hashes,pid=os.getpid()),final)
     else:
@@ -193,7 +197,7 @@ def run(args):
             np.testing.assert_array_equal(z["means"],means)
     np.savez_compressed(args.out/(args.mode+".npz"),scores=values,means=means)
     data=dict(mode=args.mode,role=args.role,device=torch.cuda.get_device_name() if device=="cuda" else "CPU",
-              fixture=args.fixture,rows=len(v),epoch_batches=steps,executed_batches=steps-start,
+              fixture=args.fixture,rows=len(v),epoch_batches=steps,executed_batches=0 if zero else steps-start,
               cut=cut,score_hash=digest(values),elapsed_seconds=time.monotonic()-begin,
               torch=str(torch.__version__),host=platform.node(),pid=os.getpid())
     if real_cuda:
