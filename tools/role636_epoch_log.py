@@ -14,6 +14,7 @@ from tools.role631_books import ROLES, ROOT, PARENT, BUNDLE, HISTORY, assemble, 
 from tools.role634_barrier import CheckpointRef, Plateau
 from tools.role635_folds import key, publish, PINS
 from tools.role620_h4_manifest import MON, FIT, file_sha
+from tools.role637_selector import observe
 
 
 def bind(r,y,e,role,ref,arc):
@@ -99,15 +100,15 @@ def main(dest,base):
     with ProcessPoolExecutor(max_workers=4,mp_context=get_context("fork")) as pool:
         for y,e,row in pool.map(account_pair,[(y,e) for y in runs for e in (0,1)]):runs[y][e]=row
     for y,records in runs.items():
-        d=dest/f"h{y}";d.mkdir(exist_ok=True);curve=[];parent=None;gate=Plateau()
+        d=dest/f"h{y}";d.mkdir(exist_ok=True);curve=[];parent=None;gate=Plateau();history={}
+        mods,opts=([CheckpointRef(records[0]["roles"][r]) for r in ROLES] for _ in range(2))
         for e,row in sorted(records.items()):
             ss=row["splits"];m=ss["monitor"];q=row["roles"]
-            mods,opts=([CheckpointRef(q[r]) for r in ROLES] for _ in range(2))
-            for ref in mods+opts:ref.epoch=e
-            event=gate.observe(mods,opts,e,m["annual_pp"],m["entries_week"]) if e else "initial_control_not_offered"
-            if e and event!="champion":raise ValueError("does not reproduce E1 selection")
-            row.update(previous=parent,selector=dict(event=event,champion=gate.anchor_epoch,wait_lr=gate.waits,
-                wait_es=gate.es_waits,lr=opts[0].param_groups[0]["lr"],restored=False),
+            for r,model,opt in zip(ROLES,mods,opts):
+                for ref in (model,opt):ref.epoch=e;ref.checkpoint=q[r]["checkpoint"]
+            decision=observe(gate,mods,opts,e,m["annual_pp"],m["entries_week"],row["quartet"],history)
+            if e==1 and decision["event"]!="champion":raise ValueError("does not reproduce E1 selection")
+            row.update(previous=parent,selector=decision,
                 effective_config=key(effective),pins=PINS)
             publish(d/f"epoch-{e}.json",row);parent=key(row)
             curve.append(dict(epoch=e,train_pp=ss["fit"]["annual_pp"],monitor_pp=m["annual_pp"],

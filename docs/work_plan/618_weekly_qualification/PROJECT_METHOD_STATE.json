@@ -33,7 +33,8 @@
     "../633_strict_contract/README.md",
     "../634_strict_account_selector/README.md",
     "../635_two_fold_parity/README.md",
-    "../636_epoch_evidence/README.md"
+    "../636_epoch_evidence/README.md",
+    "../637_restore_availability/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
@@ -54,6 +55,10 @@
     "Promotion, DEAP or new floating selection"
   ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "event": "637: D5 restored/evaluated quartet provenance verified against 626 E0-E41 and strict H4/H8 E1 Adam/weight perturbations. D1 column-level distinction: closed-bar retrospective only, not historical arrival. Two DST event-clock defects; isolated corrected panel and FIT scaler. Qualify corrected contract, reject old checkpoint bindings and retest full E0/E1 before B0."
+    },
     {
       "date": "2026-12-10",
       "event": "636: D5 E0/E1 strict historical evidence, two identical evaluations on H4/H8. Full-split role metrics and weekly Sharpe, scheduler state, hashes, plots and explicit fixture stop. No convergence claim, B0 or weekly dispatch. Next D1 availability decision and multi-epoch D5 restoration/stop integration."

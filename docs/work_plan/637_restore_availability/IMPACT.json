@@ -1,0 +1,33 @@
+{
+  "columns": [
+    "ev.london_fix.hours_to",
+    "ev.ny_cut.hours_to"
+  ],
+  "new_scaler": "0c00a70053592e99602b91a4430f91cd8d89a684ca8603a8f3f0e2558bb4b9f0",
+  "original_scaler": "3c73c082898b8adaf625ea8d0de53ba5b93070a14975c9783d565b25a1278dd9",
+  "other_columns_exact": 59,
+  "panel_sha256": "e58d1907c262b841c1583fe1512af2ae8ea0f4088f9f81e36452a20e105858ce",
+  "recipe": "f92e5c5659a95fd3c6699b4f0f7c6416be20991196aeffb2be47878ee28e6e6c",
+  "scope": "isolated corrected research candidate; not admitted or trained",
+  "source_panel": "520b484f9d46732b53d7d44f7cb983b2916b1800400ff466e83942bcc5db5f5c",
+  "stats": {
+    "common": {
+      "candidate_sha256": "26992aedaac43ac0067d7342682a458f7d35ed517d8f5867f4c5be5c8777b7aa",
+      "raw_clock_affected": 337,
+      "scaled_tensor_changed": 22004,
+      "windows": 22004
+    },
+    "monitor": {
+      "candidate_sha256": "747b7f1f5dba18efdf4a147691b86c10f9aee27a13135cae1dd3e774f3b74e2b",
+      "raw_clock_affected": 99,
+      "scaled_tensor_changed": 5881,
+      "windows": 5881
+    },
+    "prefix": {
+      "candidate_sha256": "698de9eb67b07bec7bdfb0b0ceeb4ef591d6baf52d8337a098f24cb7e28c8734",
+      "raw_clock_affected": 396,
+      "scaled_tensor_changed": 24039,
+      "windows": 24039
+    }
+  }
+}

@@ -1,0 +1,764 @@
+{
+  "chain": [
+    {
+      "epoch": 0,
+      "previous": null,
+      "record": "7bc0479ee5cadff06b8feb0111bc9c77b5e4c8de22862088c78583ce1700a451",
+      "selector": {
+        "champion": null,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "7630633344071656cd670c325b44d02b765e9d6b1496fcdc9fc8d9cba1ce63fc",
+        "event": "initial_control_not_offered",
+        "lr": 0.0003,
+        "next_weights_epoch": 0,
+        "next_weights_quartet": "7630633344071656cd670c325b44d02b765e9d6b1496fcdc9fc8d9cba1ce63fc",
+        "restored": false,
+        "timeline_epoch": 0,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 1,
+      "previous": "7ae9b173dea0d2abb7c3286b5949c46db64c367e029beb87523222df1bf122c6",
+      "record": "6067111c7dd031b2e50e03b55e43fbc04f2fa8d0fbbb4f589bc87df5ae0ac375",
+      "selector": {
+        "champion": null,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "b732edb2bc0c2ab3596a4349b40539fd8bea2fa287e8ab1b47b336db24ae69b4",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 1,
+        "next_weights_quartet": "b732edb2bc0c2ab3596a4349b40539fd8bea2fa287e8ab1b47b336db24ae69b4",
+        "restored": false,
+        "timeline_epoch": 1,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "previous": "769cb08886aeae7104975a0c997151766dda72d8af31e33edebe00c5393b639d",
+      "record": "d12c5406a1d44b607aa518e67886ce5ffd690bbdf78e56a10f889fda6654987d",
+      "selector": {
+        "champion": 2,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "f028138a153dfa10c2169ea318892176b9886d60a45b29c0058507771dfc4a72",
+        "event": "champion",
+        "lr": 0.0003,
+        "next_weights_epoch": 2,
+        "next_weights_quartet": "f028138a153dfa10c2169ea318892176b9886d60a45b29c0058507771dfc4a72",
+        "restored": false,
+        "timeline_epoch": 2,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 3,
+      "previous": "dbe97f43537aea3b542998b46249f545c4d62085727fd4192a42b9a8e19de4cf",
+      "record": "2a82490592a9c4b9c8bc9d74d5e453e7d6ab0e1abf0736e0ee1a2144ad9eeeaa",
+      "selector": {
+        "champion": 2,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "8947d090a117a9a085cd4f01268b0658d0cf5b7ff04529b69bb669e3931d599e",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 3,
+        "next_weights_quartet": "8947d090a117a9a085cd4f01268b0658d0cf5b7ff04529b69bb669e3931d599e",
+        "restored": false,
+        "timeline_epoch": 3,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 4,
+      "previous": "334a64aead28bee8dacbfe332e42561f0fb593bc555335919e5c4a109c2836d0",
+      "record": "eaa416b916579512d161da864fd4d261da8ce859d911b5bac9c8cbe111959531",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "b1682f8c07cfe1651862ceb53a58a4c5f09d6b5da876024c21ac7bf386b19e13",
+        "event": "champion",
+        "lr": 0.0003,
+        "next_weights_epoch": 4,
+        "next_weights_quartet": "b1682f8c07cfe1651862ceb53a58a4c5f09d6b5da876024c21ac7bf386b19e13",
+        "restored": false,
+        "timeline_epoch": 4,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 5,
+      "previous": "666cce5bf7650804ad98aa06b3b2d1ff6e2feefd5bb1b5a60e9d0c6359af5996",
+      "record": "4577c672836657ddd391eef50ce717de06c419e5c0bc820c661fb6c3c71565a8",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "9bfb339f10a36707348cb3815f7c6bee5e3a9930737b20f8f0184a14d977f6c0",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 5,
+        "next_weights_quartet": "9bfb339f10a36707348cb3815f7c6bee5e3a9930737b20f8f0184a14d977f6c0",
+        "restored": false,
+        "timeline_epoch": 5,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 6,
+      "previous": "654bea2e458299042a893901626e8d41efddf8fa71c46121980beab5372ec1d7",
+      "record": "23cae3695bb1c060d683c031291301d7db034420efa7ce20cfcb264bb83d1f81",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "9fd2bd445d73f9fcafcdf53ea3302bed15cc8c3c5766a19f0f21e44d53f3ed47",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 6,
+        "next_weights_quartet": "9fd2bd445d73f9fcafcdf53ea3302bed15cc8c3c5766a19f0f21e44d53f3ed47",
+        "restored": false,
+        "timeline_epoch": 6,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 7,
+      "previous": "1c3da3df3b0b1580068a9ebab005eab88bb01ecd5d0e2b90930b9622abb8b812",
+      "record": "33e062692b657808b9e5cd04fae0806c29248184f86b10e01de62e3d22d450a8",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "b90699bda5a4cf648b085d5d958f0f8a3c195c25405702ead9cd37b41cc1047c",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 7,
+        "next_weights_quartet": "b90699bda5a4cf648b085d5d958f0f8a3c195c25405702ead9cd37b41cc1047c",
+        "restored": false,
+        "timeline_epoch": 7,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 8,
+      "previous": "0ef6228946765234f23f925a9d442204eba6362da5c2dd6b7bf78194bb19d305",
+      "record": "62e5fc4032ae5c7325b38aa209a6b6b1267d281c89d526a1e41355ca25fb336a",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "c8914df7cbd6e4452ca2247200ddcd62d885da101ca4583edc867d0bf0b15ecd",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 8,
+        "next_weights_quartet": "c8914df7cbd6e4452ca2247200ddcd62d885da101ca4583edc867d0bf0b15ecd",
+        "restored": false,
+        "timeline_epoch": 8,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 9,
+      "previous": "24fc0707d483fbf736da6562ea2c90dd9bbd1543fd80a15f92ec37c5ef6b8f10",
+      "record": "d35d3241071ff55c15319ea1ddef8463bb282da4c5e7c6809657cc3ccd629842",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "3235d88bd7134bae036ae385eba4207498651297f45de1309af9836391818a37",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 9,
+        "next_weights_quartet": "3235d88bd7134bae036ae385eba4207498651297f45de1309af9836391818a37",
+        "restored": false,
+        "timeline_epoch": 9,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 10,
+      "previous": "190c55ac686a471d207a685582adcd504aae55c449c573d9eb5f6faa517a5096",
+      "record": "44efa54a6c808518d4d82b7367eefc1171e096faca7ec7b5516e8cf575478b0f",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "c0af8e5b59b964104f9e1f45beab6540053df0cb73832cec6f691a521b01ab6b",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 10,
+        "next_weights_quartet": "c0af8e5b59b964104f9e1f45beab6540053df0cb73832cec6f691a521b01ab6b",
+        "restored": false,
+        "timeline_epoch": 10,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 11,
+      "previous": "12abcc5971a4f96a676da8af6980e756338245f214cec3dde8f5401aeb83822a",
+      "record": "ab41facc07bf4b42e20d11c3ca1c037c8328651d93fdd8076b80cdc672665638",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "093e74539cc418356307f99f053c0e57feae6505b6c025b79ce001d988e1ce73",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 11,
+        "next_weights_quartet": "093e74539cc418356307f99f053c0e57feae6505b6c025b79ce001d988e1ce73",
+        "restored": false,
+        "timeline_epoch": 11,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 12,
+      "previous": "004bd8ea761c675e1e56cecd25968e83700a8bb81f7d8452ad1a0eeb6cfdbf65",
+      "record": "6c6071d36de3013a720182d97997d5ae1f0a79a7e08fc0d6c07773f1dd890932",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "5c9c210ac92faaf2b3e3772dde831b1110f376c8c551f3d8233c1977fdaaf6fd",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 12,
+        "next_weights_quartet": "5c9c210ac92faaf2b3e3772dde831b1110f376c8c551f3d8233c1977fdaaf6fd",
+        "restored": false,
+        "timeline_epoch": 12,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 13,
+      "previous": "0f0bccc5622bd2bdab5a4ab325373c720cb8a6ffcf241da4e52be1a11671a415",
+      "record": "ff75ac8f3f8b31ec31c2602cc333f03d7dd3031fbec799006f80dff3a921d86b",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "3ec15821094d76170d51fa07c136f69b1efe41fa9c2e2b0142f86cb631fe5c02",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 13,
+        "next_weights_quartet": "3ec15821094d76170d51fa07c136f69b1efe41fa9c2e2b0142f86cb631fe5c02",
+        "restored": false,
+        "timeline_epoch": 13,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 14,
+      "previous": "d4f6f2ae52e77fbfbe0cc6d5e2c50a7483e0f544d977981f3e4d32d4a76a6df6",
+      "record": "2e08743ec3009f9ae56a4eea9f5240c09418af4d4a3e5c32e2e826fc63af7337",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "0872862579b6be2d735c762310d6f55cd13d9ae1e3a53c7d0ca70fcb16ddb585",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 14,
+        "next_weights_quartet": "0872862579b6be2d735c762310d6f55cd13d9ae1e3a53c7d0ca70fcb16ddb585",
+        "restored": false,
+        "timeline_epoch": 14,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 15,
+      "previous": "7a0bbdeb7740f84e5a7ba42ec3abfbf8704e58a9e22923ef53171cbc65fa7618",
+      "record": "aad497073d9bc1566fc2207ffbc30fb8b57c330fd4aab1dbb49fb404bdb4700e",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "aed5eb18193a7affbf81a8a2f044cf3559baf8df3908d9a42de213c382df7ea3",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 15,
+        "next_weights_quartet": "aed5eb18193a7affbf81a8a2f044cf3559baf8df3908d9a42de213c382df7ea3",
+        "restored": false,
+        "timeline_epoch": 15,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 16,
+      "previous": "adc4ded1919f185753f70eb00e629aab99e12e54098828bfb77d3031e0828681",
+      "record": "8c4827debb184ddc67b6f8fdc27e17a9aab786402d65cae138d9a260d6925515",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "241076e855037c0ead136d51ba81207e000c2be9ce5b48bc57529a9a7972cb4e",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 16,
+        "next_weights_quartet": "241076e855037c0ead136d51ba81207e000c2be9ce5b48bc57529a9a7972cb4e",
+        "restored": false,
+        "timeline_epoch": 16,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 17,
+      "previous": "6aff1ba349b055ec0549a42ad5896ca5af369197bdf8cc06eeccd948cee2fa6d",
+      "record": "b5861dbd1d796e8ff8a4dc6298fe64094fe7d38cfb0b8b7016a7f8ad5542bb42",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "eea02979343538bfa98fc98689c880b1212aae450970ce1c9fe473203c73cde1",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 17,
+        "next_weights_quartet": "eea02979343538bfa98fc98689c880b1212aae450970ce1c9fe473203c73cde1",
+        "restored": false,
+        "timeline_epoch": 17,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 18,
+      "previous": "3a46b8efbc045efe67101dd04b6e22b71ddeb9f93d93023d5339fc29b21648b1",
+      "record": "bf6a9b33b06b0e3ebd9c78d3c1912ce9e3b5fd0f2d10755b2ae5167f8a52e1ea",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "3c4dc973eabbb8e366b35c7d6f019853e7b51af18439d427a7a9fed9f09734ed",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 18,
+        "next_weights_quartet": "3c4dc973eabbb8e366b35c7d6f019853e7b51af18439d427a7a9fed9f09734ed",
+        "restored": false,
+        "timeline_epoch": 18,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 19,
+      "previous": "3192661940385b58840b40814ca56ee9f26af227e936a0459331378578a47845",
+      "record": "b339cd2f21f731ef50b1ba43ce73134d75851de98fc1e034e2be05920cc06448",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "29e97d1f4332c3ceb5b56580ee01c0fd16f4450cde0256b0b52220693dff5e80",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 19,
+        "next_weights_quartet": "29e97d1f4332c3ceb5b56580ee01c0fd16f4450cde0256b0b52220693dff5e80",
+        "restored": false,
+        "timeline_epoch": 19,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 20,
+      "previous": "731299ff7c8c2f14ad26b7c72eb03cbd70d6febd071c4d14b8b30905de138515",
+      "record": "eb5981466e8bce71a247961baf6a65772539bd5b8ce06fc433581a6e8df7f448",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "1172fe11f25d82c0ea4477be15117c7a335bb25b05a152ae9c4ff641edd578d2",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 20,
+        "next_weights_quartet": "1172fe11f25d82c0ea4477be15117c7a335bb25b05a152ae9c4ff641edd578d2",
+        "restored": false,
+        "timeline_epoch": 20,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 21,
+      "previous": "461b48a7e01c7fed1a98861cd7ae43d2e2f87a84060d3367c239e1b05509df28",
+      "record": "801638a1c5402952d602a7fcb6acb9df65d250883d2a7e814c1d8cb22bfd56b6",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "9b93a94120011c50140878dfd57490eeee9d0a4f5236b894842b70e64f293f92",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 21,
+        "next_weights_quartet": "9b93a94120011c50140878dfd57490eeee9d0a4f5236b894842b70e64f293f92",
+        "restored": false,
+        "timeline_epoch": 21,
+        "wait_es": 0,
+        "wait_lr": 1
+      }
+    },
+    {
+      "epoch": 22,
+      "previous": "7213bd244bb7f604da91cec1c2e5560fda320c398cb50a2e2dc10542345bf476",
+      "record": "1bc23f9fa66c7e22f3fb71489eabc426eeb1df2d86235d370e18576eb00b4f87",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "30e3da06aa49fe4378a17218c66da76ade826a620ff614ce892e330e87cb11c8",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 22,
+        "next_weights_quartet": "30e3da06aa49fe4378a17218c66da76ade826a620ff614ce892e330e87cb11c8",
+        "restored": false,
+        "timeline_epoch": 22,
+        "wait_es": 0,
+        "wait_lr": 2
+      }
+    },
+    {
+      "epoch": 23,
+      "previous": "9f7569ce5966ebaf5fd165cd8ce0dc0b4a64a116f08c79ece8788993d2cf1563",
+      "record": "9e5fb9d538dd1d271f0ce2285ffb5142fc531d71e6b91cb6eac6a7fd0831900b",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "81e5e16eaead03aef9984501e37ef91dc3dd1801fb93019ae8198f766573ea0a",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 23,
+        "next_weights_quartet": "81e5e16eaead03aef9984501e37ef91dc3dd1801fb93019ae8198f766573ea0a",
+        "restored": false,
+        "timeline_epoch": 23,
+        "wait_es": 0,
+        "wait_lr": 3
+      }
+    },
+    {
+      "epoch": 24,
+      "previous": "0c708a864f6d2ecb2a9b4356566ceb241bbb30ed0e7e1cbc76ed38c6c3de5237",
+      "record": "6009027ea8176a3f2b3bc83d092e97e222ebd3c7329972cb72b7bfc61f2cfb86",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "5bb3458aaa0e2d0c287f435ac78550797987202b005ba5ef2347b2ecc96633b0",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 24,
+        "next_weights_quartet": "5bb3458aaa0e2d0c287f435ac78550797987202b005ba5ef2347b2ecc96633b0",
+        "restored": false,
+        "timeline_epoch": 24,
+        "wait_es": 0,
+        "wait_lr": 4
+      }
+    },
+    {
+      "epoch": 25,
+      "previous": "789e9978e8fddc32ef7419cadff494e181e87a7b11666439b2309bdb63ba4279",
+      "record": "c67b1af2366ef9bd77e4eef5b47e0944432ad549be46c376dc00935a1d6bfac2",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "a42bb9b9e9c1d1b61a3a91c88f9e074f2561e88018ecdfbadd6f101e74583509",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 25,
+        "next_weights_quartet": "a42bb9b9e9c1d1b61a3a91c88f9e074f2561e88018ecdfbadd6f101e74583509",
+        "restored": false,
+        "timeline_epoch": 25,
+        "wait_es": 0,
+        "wait_lr": 5
+      }
+    },
+    {
+      "epoch": 26,
+      "previous": "5385a610663bb86d681939e2f6986159a83d1731274dd32b5185fcc38cadacec",
+      "record": "759952fd51ec06ea342ac75d615148633cd2497b32c74c4a7f75b9882a631c48",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "bf49945f1dea48203e00f0f4f40c27f19945d92a2ae445d37daa2806f37dddd0",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 26,
+        "next_weights_quartet": "bf49945f1dea48203e00f0f4f40c27f19945d92a2ae445d37daa2806f37dddd0",
+        "restored": false,
+        "timeline_epoch": 26,
+        "wait_es": 0,
+        "wait_lr": 6
+      }
+    },
+    {
+      "epoch": 27,
+      "previous": "21178b8ecb0e876f9cd85584556375881cbfe28da5f8056ffb48bbc388cd2bfe",
+      "record": "ba9c5ea94c69b6a53d0a38991eb2dbfae488e7f21945e31a72a1511fc650576f",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "e882d6cfa87129163ff46e1d77d69662b1ae54e70737cf1353472c1337565dec",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 27,
+        "next_weights_quartet": "e882d6cfa87129163ff46e1d77d69662b1ae54e70737cf1353472c1337565dec",
+        "restored": false,
+        "timeline_epoch": 27,
+        "wait_es": 0,
+        "wait_lr": 7
+      }
+    },
+    {
+      "epoch": 28,
+      "previous": "4160e4cb4bd08f52f471251262e6fbd4ad39fe482e1ff03d1893960e3441a15e",
+      "record": "25b5c658a01f3b8c3e59696fad1c9dfe076173be3d220c773638714a4e2bfab2",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "3ef9504e9c45b3131e89322e0f75bc7370b7a390db80059383378572b3fa9ba8",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 28,
+        "next_weights_quartet": "3ef9504e9c45b3131e89322e0f75bc7370b7a390db80059383378572b3fa9ba8",
+        "restored": false,
+        "timeline_epoch": 28,
+        "wait_es": 0,
+        "wait_lr": 8
+      }
+    },
+    {
+      "epoch": 29,
+      "previous": "df2e58b43fd11ca79008da2412dd88a85eb8c5d702881da1cdc51a367cd4a5de",
+      "record": "e00df430bc5be46493fbc9f7ebe06e216ee09702e5e73723c247d7009fc7a6a7",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "486193fe85185c7f11c5f408386036e4d98573c17a06ba77318d3fc579b1e1c2",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 29,
+        "next_weights_quartet": "486193fe85185c7f11c5f408386036e4d98573c17a06ba77318d3fc579b1e1c2",
+        "restored": false,
+        "timeline_epoch": 29,
+        "wait_es": 0,
+        "wait_lr": 9
+      }
+    },
+    {
+      "epoch": 30,
+      "previous": "5cbf04a149e94cbced84c0afa11ce7120c45975d1aa0d2e3c05c6bf53b198922",
+      "record": "9c246e678d77d5e06a64f1a5cc98e7d88be213b6b5efd32b61e719f729323209",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "9a8c1e2fc3c03fd8710667448cc0922fd10d4993d8d9fc2633e2c08212b35ded",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 30,
+        "next_weights_quartet": "9a8c1e2fc3c03fd8710667448cc0922fd10d4993d8d9fc2633e2c08212b35ded",
+        "restored": false,
+        "timeline_epoch": 30,
+        "wait_es": 0,
+        "wait_lr": 10
+      }
+    },
+    {
+      "epoch": 31,
+      "previous": "40aad572b97dfd8117dcec20b44ea2ee8c6f710c0a408467d8e948717637078f",
+      "record": "e0fdb4a0d7e709d3e292e298605cdf0b03ec80ed97c6adbab9e0536ad27f1939",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "2c2a9aded5303c688d91971783f989b3a2095e7c60c5533166eb93fe50782968",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 31,
+        "next_weights_quartet": "2c2a9aded5303c688d91971783f989b3a2095e7c60c5533166eb93fe50782968",
+        "restored": false,
+        "timeline_epoch": 31,
+        "wait_es": 0,
+        "wait_lr": 11
+      }
+    },
+    {
+      "epoch": 32,
+      "previous": "f5cb403677dfc657b5a0c388d71f1a7a48db43285b33834a85bac421b106d413",
+      "record": "e30fe9a7bfbc90bdb2b63a268f7c9eac766e096e7f950552d554a45f9869f561",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "d4a85788ad3e3690a8d521a2fdcf83bb833505a3cbf70dd210c2395236f049f1",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 32,
+        "next_weights_quartet": "d4a85788ad3e3690a8d521a2fdcf83bb833505a3cbf70dd210c2395236f049f1",
+        "restored": false,
+        "timeline_epoch": 32,
+        "wait_es": 0,
+        "wait_lr": 12
+      }
+    },
+    {
+      "epoch": 33,
+      "previous": "34bdbea62585aaa23baeab6e13760727a62c7fe8bee6a3059d80d6e63314639a",
+      "record": "4f7fda72676bd69007f50f50f415101674b59e644d48527fa7b72ff8243cf764",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "4c58373288eeb5cf947c2043c6cc79f0ffc78ffc19c2d5e2c2422d2eb51b8e87",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 33,
+        "next_weights_quartet": "4c58373288eeb5cf947c2043c6cc79f0ffc78ffc19c2d5e2c2422d2eb51b8e87",
+        "restored": false,
+        "timeline_epoch": 33,
+        "wait_es": 0,
+        "wait_lr": 13
+      }
+    },
+    {
+      "epoch": 34,
+      "previous": "6958d1f8987e6d4a27ce23ce60f04d39719ce8d62a13d8762b9349a386d3a29c",
+      "record": "a3bb6cb3cc3ae9af0ddfaf98dac5ac192054439ac254075c99ccd07e8333ab72",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "5064176d2272eab1248aaab0c5f5c864829d8fb3370ee39538d13962980f2462",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 34,
+        "next_weights_quartet": "5064176d2272eab1248aaab0c5f5c864829d8fb3370ee39538d13962980f2462",
+        "restored": false,
+        "timeline_epoch": 34,
+        "wait_es": 0,
+        "wait_lr": 14
+      }
+    },
+    {
+      "epoch": 35,
+      "previous": "7f7139978e6ffcab0a7e4abbdf47fe4986997aedc87a755c25c7895ebb0caa86",
+      "record": "f8533eeb0c01856f9ecd3849f0a0f33828b41774c2c3c2627aae23897044e20c",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "c268549459170e6537da683ec1d8f1dec2a766e8a8901266fc4224a933cbd1a0",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 35,
+        "next_weights_quartet": "c268549459170e6537da683ec1d8f1dec2a766e8a8901266fc4224a933cbd1a0",
+        "restored": false,
+        "timeline_epoch": 35,
+        "wait_es": 0,
+        "wait_lr": 15
+      }
+    },
+    {
+      "epoch": 36,
+      "previous": "c242cb4f79295b0fb7305befbbb02f70de483189e4571dba5ca422c295725c78",
+      "record": "b9784a2699652767934e7d641fe12cdc77281038c3d110ebc6e396a6ea24f0d8",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "d87d9cd98ed4127a49ee4669b16fe365545a2e6a47cf5c4a2f02bb04b9f84b48",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 36,
+        "next_weights_quartet": "d87d9cd98ed4127a49ee4669b16fe365545a2e6a47cf5c4a2f02bb04b9f84b48",
+        "restored": false,
+        "timeline_epoch": 36,
+        "wait_es": 0,
+        "wait_lr": 16
+      }
+    },
+    {
+      "epoch": 37,
+      "previous": "8ccd0b9e09e2f8799fab6960444722c0b8012da6b265a4f00774f1eb7a98d2c5",
+      "record": "f6ba06d1c425b18c3b5388f5b62c465529c5d701a6f1ba6cc7769017a89db435",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "519b08e49bfecefddec72c5bf7ba2fbe43a9efcc2551f7537b22551852cc8a0f",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 37,
+        "next_weights_quartet": "519b08e49bfecefddec72c5bf7ba2fbe43a9efcc2551f7537b22551852cc8a0f",
+        "restored": false,
+        "timeline_epoch": 37,
+        "wait_es": 0,
+        "wait_lr": 17
+      }
+    },
+    {
+      "epoch": 38,
+      "previous": "b21f9f52db5b92818d12a35329b1845006a9d1dcc89f7b747965b02c6b787134",
+      "record": "51b2c3569190a6a07fe149c5cbe2dfc4f3b89caa49fed4400cf0823079aa5e82",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "86d255ca3e6ef1b1d780f508f519b3d083e84dbe0ac8e742d1f2bb47ca59f053",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 38,
+        "next_weights_quartet": "86d255ca3e6ef1b1d780f508f519b3d083e84dbe0ac8e742d1f2bb47ca59f053",
+        "restored": false,
+        "timeline_epoch": 38,
+        "wait_es": 0,
+        "wait_lr": 18
+      }
+    },
+    {
+      "epoch": 39,
+      "previous": "d81d521305dac707bbe10d6680b79105cd1ad9723b1b41c513e9895aa6979433",
+      "record": "2f2a621c1c92cb033a8c2a761baa0200816cbc3a5ee19a67145602899b76f9e3",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "337223ef805e477e2371e3ce9f6fb41260a64d559e965bcffffce89788de41a9",
+        "event": "continue",
+        "lr": 0.0003,
+        "next_weights_epoch": 39,
+        "next_weights_quartet": "337223ef805e477e2371e3ce9f6fb41260a64d559e965bcffffce89788de41a9",
+        "restored": false,
+        "timeline_epoch": 39,
+        "wait_es": 0,
+        "wait_lr": 19
+      }
+    },
+    {
+      "epoch": 40,
+      "previous": "a62658b320b1b4692854c2cf482123e01591155bccab147fb11e8cb51efdb021",
+      "record": "08dbbcabb09726f925985c15169ebfb976e1827c1a13b66b0559f395afbe831e",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "c1297ea72da1cea6e25da5a1c0364e35110d8c412c1496b5797e4102be563bf5",
+        "event": "restore_and_reduce",
+        "lr": 5.9999999999999995e-05,
+        "next_weights_epoch": 4,
+        "next_weights_quartet": "b1682f8c07cfe1651862ceb53a58a4c5f09d6b5da876024c21ac7bf386b19e13",
+        "restored": true,
+        "timeline_epoch": 40,
+        "wait_es": 0,
+        "wait_lr": 0
+      }
+    },
+    {
+      "epoch": 41,
+      "previous": "3dc76846948f06006d6e9b41a94ca9f66b09fd75acfed4a780366fa8598ac50d",
+      "record": "9c01cc548dcd1689fcc2d0a2024ac87a54b262fe033af836404aa1377ddf0f48",
+      "selector": {
+        "champion": 4,
+        "evaluated_lr": 5.9999999999999995e-05,
+        "evaluated_quartet": "537b893e56529ec91b1c9393999ef61f2600569f897a42ceea4eaa8a0b5ddff3",
+        "event": "continue",
+        "lr": 5.9999999999999995e-05,
+        "next_weights_epoch": 41,
+        "next_weights_quartet": "537b893e56529ec91b1c9393999ef61f2600569f897a42ceea4eaa8a0b5ddff3",
+        "restored": false,
+        "timeline_epoch": 41,
+        "wait_es": 0,
+        "wait_lr": 1
+      }
+    }
+  ],
+  "restores": [
+    40
+  ],
+  "scope": "626 legacy clock; actual archived observations"
+}

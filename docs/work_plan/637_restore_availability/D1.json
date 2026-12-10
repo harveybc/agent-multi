@@ -1,0 +1,335 @@
+{
+  "archived_rows_checked": 55770,
+  "features": [
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "OPEN@diff"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "RAW_BAR_LOG_RETURN"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "RAW_LOG_RANGE@log"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "RAW_CLOSE_LOG_RETURN"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "ATR"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "BB_Width"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "ATR_ratio"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "rolling_std_24"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "Stochastic_D"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "CCI"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "BB_position"
+    },
+    {
+      "dependency": "deterministic_clock",
+      "economic_value_receipt": "not_required",
+      "feature": "cal.utc_session_europe",
+      "mismatches_in_strict_slots": 0,
+      "wall_time_mismatches": 0
+    },
+    {
+      "dependency": "deterministic_clock",
+      "economic_value_receipt": "not_required",
+      "feature": "cal.london_hod_sin",
+      "mismatches_in_strict_slots": 0,
+      "wall_time_mismatches": 0
+    },
+    {
+      "dependency": "deterministic_clock",
+      "economic_value_receipt": "not_required",
+      "feature": "cal.london_hod_cos",
+      "mismatches_in_strict_slots": 0,
+      "wall_time_mismatches": 0
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.logret_1"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.logret_4"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.logret_24"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.range_1@log"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.range_2@log"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.range_4@log"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.range_6@log"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.range_48"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.close_loc_1"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.close_loc_4"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.close_loc_12"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.close_loc_24"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.close_loc_48"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.er_2"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.er_6"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.er_12"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "px.er_48"
+    },
+    {
+      "dependency": "closure_calendar",
+      "economic_value_receipt": "publication_vintage_not_proven",
+      "feature": "px.hours_since_session_open"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "cdl.body_pips"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "cdl.lower_wick_pips@asinh"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "cdl.range_pips@asinh"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "cdl.close_minus_low_pips@asinh"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "cdl.high_minus_close_pips@asinh"
+    },
+    {
+      "dependency": "deterministic_clock",
+      "economic_value_receipt": "not_required",
+      "feature": "ev.tokyo_fix.hours_since",
+      "mismatches_in_strict_slots": 0,
+      "wall_time_mismatches": 0
+    },
+    {
+      "dependency": "deterministic_clock",
+      "economic_value_receipt": "not_required",
+      "feature": "ev.tokyo_fix.hours_to",
+      "mismatches_in_strict_slots": 0,
+      "wall_time_mismatches": 0
+    },
+    {
+      "dependency": "deterministic_clock",
+      "economic_value_receipt": "not_required",
+      "feature": "ev.london_fix.hours_to",
+      "mismatches_in_strict_slots": 25,
+      "wall_time_mismatches": 27
+    },
+    {
+      "dependency": "deterministic_clock",
+      "economic_value_receipt": "not_required",
+      "feature": "ev.ny_cut.hours_to",
+      "mismatches_in_strict_slots": 102,
+      "wall_time_mismatches": 108
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "ssa.c2_pips"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "ssa.c3_pips"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.lc.A4@diff"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.lc.D4"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.lc.D3"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.lc.D2"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.lc.energy_D2@log"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.lc.energy_D1@diff"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.r1.D3"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.r1.energy_D3@log"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.r1.energy_D2@log"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "wv.r1.energy_D1@diff"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "hb.r1.phase_cos"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "hb.r1.phase_sin"
+    },
+    {
+      "dependency": "eurusd_bid_history",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "hb.lc_detr.inst_freq"
+    },
+    {
+      "dependency": "causal_price_plus_pre2016_fit",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "kf.lc.level_minus_close"
+    },
+    {
+      "dependency": "causal_price_plus_pre2016_fit",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "rg.gmm.p0"
+    },
+    {
+      "dependency": "causal_price_plus_pre2016_fit",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "rg.gmm.p1"
+    },
+    {
+      "dependency": "causal_price_plus_pre2016_fit",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "rg.gmm.p2"
+    },
+    {
+      "dependency": "causal_price_plus_pre2016_fit",
+      "economic_value_receipt": "bar_close_proxy_only",
+      "feature": "rg.gmm.entropy"
+    }
+  ],
+  "live_availability_certified": false,
+  "opportunity_gate": "four FX crosses plus calendar; not additional neural inputs",
+  "original_receipt_proven": false,
+  "receipt_inventory_files": 438,
+  "scope": "strict retrospective closed-bar clock; not contemporaneous feed certification",
+  "strict_slot_bar_count": 52296,
+  "strict_windows": {
+    "common": 22004,
+    "monitor": 5881,
+    "prefix": 24039
+  }
+}

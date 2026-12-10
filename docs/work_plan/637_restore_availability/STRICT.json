@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "complete_model_adam_match": true,
+      "rng_preserved": true,
+      "roles": [
+        "OPEN_BUY",
+        "OPEN_SELL",
+        "CLOSE_BUY",
+        "CLOSE_SELL"
+      ],
+      "scope": "strict E1 weights and Adam; injected observations E2-E40, not training",
+      "selector": {
+        "champion": 1,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "perturbed_fixture",
+        "event": "restore_and_reduce",
+        "lr": 5.9999999999999995e-05,
+        "next_weights_epoch": 1,
+        "next_weights_quartet": "33c397ddf269394e584ba63d3f95110ff1b748d2f839e441ab6911f9c167bcdd",
+        "restored": true,
+        "timeline_epoch": 40,
+        "wait_es": 0,
+        "wait_lr": 0
+      },
+      "years": 4
+    },
+    {
+      "complete_model_adam_match": true,
+      "rng_preserved": true,
+      "roles": [
+        "OPEN_BUY",
+        "OPEN_SELL",
+        "CLOSE_BUY",
+        "CLOSE_SELL"
+      ],
+      "scope": "strict E1 weights and Adam; injected observations E2-E40, not training",
+      "selector": {
+        "champion": 1,
+        "evaluated_lr": 0.0003,
+        "evaluated_quartet": "perturbed_fixture",
+        "event": "restore_and_reduce",
+        "lr": 5.9999999999999995e-05,
+        "next_weights_epoch": 1,
+        "next_weights_quartet": "abbeea03dda2192c9f7ce69f34719528f33ded76677a950542b007be1af3a583",
+        "restored": true,
+        "timeline_epoch": 40,
+        "wait_es": 0,
+        "wait_lr": 0
+      },
+      "years": 8
+    }
+  ]
+}
