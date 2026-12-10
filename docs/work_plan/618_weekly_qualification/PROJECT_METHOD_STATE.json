@@ -37,7 +37,8 @@
     "../637_restore_availability/README.md",
     "../638_corrected_clock_pair/README.md",
     "../639_multiseed_preflight/README.md",
-    "../641_causal_components/README.md"
+    "../641_causal_components/README.md",
+    "../642_parent_availability/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
@@ -58,6 +59,10 @@
     "Promotion, DEAP or new floating selection"
   ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "event": "642: Added actual producer availability audit, train-only signal coding assay and recoverable corrected H4 epoch journal. The three branches have separate evidence. No scientific training, B0, change to the 61, or authorization for floating selection."
+    },
     {
       "date": "2026-12-10",
       "event": "641: independent CPU-only representation diagnostic completed on the corrected H4 panel. Private receipts for causal components, known-signal controls, archived price-pivot strata and pre-pruning pool window coverage. The 61 remain a reference, not qualified winners. This is not B0; no frozen-mask evidence can authorize economic removal. Next for selection: qualify the persistent four-role evaluator and the added upstream sources before the paired, from-scratch parent-vs-61 comparison."
