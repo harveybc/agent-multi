@@ -1,0 +1,1067 @@
+{
+  "scope": "independent event-time only",
+  "receipt_time_certified": false,
+  "original_archive_unmodified": true,
+  "rows": [
+    {
+      "asset": "audusd",
+      "utc": "2016-09-02 17:00:00+00:00",
+      "local_ohlc": [
+        0.75659,
+        0.75679,
+        0.75651,
+        0.75661
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/AUDUSD/2016/35.csv.gz",
+          "sha256": "ceb4863de837064e86177ad1484d9d042e3064969d89fb6d430ee9b24fbbb197",
+          "rows": 1,
+          "first": "2016-09-02 17:00:00+00:00",
+          "last": "2016-09-02 17:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.75662,
+            0.75703,
+            0.75631,
+            0.7564
+          ],
+          "max_delta_pips": 2.4
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/AUDUSD/2016/35.csv.gz",
+          "sha256": "52f0d6e12c6431a8c09abcda87ff38cee930496d45cf989cdefa4bfa3baff4b8",
+          "rows": 60,
+          "first": "2016-09-02 17:00:00+00:00",
+          "last": "2016-09-02 17:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            0.75662,
+            0.75703,
+            0.75631,
+            0.7564
+          ],
+          "max_delta_pips": 2.4
+        }
+      }
+    },
+    {
+      "asset": "audusd",
+      "utc": "2023-09-25 10:00:00+00:00",
+      "local_ohlc": [
+        0.64246,
+        0.6428,
+        0.64245,
+        0.64274
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/AUDUSD/2023/39.csv.gz",
+          "sha256": "c57eacbc998a45a0d6e5ec70167cbde96a0e04fe63002ca70b11ada8ee6f98e5",
+          "rows": 1,
+          "first": "2023-09-25 10:00:00+00:00",
+          "last": "2023-09-25 10:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.64249,
+            0.64352,
+            0.64249,
+            0.64333
+          ],
+          "max_delta_pips": 7.2
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/AUDUSD/2023/39.csv.gz",
+          "sha256": "973f2dc7dbf0a7d6a0514f1956e0874e7b75258eb44c44772d3ead598ed13a26",
+          "rows": 60,
+          "first": "2023-09-25 10:00:00+00:00",
+          "last": "2023-09-25 10:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            0.64249,
+            0.64352,
+            0.64249,
+            0.64333
+          ],
+          "max_delta_pips": 7.2
+        }
+      }
+    },
+    {
+      "asset": "audusd",
+      "utc": "2024-10-09 23:00:00+00:00",
+      "local_ohlc": [
+        0.67127,
+        0.67142,
+        0.67123,
+        0.67141
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/AUDUSD/2024/41.csv.gz",
+          "sha256": "18eda7798196ccee738cfb5098dde45c4c0547683b3a45306ea766bc373dd73c",
+          "rows": 1,
+          "first": "2024-10-09 23:00:00+00:00",
+          "last": "2024-10-09 23:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.67132,
+            0.67204,
+            0.67128,
+            0.67161
+          ],
+          "max_delta_pips": 6.2
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/AUDUSD/2024/41.csv.gz",
+          "sha256": "506ff8932e41fe7c01bc86cef9cf5658709ac7f8b7be26bda69d6e35c206d332",
+          "rows": 60,
+          "first": "2024-10-09 23:00:00+00:00",
+          "last": "2024-10-09 23:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            0.67132,
+            0.67204,
+            0.67128,
+            0.67161
+          ],
+          "max_delta_pips": 6.2
+        }
+      }
+    },
+    {
+      "asset": "gbpusd",
+      "utc": "2016-09-02 17:00:00+00:00",
+      "local_ohlc": [
+        1.33068,
+        1.33113,
+        1.3305,
+        1.3305
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/GBPUSD/2016/35.csv.gz",
+          "sha256": "7f90df963e4a4085072e3ac9c9f476780e105ce053b024ec21b7db8c84f3fc6d",
+          "rows": 1,
+          "first": "2016-09-02 17:00:00+00:00",
+          "last": "2016-09-02 17:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            1.3307,
+            1.33117,
+            1.32947,
+            1.32982
+          ],
+          "max_delta_pips": 10.3
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/GBPUSD/2016/35.csv.gz",
+          "sha256": "c63bbc2db77800f191a835c76c03403552ee6b185f84d767bafd849ac3b40718",
+          "rows": 60,
+          "first": "2016-09-02 17:00:00+00:00",
+          "last": "2016-09-02 17:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            1.3307,
+            1.33117,
+            1.32947,
+            1.32982
+          ],
+          "max_delta_pips": 10.3
+        }
+      }
+    },
+    {
+      "asset": "gbpusd",
+      "utc": "2023-09-25 10:00:00+00:00",
+      "local_ohlc": [
+        1.22279,
+        1.22286,
+        1.22242,
+        1.22257
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/GBPUSD/2023/39.csv.gz",
+          "sha256": "e1d958672fc262410af379e67add744a83b4e3f1823e897fa40de12787b41bb8",
+          "rows": 1,
+          "first": "2023-09-25 10:00:00+00:00",
+          "last": "2023-09-25 10:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            1.22278,
+            1.22399,
+            1.22224,
+            1.22378
+          ],
+          "max_delta_pips": 12.1
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/GBPUSD/2023/39.csv.gz",
+          "sha256": "52f61c070829a4cd30e3373739a0bec540bfdb2759d819bd8374ad367a992fd7",
+          "rows": 60,
+          "first": "2023-09-25 10:00:00+00:00",
+          "last": "2023-09-25 10:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            1.22278,
+            1.22399,
+            1.22224,
+            1.22378
+          ],
+          "max_delta_pips": 12.1
+        }
+      }
+    },
+    {
+      "asset": "gbpusd",
+      "utc": "2024-10-09 23:00:00+00:00",
+      "local_ohlc": [
+        1.30633,
+        1.30635,
+        1.30625,
+        1.30633
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/GBPUSD/2024/41.csv.gz",
+          "sha256": "662f194c271fd6aa361a1e44df73284e46c5b9f40f7d6d0550a61b460a512a33",
+          "rows": 1,
+          "first": "2024-10-09 23:00:00+00:00",
+          "last": "2024-10-09 23:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            1.30635,
+            1.30708,
+            1.30628,
+            1.30662
+          ],
+          "max_delta_pips": 7.3
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/GBPUSD/2024/41.csv.gz",
+          "sha256": "2d659c0070dc31f6d6f15155a034c2bbb7ec49983b7db98e523c09dd56466e90",
+          "rows": 60,
+          "first": "2024-10-09 23:00:00+00:00",
+          "last": "2024-10-09 23:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            1.30635,
+            1.30708,
+            1.30628,
+            1.30662
+          ],
+          "max_delta_pips": 7.3
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2016-09-02 17:00:00+00:00",
+      "local_ohlc": [
+        0.98011,
+        0.98015,
+        0.97981,
+        0.98002
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2016/35.csv.gz",
+          "sha256": "c90c0511a1b5484d7755d10cceaeb6d79e9681ff64543a15e0e8da10d3ec5ddd",
+          "rows": 1,
+          "first": "2016-09-02 17:00:00+00:00",
+          "last": "2016-09-02 17:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.98013,
+            0.9806,
+            0.9796,
+            0.98051
+          ],
+          "max_delta_pips": 4.9
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2016/35.csv.gz",
+          "sha256": "746140ee98eab632de052ccd4200312e28be6389b2acfc2c4d951adfd600ca36",
+          "rows": 60,
+          "first": "2016-09-02 17:00:00+00:00",
+          "last": "2016-09-02 17:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            0.98013,
+            0.9806,
+            0.9796,
+            0.98051
+          ],
+          "max_delta_pips": 4.9
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2021-08-01 21:00:00+00:00",
+      "local_ohlc": [
+        0.90379,
+        0.90548,
+        0.90375,
+        0.90509
+      ],
+      "m30_present": [
+        false,
+        true
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2021/31.csv.gz",
+          "sha256": "a799afd47554191855da323a8e549cd89cc90afc8d76b6a29184994eb6b85655",
+          "rows": 1,
+          "first": "2021-08-01 21:00:00+00:00",
+          "last": "2021-08-01 21:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.90518,
+            0.90547,
+            0.90501,
+            0.90508
+          ],
+          "max_delta_pips": 13.9
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2021/31.csv.gz",
+          "sha256": "36d55c14695e3e673ac778eb214c4e1fb5e868a858639541ec07cfa2037d3b1d",
+          "rows": 7,
+          "first": "2021-08-01 21:42:00+00:00",
+          "last": "2021-08-01 21:59:00+00:00",
+          "half_counts": [
+            0,
+            7
+          ],
+          "bid": [
+            0.90518,
+            0.90547,
+            0.90501,
+            0.90508
+          ],
+          "max_delta_pips": 13.9
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2021-11-28 22:00:00+00:00",
+      "local_ohlc": [
+        0.92192,
+        0.92355,
+        0.92139,
+        0.92273
+      ],
+      "m30_present": [
+        false,
+        true
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2021/48.csv.gz",
+          "sha256": "ca3fb7da028f0606c9305e3539714b2166797675bb3c4d41726bcdd07f1fe957",
+          "rows": 1,
+          "first": "2021-11-28 22:00:00+00:00",
+          "last": "2021-11-28 22:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.9241,
+            0.9241,
+            0.92162,
+            0.92278
+          ],
+          "max_delta_pips": 21.8
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2021/48.csv.gz",
+          "sha256": "ede2b1320dd3ab804e4f70d0ca1294a6b63abe2c9272fdc321b5c2d858870234",
+          "rows": 20,
+          "first": "2021-11-28 22:33:00+00:00",
+          "last": "2021-11-28 22:59:00+00:00",
+          "half_counts": [
+            0,
+            20
+          ],
+          "bid": [
+            0.9241,
+            0.9241,
+            0.92162,
+            0.92278
+          ],
+          "max_delta_pips": 21.8
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2022-05-15 21:00:00+00:00",
+      "local_ohlc": [
+        1.00023,
+        1.00187,
+        1.00023,
+        1.0006
+      ],
+      "m30_present": [
+        false,
+        true
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2022/20.csv.gz",
+          "sha256": "6d50e7eb7dc06530d536c93ed8ea043cafd31e8931493671b90bb3e6f589d6f5",
+          "rows": 1,
+          "first": "2022-05-15 21:00:00+00:00",
+          "last": "2022-05-15 21:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            1.00131,
+            1.00151,
+            1.00085,
+            1.00151
+          ],
+          "max_delta_pips": 10.8
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2022/20.csv.gz",
+          "sha256": "6b5fa1f6d1d9d5a48018db4af5cae684e006da2a4d9e0c4c2fcac4e9ef76eced",
+          "rows": 4,
+          "first": "2022-05-15 21:32:00+00:00",
+          "last": "2022-05-15 21:52:00+00:00",
+          "half_counts": [
+            0,
+            4
+          ],
+          "bid": [
+            1.00131,
+            1.00151,
+            1.00085,
+            1.00151
+          ],
+          "max_delta_pips": 10.8
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2022-06-26 21:00:00+00:00",
+      "local_ohlc": [
+        0.95577,
+        0.95806,
+        0.95577,
+        0.95806
+      ],
+      "m30_present": [
+        false,
+        true
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2022/26.csv.gz",
+          "sha256": "e648c991c464687be2ebd2b6964a2248aeedae04122bd6517191a7051e65e048",
+          "rows": 1,
+          "first": "2022-06-26 21:00:00+00:00",
+          "last": "2022-06-26 21:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.95826,
+            0.95826,
+            0.95691,
+            0.9581
+          ],
+          "max_delta_pips": 24.9
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2022/26.csv.gz",
+          "sha256": "e4495f681fbec29560369e65a438f21d696a24095d84766381d5d7b6abcc7866",
+          "rows": 14,
+          "first": "2022-06-26 21:30:00+00:00",
+          "last": "2022-06-26 21:59:00+00:00",
+          "half_counts": [
+            0,
+            14
+          ],
+          "bid": [
+            0.95826,
+            0.95826,
+            0.95691,
+            0.9581
+          ],
+          "max_delta_pips": 24.9
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2022-08-21 21:00:00+00:00",
+      "local_ohlc": [
+        0.95717,
+        0.95836,
+        0.95708,
+        0.95836
+      ],
+      "m30_present": [
+        false,
+        true
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2022/34.csv.gz",
+          "sha256": "1c7356cb751f1f8fd45ab1691411cc47e3c0e7e1251c55749f47d63276675d4f",
+          "rows": 1,
+          "first": "2022-08-21 21:00:00+00:00",
+          "last": "2022-08-21 21:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.95805,
+            0.95869,
+            0.95783,
+            0.95844
+          ],
+          "max_delta_pips": 8.8
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2022/34.csv.gz",
+          "sha256": "df0c909ccdbbabc506e7f980f2c665e4e21668a356ab4732d76622ae634cab1d",
+          "rows": 21,
+          "first": "2022-08-21 21:02:00+00:00",
+          "last": "2022-08-21 21:58:00+00:00",
+          "half_counts": [
+            11,
+            10
+          ],
+          "bid": [
+            0.95805,
+            0.95869,
+            0.95783,
+            0.95844
+          ],
+          "max_delta_pips": 8.8
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2022-10-16 21:00:00+00:00",
+      "local_ohlc": [
+        1.00391,
+        1.00545,
+        1.0039,
+        1.00512
+      ],
+      "m30_present": [
+        false,
+        true
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2022/42.csv.gz",
+          "sha256": "15885737d36451d15a8a03d2a093cb69b2a1e970942900191e25f98b884d1a33",
+          "rows": 1,
+          "first": "2022-10-16 21:00:00+00:00",
+          "last": "2022-10-16 21:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            1.00457,
+            1.00543,
+            1.00447,
+            1.00522
+          ],
+          "max_delta_pips": 6.6
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2022/42.csv.gz",
+          "sha256": "c9deb36239bd4aada4f1bbedabe5a03b551531913db8dafe60bd4aac96771a39",
+          "rows": 20,
+          "first": "2022-10-16 21:05:00+00:00",
+          "last": "2022-10-16 21:59:00+00:00",
+          "half_counts": [
+            5,
+            15
+          ],
+          "bid": [
+            1.00457,
+            1.00543,
+            1.00447,
+            1.00522
+          ],
+          "max_delta_pips": 6.6
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2022-10-30 21:00:00+00:00",
+      "local_ohlc": [
+        0.99556,
+        0.99598,
+        0.99484,
+        0.99484
+      ],
+      "m30_present": [
+        false,
+        true
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2022/44.csv.gz",
+          "sha256": "38e2aef06791022605d0ecb0f3a288921010566e964aecacb4da7fe2aa7642b1",
+          "rows": 1,
+          "first": "2022-10-30 21:00:00+00:00",
+          "last": "2022-10-30 21:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.99562,
+            0.99589,
+            0.99559,
+            0.99589
+          ],
+          "max_delta_pips": 10.5
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2022/44.csv.gz",
+          "sha256": "655b2b87dd1cacff7c9273efd80213fd5f2de7ae85d12bc77618e3e6ddf92044",
+          "rows": 4,
+          "first": "2022-10-30 21:30:00+00:00",
+          "last": "2022-10-30 21:58:00+00:00",
+          "half_counts": [
+            0,
+            4
+          ],
+          "bid": [
+            0.99562,
+            0.99589,
+            0.99559,
+            0.99589
+          ],
+          "max_delta_pips": 10.5
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2023-09-25 10:00:00+00:00",
+      "local_ohlc": [
+        0.90986,
+        0.91019,
+        0.90985,
+        0.90989
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2023/39.csv.gz",
+          "sha256": "5b1f2b05b111f9a3d121b91c2fb665a527dfbc47e92499e1078a64b0050c571b",
+          "rows": 1,
+          "first": "2023-09-25 10:00:00+00:00",
+          "last": "2023-09-25 10:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.9099,
+            0.91022,
+            0.9086,
+            0.90952
+          ],
+          "max_delta_pips": 12.5
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2023/39.csv.gz",
+          "sha256": "3a2705716d8eda4cb936716a5202c4f11ba69ecddfdebcdf6818a252e6e497b9",
+          "rows": 60,
+          "first": "2023-09-25 10:00:00+00:00",
+          "last": "2023-09-25 10:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            0.9099,
+            0.91022,
+            0.9086,
+            0.90952
+          ],
+          "max_delta_pips": 12.5
+        }
+      }
+    },
+    {
+      "asset": "usdchf",
+      "utc": "2024-10-09 23:00:00+00:00",
+      "local_ohlc": [
+        0.86054,
+        0.86072,
+        0.86053,
+        0.86069
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDCHF/2024/41.csv.gz",
+          "sha256": "0114bd069a8b311f7fde574f387f3903a46340574927eb08963d967cc85f198a",
+          "rows": 1,
+          "first": "2024-10-09 23:00:00+00:00",
+          "last": "2024-10-09 23:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            0.86059,
+            0.86077,
+            0.86043,
+            0.86046
+          ],
+          "max_delta_pips": 2.3
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDCHF/2024/41.csv.gz",
+          "sha256": "9d482533e9a08df20189a364f8fe7bd2283d9605275b83f848caf237a710ed10",
+          "rows": 60,
+          "first": "2024-10-09 23:00:00+00:00",
+          "last": "2024-10-09 23:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            0.86059,
+            0.86077,
+            0.86043,
+            0.86046
+          ],
+          "max_delta_pips": 2.3
+        }
+      }
+    },
+    {
+      "asset": "usdjpy",
+      "utc": "2016-09-02 17:00:00+00:00",
+      "local_ohlc": [
+        103.943,
+        103.943,
+        103.845,
+        103.867
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDJPY/2016/35.csv.gz",
+          "sha256": "cb0745ff2b977e62390688e6cb063aed18d043e9c24c8eca96d2311a2613479b",
+          "rows": 1,
+          "first": "2016-09-02 17:00:00+00:00",
+          "last": "2016-09-02 17:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            103.943,
+            104.037,
+            103.845,
+            104.019
+          ],
+          "max_delta_pips": 15.2
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDJPY/2016/35.csv.gz",
+          "sha256": "5f6aedfae9f99cfb4a1c0279fdd00b98b39619abd923dd369e52829770b9da9d",
+          "rows": 60,
+          "first": "2016-09-02 17:00:00+00:00",
+          "last": "2016-09-02 17:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            103.943,
+            104.037,
+            103.845,
+            104.019
+          ],
+          "max_delta_pips": 15.2
+        }
+      }
+    },
+    {
+      "asset": "usdjpy",
+      "utc": "2022-06-26 21:00:00+00:00",
+      "local_ohlc": [
+        134.974,
+        135.166,
+        134.963,
+        135.164
+      ],
+      "m30_present": [
+        false,
+        true
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDJPY/2022/26.csv.gz",
+          "sha256": "c13443d9a106354687303286d8983bbdac24c1e34217efd133ec594342286d63",
+          "rows": 1,
+          "first": "2022-06-26 21:00:00+00:00",
+          "last": "2022-06-26 21:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            135.165,
+            135.17,
+            135.072,
+            135.16
+          ],
+          "max_delta_pips": 19.1
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDJPY/2022/26.csv.gz",
+          "sha256": "f29ca059ad2e4b6af9f2fe489e49b5bad4e871f7a762f2a8842c71580809ea22",
+          "rows": 12,
+          "first": "2022-06-26 21:30:00+00:00",
+          "last": "2022-06-26 21:59:00+00:00",
+          "half_counts": [
+            0,
+            12
+          ],
+          "bid": [
+            135.165,
+            135.17,
+            135.072,
+            135.16
+          ],
+          "max_delta_pips": 19.1
+        }
+      }
+    },
+    {
+      "asset": "usdjpy",
+      "utc": "2023-09-25 10:00:00+00:00",
+      "local_ohlc": [
+        148.594,
+        148.623,
+        148.592,
+        148.612
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDJPY/2023/39.csv.gz",
+          "sha256": "44e1a3b3d5d6d45708150a6900600419d4b0fbadb95fe58f07b2c406f56a8c76",
+          "rows": 1,
+          "first": "2023-09-25 10:00:00+00:00",
+          "last": "2023-09-25 10:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            148.595,
+            148.658,
+            148.563,
+            148.607
+          ],
+          "max_delta_pips": 3.5
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDJPY/2023/39.csv.gz",
+          "sha256": "8f0066707bf037419cd26ebd876cb2a7f1d9af2e98f09e471ff197c91234a1f1",
+          "rows": 60,
+          "first": "2023-09-25 10:00:00+00:00",
+          "last": "2023-09-25 10:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            148.595,
+            148.658,
+            148.563,
+            148.607
+          ],
+          "max_delta_pips": 3.5
+        }
+      }
+    },
+    {
+      "asset": "usdjpy",
+      "utc": "2024-10-09 23:00:00+00:00",
+      "local_ohlc": [
+        149.23,
+        149.293,
+        149.192,
+        149.267
+      ],
+      "m30_present": [
+        true,
+        false
+      ],
+      "local_h1_equals_only_present_half": true,
+      "references": {
+        "H1": {
+          "url": "https://candledata.fxcorporate.com/H1/USDJPY/2024/41.csv.gz",
+          "sha256": "5d6e43822c1d3edc46686b8a0eb2e0ef6e0611257ad41c6e41ea5ec4d5d47fb3",
+          "rows": 1,
+          "first": "2024-10-09 23:00:00+00:00",
+          "last": "2024-10-09 23:00:00+00:00",
+          "half_counts": [
+            1,
+            0
+          ],
+          "bid": [
+            149.23,
+            149.296,
+            149.138,
+            149.161
+          ],
+          "max_delta_pips": 10.6
+        },
+        "m1": {
+          "url": "https://candledata.fxcorporate.com/m1/USDJPY/2024/41.csv.gz",
+          "sha256": "a7ba65fe74b3f8c56e2c70ecec5d6fe14c19c110e972c5cecd25eb1be0b48036",
+          "rows": 60,
+          "first": "2024-10-09 23:00:00+00:00",
+          "last": "2024-10-09 23:59:00+00:00",
+          "half_counts": [
+            30,
+            30
+          ],
+          "bid": [
+            149.23,
+            149.296,
+            149.138,
+            149.161
+          ],
+          "max_delta_pips": 10.6
+        }
+      }
+    }
+  ]
+}
