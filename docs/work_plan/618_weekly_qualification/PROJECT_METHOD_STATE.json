@@ -29,7 +29,8 @@
     "../629_pre2016_risk/README.md",
     "../630_paired_wiring/README.md",
     "../631_paired_books/README.md",
-    "../632_partial_fx_support/README.md"
+    "../632_partial_fx_support/README.md",
+    "../633_strict_contract/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
@@ -50,6 +51,10 @@
     "Promotion, DEAP or new floating selection"
   ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "event": "633: bound strict tensors, label files, scaler and calendars to trainer and checkpoint. Eight complete technical epochs, six negative controls; two calendar/purge fold fixtures. Next: bind account barrier and D5 logs to the strict contract; B0 not dispatched."
+    },
     {
       "date": "2026-12-08",
       "event": "619: real selected61 input reconstruction and Kalman sensitivity; partial D1 only, no B0 or weekly dispatch."

@@ -86,7 +86,12 @@ def arrays(source,role,fixture):
     return rec,arch,x,ix,h,g,v,means
 
 
-def run(args, *, load_arrays=arrays, witness=None):
+def verify_binding(state, binding):
+    if state.get("input_contract") != binding:
+        raise ValueError("input contract mismatch")
+
+
+def run(args, *, load_arrays=arrays, witness=None, binding=None):
     begin=time.monotonic()
     real_cuda=getattr(args,"real_cuda",False)
     device="cuda" if args.fixture or real_cuda else "cpu"
@@ -98,7 +103,7 @@ def run(args, *, load_arrays=arrays, witness=None):
     torch.backends.cuda.matmul.allow_tf32=False
     torch.backends.cudnn.allow_tf32=False
     i=ROLES.index(args.role)
-    torch.manual_seed(621+i)
+    torch.manual_seed(621+i if binding is None else binding["initial_seed"])
     rec,arch,x,ix,h,g,v,means=load_arrays(args.source,args.role,args.fixture)
     loaded=time.monotonic()
     enc=DoubleTCNExtractor(spaces.Dict({"features":spaces.Box(-np.inf,np.inf,(13,61),np.float32)}),rec,**arch)
@@ -115,6 +120,7 @@ def run(args, *, load_arrays=arrays, witness=None):
             raise ValueError("invalid continuation witness")
         def prior(folder,want):
             st=torch.load(folder/"reference.pt",weights_only=True,map_location="cpu")["state"]
+            verify_binding(st,binding)
             if (st.get("epoch",1),st["role"],st["batch"],st["cursor"])!=(want,args.role,512,(len(v)+511)//512 if want else 0):
                 raise ValueError("wrong parent state")
             return st
@@ -139,7 +145,8 @@ def run(args, *, load_arrays=arrays, witness=None):
     if real_cuda: torch.cuda.synchronize()
     staged=time.monotonic()
     file=args.out/"anchor.pt"
-    order=torch.randperm(len(y),generator=torch.Generator().manual_seed(7621+i+100*(epoch-1)))
+    shuffle=7621+i if binding is None else binding["shuffle_seed"]
+    order=torch.randperm(len(y),generator=torch.Generator().manual_seed(shuffle+100*(epoch-1)))
     bs=128 if args.fixture else 512
     steps=(len(y)+bs-1)//bs
     cut=steps-min(5,steps//2)
@@ -150,9 +157,11 @@ def run(args, *, load_arrays=arrays, witness=None):
         return torch.cuda.get_rng_state() if device=="cuda" else torch.get_rng_state()
     def snapshot(cursor):
         return dict(net=net.state_dict(),adam=opt.state_dict(),rng=rng(),cpu=torch.get_rng_state(),epoch=epoch,
-                    cursor=cursor,order=order,role=args.role,device=device,batch=bs,order_hash=digest(order.numpy()))
+                    cursor=cursor,order=order,role=args.role,device=device,batch=bs,order_hash=digest(order.numpy()),
+                    **({"input_contract":binding} if binding is not None else {}))
     if args.mode=="resume":
         st=torch.load(file,weights_only=True,map_location="cpu")
+        verify_binding(st,binding)
         if (st["role"],st["device"],st["batch"],st["cursor"],st["order_hash"])!=(args.role,device,bs,cut,digest(order.numpy())):
             raise ValueError("wrong checkpoint")
         order=st["order"]

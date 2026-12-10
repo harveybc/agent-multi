@@ -1,0 +1,223 @@
+{
+  "scope": "technical binding test, not B0; no weekly dispatch",
+  "results": [
+    {
+      "contract": {
+        "schema": "strict-633-v1",
+        "pins": "7428a8991730de316f1e32b377657ab871dc23e5f4e8586e4066cd4480179515",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "recipe": "recipe_e99f0b5b1def6f54",
+        "clock": "969bd48751fb3db4d1645dfefa6f845004d29675a7424ebf28fb6175965ba73c",
+        "years": 4,
+        "role": "OPEN_BUY",
+        "seed": 7,
+        "initial_seed": 15110580851292257,
+        "shuffle_seed": 49162497226941162
+      },
+      "clock_rows": 22004,
+      "train_rows": 69716,
+      "epoch_batches": 137,
+      "executed_batches": 137,
+      "fit_seconds": 7.059617680002702,
+      "score_hash": "a2f129e5594f0e52ff9298db4ff1a2b863400ec0c955ac833a6a0c87041c434c",
+      "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "raw_gradient_groups": 27,
+      "init": "59df963adba9697b5b77a94f15a06e1e495ea3f41a4d71fa374deedc7616a35b",
+      "resume_steps": 5
+    },
+    {
+      "contract": {
+        "schema": "strict-633-v1",
+        "pins": "7428a8991730de316f1e32b377657ab871dc23e5f4e8586e4066cd4480179515",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "recipe": "recipe_e99f0b5b1def6f54",
+        "clock": "969bd48751fb3db4d1645dfefa6f845004d29675a7424ebf28fb6175965ba73c",
+        "years": 8,
+        "role": "OPEN_BUY",
+        "seed": 7,
+        "initial_seed": 15110580851292257,
+        "shuffle_seed": 49162497226941162
+      },
+      "clock_rows": 46043,
+      "train_rows": 145988,
+      "epoch_batches": 286,
+      "executed_batches": 286,
+      "fit_seconds": 12.276588339998852,
+      "score_hash": "057d6dcd6d20a8a94f06c0186525050c260c570905c84453a68488ed1415cfbb",
+      "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "raw_gradient_groups": 27,
+      "init": "59df963adba9697b5b77a94f15a06e1e495ea3f41a4d71fa374deedc7616a35b",
+      "resume_steps": 5
+    },
+    {
+      "contract": {
+        "schema": "strict-633-v1",
+        "pins": "7428a8991730de316f1e32b377657ab871dc23e5f4e8586e4066cd4480179515",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "recipe": "recipe_e99f0b5b1def6f54",
+        "clock": "969bd48751fb3db4d1645dfefa6f845004d29675a7424ebf28fb6175965ba73c",
+        "years": 4,
+        "role": "OPEN_SELL",
+        "seed": 7,
+        "initial_seed": 12768613130483491,
+        "shuffle_seed": 56504994044404852
+      },
+      "clock_rows": 22004,
+      "train_rows": 69716,
+      "epoch_batches": 137,
+      "executed_batches": 137,
+      "fit_seconds": 4.947015693993308,
+      "score_hash": "3ad4e4cd8e0f8d29dd107ee807abe50deec30ab01cb7b4faba45536057931be0",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "raw_gradient_groups": 27,
+      "init": "0cbd41838b99b7d1333fe2debc8b0ac5857c5901f2c4d508fb52bd48b8bba1a3",
+      "resume_steps": 5
+    },
+    {
+      "contract": {
+        "schema": "strict-633-v1",
+        "pins": "7428a8991730de316f1e32b377657ab871dc23e5f4e8586e4066cd4480179515",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "recipe": "recipe_e99f0b5b1def6f54",
+        "clock": "969bd48751fb3db4d1645dfefa6f845004d29675a7424ebf28fb6175965ba73c",
+        "years": 8,
+        "role": "OPEN_SELL",
+        "seed": 7,
+        "initial_seed": 12768613130483491,
+        "shuffle_seed": 56504994044404852
+      },
+      "clock_rows": 46043,
+      "train_rows": 145988,
+      "epoch_batches": 286,
+      "executed_batches": 286,
+      "fit_seconds": 8.892573137010913,
+      "score_hash": "b3f5a1242c1fcc567ad48786ddc2abe2b672798e0e962c191df2112f0a65ab86",
+      "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "raw_gradient_groups": 27,
+      "init": "0cbd41838b99b7d1333fe2debc8b0ac5857c5901f2c4d508fb52bd48b8bba1a3",
+      "resume_steps": 5
+    },
+    {
+      "contract": {
+        "schema": "strict-633-v1",
+        "pins": "7428a8991730de316f1e32b377657ab871dc23e5f4e8586e4066cd4480179515",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "recipe": "recipe_e99f0b5b1def6f54",
+        "clock": "969bd48751fb3db4d1645dfefa6f845004d29675a7424ebf28fb6175965ba73c",
+        "years": 4,
+        "role": "CLOSE_BUY",
+        "seed": 7,
+        "initial_seed": 34126430447960759,
+        "shuffle_seed": 18923908992931683
+      },
+      "clock_rows": 22004,
+      "train_rows": 457177,
+      "epoch_batches": 893,
+      "executed_batches": 893,
+      "fit_seconds": 17.45839717099443,
+      "score_hash": "d9a94db4c4a499830299621bc7e65b73714f1eed12e60ebb5ffc36704d7aa994",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "raw_gradient_groups": 27,
+      "init": "ec420ff4e92c0ffa7c2396e2cb7abac685dd8057e9b549230b31d55912026b3b",
+      "resume_steps": 5
+    },
+    {
+      "contract": {
+        "schema": "strict-633-v1",
+        "pins": "7428a8991730de316f1e32b377657ab871dc23e5f4e8586e4066cd4480179515",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "recipe": "recipe_e99f0b5b1def6f54",
+        "clock": "969bd48751fb3db4d1645dfefa6f845004d29675a7424ebf28fb6175965ba73c",
+        "years": 8,
+        "role": "CLOSE_BUY",
+        "seed": 7,
+        "initial_seed": 34126430447960759,
+        "shuffle_seed": 18923908992931683
+      },
+      "clock_rows": 46043,
+      "train_rows": 988172,
+      "epoch_batches": 1931,
+      "executed_batches": 1931,
+      "fit_seconds": 37.24246514600236,
+      "score_hash": "5d7ad5f3b686444a58e2e679f3a53ee2ff548230a2dcfcb155136794c64f7eaf",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "raw_gradient_groups": 27,
+      "init": "ec420ff4e92c0ffa7c2396e2cb7abac685dd8057e9b549230b31d55912026b3b",
+      "resume_steps": 5
+    },
+    {
+      "contract": {
+        "schema": "strict-633-v1",
+        "pins": "7428a8991730de316f1e32b377657ab871dc23e5f4e8586e4066cd4480179515",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "recipe": "recipe_e99f0b5b1def6f54",
+        "clock": "969bd48751fb3db4d1645dfefa6f845004d29675a7424ebf28fb6175965ba73c",
+        "years": 4,
+        "role": "CLOSE_SELL",
+        "seed": 7,
+        "initial_seed": 11888116895142327,
+        "shuffle_seed": 70631542873473797
+      },
+      "clock_rows": 22004,
+      "train_rows": 436205,
+      "epoch_batches": 852,
+      "executed_batches": 852,
+      "fit_seconds": 13.835559455037583,
+      "score_hash": "4007bfbb21a12f5e969e23e86cac27dcc1e0f983c7d80813134a7399dbdbbf79",
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "raw_gradient_groups": 27,
+      "init": "f2f5afcb131e8b7fe3073a4f994a40ee9f66f884073601c2fc7394330df8f355",
+      "resume_steps": 5
+    },
+    {
+      "contract": {
+        "schema": "strict-633-v1",
+        "pins": "7428a8991730de316f1e32b377657ab871dc23e5f4e8586e4066cd4480179515",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "recipe": "recipe_e99f0b5b1def6f54",
+        "clock": "969bd48751fb3db4d1645dfefa6f845004d29675a7424ebf28fb6175965ba73c",
+        "years": 8,
+        "role": "CLOSE_SELL",
+        "seed": 7,
+        "initial_seed": 11888116895142327,
+        "shuffle_seed": 70631542873473797
+      },
+      "clock_rows": 46043,
+      "train_rows": 990528,
+      "epoch_batches": 1935,
+      "executed_batches": 1935,
+      "fit_seconds": 30.870996187033597,
+      "score_hash": "82937935ff67866650a4a64500a8b03434d87c3d3d0b7231037ad179ad685009",
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "raw_gradient_groups": 27,
+      "init": "f2f5afcb131e8b7fe3073a4f994a40ee9f66f884073601c2fc7394330df8f355",
+      "resume_steps": 5
+    }
+  ],
+  "refusals": {
+    "mixed_label_file": {
+      "error": "source hash mismatch",
+      "optimizer_steps": 0
+    },
+    "mixed_calendar": {
+      "error": "source hash mismatch",
+      "optimizer_steps": 0
+    },
+    "legacy": {
+      "error": "input contract mismatch",
+      "optimizer_steps": 0
+    },
+    "wrong_clock": {
+      "error": "input contract mismatch",
+      "optimizer_steps": 0
+    },
+    "wrong_seed": {
+      "error": "input contract mismatch",
+      "optimizer_steps": 0
+    },
+    "wrong_history": {
+      "error": "input contract mismatch",
+      "optimizer_steps": 0
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "calendar and purge boundary fixtures; not F/W/C parity",
+  "rows": [
+    {
+      "fold": 1,
+      "years": 4,
+      "fit_from": "2020-01-01",
+      "monitor_from": "2024-01-01",
+      "cutoff": "2024-12-30",
+      "fit_days": 1461,
+      "monitor_days": 364
+    },
+    {
+      "fold": 1,
+      "years": 8,
+      "fit_from": "2016-01-01",
+      "monitor_from": "2024-01-01",
+      "cutoff": "2024-12-30",
+      "fit_days": 2922,
+      "monitor_days": 364
+    },
+    {
+      "fold": 2,
+      "years": 4,
+      "fit_from": "2020-01-08",
+      "monitor_from": "2024-01-08",
+      "cutoff": "2025-01-06",
+      "fit_days": 1461,
+      "monitor_days": 364
+    },
+    {
+      "fold": 2,
+      "years": 8,
+      "fit_from": "2016-01-08",
+      "monitor_from": "2024-01-08",
+      "cutoff": "2025-01-06",
+      "fit_days": 2922,
+      "monitor_days": 364
+    }
+  ]
+}
