@@ -35,7 +35,8 @@
     "../635_two_fold_parity/README.md",
     "../636_epoch_evidence/README.md",
     "../637_restore_availability/README.md",
-    "../638_corrected_clock_pair/README.md"
+    "../638_corrected_clock_pair/README.md",
+    "../639_multiseed_preflight/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
@@ -56,6 +57,10 @@
     "Promotion, DEAP or new floating selection"
   ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "event": "639: H4 corrected retrospective seed preflight on actual tensors and labels, all 12 initial states and permutations built; seed 7 matched all four archived E1 initialization/order contracts. Cross-seed shape/refusal tests. No optimizer updates, no B0. Next: persistent epoch/account/selector commit and recovery design for the corrected retrospective runner; no weekly dispatch."
+    },
     {
       "date": "2026-12-10",
       "event": "638: versioned corrected DST tensor/scaler; eight old checkpoint refusals before Adam step; full paired E0/E1 on H4/H8 and eight exactly reproduced original trained states. Monitor actions, equity and trades unchanged; H8 E1 FIT +3.58 USD, two extra entries. No convergence claim. Carry corrected retrospective recipe into B0 preflight, not weekly refits."

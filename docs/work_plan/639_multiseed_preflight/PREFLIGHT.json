@@ -1,0 +1,142 @@
+{
+  "scope": "NON_GOVERNING",
+  "years": 4,
+  "completed_training_epochs": 0,
+  "runs": [
+    {
+      "seed": 7,
+      "shapes": [
+        [
+          22004,
+          13,
+          61
+        ],
+        [
+          5881,
+          13,
+          61
+        ]
+      ],
+      "roles": {
+        "OPEN_BUY": {
+          "contract": "7b3ac9a6fea40b3cfa718f26ed1b36b0a3d4686f468ae51e53bf4a7dd208fa81",
+          "init": "59df963adba9697b5b77a94f15a06e1e495ea3f41a4d71fa374deedc7616a35b",
+          "order": "0beea8935d1595c55ed5bc946ec8518d643c94131d1046436d3f4f86b70a9253",
+          "rows": 69716,
+          "targets": "503360a35aaad694c0ff228302bc3b7215525cf8ed9e2742a2e06bc1daca75b2"
+        },
+        "OPEN_SELL": {
+          "contract": "23c57a8bf17e32cbc74f685168ba81add0cd45626de79cef5c9f4b3d5c9bc10d",
+          "init": "0cbd41838b99b7d1333fe2debc8b0ac5857c5901f2c4d508fb52bd48b8bba1a3",
+          "order": "f41ce9bf6302cc67dfaa4dd831d7ffb545e9b60bf87610700c7aac94241d8d7c",
+          "rows": 69716,
+          "targets": "98a1087da14e600396f9cf15bf807a14dc8fc3598d7422d0d52435f42eaf2c0b"
+        },
+        "CLOSE_BUY": {
+          "contract": "2a3664301579782d431db4c9d245aa361cb50723a0ceef939045b41ec7c7a4e7",
+          "init": "ec420ff4e92c0ffa7c2396e2cb7abac685dd8057e9b549230b31d55912026b3b",
+          "order": "e51cae37c598307318a4508484a6d468a9e7979ba5410e971dff2481e15ff0a2",
+          "rows": 457177,
+          "targets": "399f0e6bd8ba17c73daabf207ef284a74700a6a370b85c2d9e0509a47597ad3d"
+        },
+        "CLOSE_SELL": {
+          "contract": "f4773a95034860f72937870c7806fbc44472d8c768af07a37b15ffc9b95d2b11",
+          "init": "f2f5afcb131e8b7fe3073a4f994a40ee9f66f884073601c2fc7394330df8f355",
+          "order": "cc61e4ae5a2595dc8994d482eaef7a5852fbf502ad3a9b93efd19e49a77973e0",
+          "rows": 436205,
+          "targets": "48f84171584dff3c78596f48aa9585f87348334e6154df12c19b2fa3a24ed1cc"
+        }
+      }
+    },
+    {
+      "seed": 19,
+      "shapes": [
+        [
+          22004,
+          13,
+          61
+        ],
+        [
+          5881,
+          13,
+          61
+        ]
+      ],
+      "roles": {
+        "OPEN_BUY": {
+          "contract": "1cec3ba5eb91adebe5017a4a89e4ded21e3f56258f9763be4c7cb5951fe0b537",
+          "init": "10540575b9e49e670638cc5f5f9c91f4b566793daddc45945a5724a63becff6e",
+          "order": "714bbb2bf4ed66f7344e3577f579d3674f88e7f35bf11b2fe5d9504b8e46914f",
+          "rows": 69716,
+          "targets": "503360a35aaad694c0ff228302bc3b7215525cf8ed9e2742a2e06bc1daca75b2"
+        },
+        "OPEN_SELL": {
+          "contract": "5a88d7b3d20ed00b6527bd8dee838b98d0c2894637fe94bfea59f3ecdaabe9c5",
+          "init": "22f1ccd41932805d41af363daf43ad960a8f61f1aca09705c8fb35a04b0b63a2",
+          "order": "92a7ace869676b7f4eba4fff86fa3d4f659a16f59fc807d01ab8f875a5373817",
+          "rows": 69716,
+          "targets": "98a1087da14e600396f9cf15bf807a14dc8fc3598d7422d0d52435f42eaf2c0b"
+        },
+        "CLOSE_BUY": {
+          "contract": "d862c89277c3d1337c8ff0efd17b19d1a3e56eaa66c146b5cdc5566c2c5c3353",
+          "init": "20a66869e16b389996cf8cbbce801276fc38ef31ea2f227954a5b915bdc9a75a",
+          "order": "70bbb070c99c8e51fda7fa53a6aa550f38a493c15a9a233f614cef28cefba5ff",
+          "rows": 457177,
+          "targets": "399f0e6bd8ba17c73daabf207ef284a74700a6a370b85c2d9e0509a47597ad3d"
+        },
+        "CLOSE_SELL": {
+          "contract": "c170ed503623712822d3b861401860a5efcf8de35fb021dde2b6b8dc2b630ed0",
+          "init": "7f676dab2a92ed654d2e8f08e89ced5a387730ba99a6961a62cfe1764ecd1050",
+          "order": "2f113d9d70176d34b91d15488d87c06a7cb628f5e4f2f589a61ec141c372140b",
+          "rows": 436205,
+          "targets": "48f84171584dff3c78596f48aa9585f87348334e6154df12c19b2fa3a24ed1cc"
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "shapes": [
+        [
+          22004,
+          13,
+          61
+        ],
+        [
+          5881,
+          13,
+          61
+        ]
+      ],
+      "roles": {
+        "OPEN_BUY": {
+          "contract": "ebd20de0402fd84527ab319b04726ebc7adde5fe85a7f7a5e1348a15c245d4d7",
+          "init": "778f4c6e3e37e48ff844a40ad4e3c05761f833329cb4efab6df046b20be4387c",
+          "order": "3edee9d4d2aac3bf3654812537162eea5302ae42ed8d5378df0321062d32095e",
+          "rows": 69716,
+          "targets": "503360a35aaad694c0ff228302bc3b7215525cf8ed9e2742a2e06bc1daca75b2"
+        },
+        "OPEN_SELL": {
+          "contract": "aa82e26febfd701db38e19df3a562cabeda24184b30be7f742bc4bca031c560b",
+          "init": "73db426d106a780469999f4955e9bbe3d5e6b0e44f7a55c433092f3d92128943",
+          "order": "4722d53a98dca67880127d61874be5f1c1f70d5a6d27faa47de42afecfaef66a",
+          "rows": 69716,
+          "targets": "98a1087da14e600396f9cf15bf807a14dc8fc3598d7422d0d52435f42eaf2c0b"
+        },
+        "CLOSE_BUY": {
+          "contract": "daf1342689928a6be88721b270c2348beecb96bacb6cbea0c76b523366538a50",
+          "init": "04e2e2ef328b29c490a70135a3967eb6da3651e4ca361a8ad87f035122f716d0",
+          "order": "acb1ebf420fd0cf012ff61f51f230598a4d9c2d90e5d91efc96dbfeab0265766",
+          "rows": 457177,
+          "targets": "399f0e6bd8ba17c73daabf207ef284a74700a6a370b85c2d9e0509a47597ad3d"
+        },
+        "CLOSE_SELL": {
+          "contract": "43045f3f8aaead87495c58bd112002b732c2eff8b0c8263fc28ef6eb98885111",
+          "init": "717a1f132e4d4dd216346ec03f3b971a24cb8fdd4fc84c628b03569fee6b64a5",
+          "order": "94d878e979f1d3ee8277904e6cfd90e06c4db3db55e6494d3cafee133d2125d1",
+          "rows": 436205,
+          "targets": "48f84171584dff3c78596f48aa9585f87348334e6154df12c19b2fa3a24ed1cc"
+        }
+      }
+    }
+  ]
+}
