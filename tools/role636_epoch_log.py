@@ -55,28 +55,34 @@ def account_pair(pair):
             np.testing.assert_array_equal(z["time"],t);values.append(z["scores"]);means.append(z["means"])
         if e and digest(values[-1][t<MON])!=arc["score_hash"]:raise ValueError("foreign weights or scores")
         roles[role]=r
+    splits=native_books(t,values,means,ref["splits"],REAL if y==4 else JOINED,REAL,RISK,bool(e))
+    return y,e,dict(years=y,epoch=e,seed=7,roles=roles,splits=splits,
+                    quartet=key({r:roles[r]["checkpoint"] for r in ROLES}))
+
+
+def native_books(t,values,means,references,fit_market,monitor_market,risk,require_identical):
+    native.TS=t
     splits={}
-    for s,market in (("fit",REAL if y==4 else JOINED),("monitor",REAL)):
-        original=ref["splits"][s];interval=original["interval"];want=t[t<MON] if s=="fit" else t[t>=MON]
+    for s,market in (("fit",fit_market),("monitor",monitor_market)):
+        original=references[s];interval=original["interval"];want=t[t<MON] if s=="fit" else t[t>=MON]
         v=market.inputs;mask=np.isin(v.row_ts_ns,want)
         np.testing.assert_array_equal(v.row_ts_ns[mask],want)
         market.inputs=replace(v,valid=mask)
         observed=[];trades=[];sides={};extra={}
         def trace(ts,eq):extra.update(weekly(ts,eq,interval))
-        book=native.account(market,RISK,interval,values,means,sides,trades,observed,trace)
+        book=native.account(market,risk,interval,values,means,sides,trades,observed,trace)
         if extra["equity_sha256"]!=book["equity_sha256"]:raise ValueError("different equity series")
         if trades:_,costs=summarize(trades,book["net_usd"])
         elif book["entries"]==0 and book["net_usd"]==0:costs=dict(ledger_sha256=key([]))
         else:raise ValueError("unbalanced ledger")
         book.update(**costs,input_clock=digest(want),consulted_clock=digest(np.asarray(observed,np.int64)))
-        if any(book[k]!=original[k] for k in ("input_clock","consulted_clock")) or (e and book!=original):
+        if any(book[k]!=original[k] for k in ("input_clock","consulted_clock")) or (require_identical and book!=original):
             raise ValueError("native account mismatch")
         days=(date.fromisoformat(interval[1])-date.fromisoformat(interval[0])).days
         splits[s]=dict(**book,weekly_sharpe=extra["weekly_sharpe"],weekly_returns=extra["weekly_returns"],
                        sides=sides,entries_week=7*book["entries"]/days,return_pct=book["net_usd"]/100,
                        annual_pp=100*((1+book["net_usd"]/10000)**(365.2425/days)-1))
-    return y,e,dict(years=y,epoch=e,seed=7,roles=roles,splits=splits,
-                    quartet=key({r:roles[r]["checkpoint"] for r in ROLES}))
+    return splits
 
 
 def main(dest,base):

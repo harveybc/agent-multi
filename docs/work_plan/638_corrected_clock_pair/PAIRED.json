@@ -1,0 +1,493 @@
+{
+  "convergence": "not_evaluable_from_E0_E1",
+  "results": {
+    "4": {
+      "0": {
+        "comparison": {
+          "fit": {
+            "annual_pp": [
+              -47.29018750888551,
+              -47.29018750888551
+            ],
+            "dd_pct": [
+              92.53907503696462,
+              92.53907503696462
+            ],
+            "entries": [
+              3867,
+              3867
+            ],
+            "gross_usd": [
+              -1124.8540799982427,
+              -1124.8540799982427
+            ],
+            "net_usd": [
+              -9228.131989998235,
+              -9228.131989998235
+            ],
+            "return_pct": [
+              -92.28131989998235,
+              -92.28131989998235
+            ],
+            "weekly_sharpe": [
+              -3.1912560921862942,
+              -3.1912560921862942
+            ]
+          },
+          "monitor": {
+            "annual_pp": [
+              -39.11743205335794,
+              -39.11743205335794
+            ],
+            "dd_pct": [
+              39.30937102254342,
+              39.30937102254342
+            ],
+            "entries": [
+              646,
+              646
+            ],
+            "gross_usd": [
+              -623.1828599993554,
+              -623.1828599993554
+            ],
+            "net_usd": [
+              -3901.457079999368,
+              -3901.457079999368
+            ],
+            "return_pct": [
+              -39.01457079999368,
+              -39.01457079999368
+            ],
+            "weekly_sharpe": [
+              -3.486410368299163,
+              -3.486410368299163
+            ]
+          }
+        },
+        "exact_book_hashes": {
+          "fit": {
+            "actions_sha256": true,
+            "equity_sha256": true,
+            "ledger_sha256": true
+          },
+          "monitor": {
+            "actions_sha256": true,
+            "equity_sha256": true,
+            "ledger_sha256": true
+          }
+        },
+        "monitor_logit_deltas": {
+          "CLOSE_BUY": {
+            "changed_ticks": 5881,
+            "max_abs": 5.950033664703369e-05,
+            "mean_abs": 1.4853897285811593e-07,
+            "ticks": 5881
+          },
+          "CLOSE_SELL": {
+            "changed_ticks": 5881,
+            "max_abs": 9.989738464355469e-05,
+            "mean_abs": 3.1702106716730496e-07,
+            "ticks": 5881
+          },
+          "OPEN_BUY": {
+            "changed_ticks": 5788,
+            "max_abs": 5.035102367401123e-05,
+            "mean_abs": 2.1403537905757433e-07,
+            "ticks": 5881
+          },
+          "OPEN_SELL": {
+            "changed_ticks": 5846,
+            "max_abs": 5.0887465476989746e-05,
+            "mean_abs": 2.411036833562052e-07,
+            "ticks": 5881
+          }
+        }
+      },
+      "1": {
+        "comparison": {
+          "fit": {
+            "annual_pp": [
+              -51.22021165452052,
+              -51.22021165452052
+            ],
+            "dd_pct": [
+              94.64710981682572,
+              94.64710981682572
+            ],
+            "entries": [
+              6561,
+              6561
+            ],
+            "gross_usd": [
+              -1469.2496099989924,
+              -1469.2496099989924
+            ],
+            "net_usd": [
+              -9433.846704998987,
+              -9433.846704998987
+            ],
+            "return_pct": [
+              -94.33846704998987,
+              -94.33846704998987
+            ],
+            "weekly_sharpe": [
+              -4.471463328128051,
+              -4.471463328128051
+            ]
+          },
+          "monitor": {
+            "annual_pp": [
+              -49.782274000900195,
+              -49.782274000900195
+            ],
+            "dd_pct": [
+              50.16283346012882,
+              50.16283346012882
+            ],
+            "entries": [
+              1683,
+              1683
+            ],
+            "gross_usd": [
+              192.5928950007249,
+              192.5928950007249
+            ],
+            "net_usd": [
+              -4966.446579999272,
+              -4966.446579999272
+            ],
+            "return_pct": [
+              -49.66446579999272,
+              -49.66446579999272
+            ],
+            "weekly_sharpe": [
+              -5.799661296013229,
+              -5.799661296013229
+            ]
+          }
+        },
+        "exact_book_hashes": {
+          "fit": {
+            "actions_sha256": true,
+            "equity_sha256": true,
+            "ledger_sha256": true
+          },
+          "monitor": {
+            "actions_sha256": true,
+            "equity_sha256": true,
+            "ledger_sha256": true
+          }
+        },
+        "monitor_logit_deltas": {
+          "CLOSE_BUY": {
+            "changed_ticks": 5881,
+            "max_abs": 0.03606557846069336,
+            "mean_abs": 0.00035221391759437,
+            "ticks": 5881
+          },
+          "CLOSE_SELL": {
+            "changed_ticks": 5881,
+            "max_abs": 0.03173840045928955,
+            "mean_abs": 0.0003225825629504678,
+            "ticks": 5881
+          },
+          "OPEN_BUY": {
+            "changed_ticks": 5881,
+            "max_abs": 0.0013349056243896484,
+            "mean_abs": 9.395960003233872e-06,
+            "ticks": 5881
+          },
+          "OPEN_SELL": {
+            "changed_ticks": 5881,
+            "max_abs": 0.0005216598510742188,
+            "mean_abs": 3.3904360459990453e-06,
+            "ticks": 5881
+          }
+        }
+      }
+    },
+    "8": {
+      "0": {
+        "comparison": {
+          "fit": {
+            "annual_pp": [
+              -48.512714859246664,
+              -48.512714859246664
+            ],
+            "dd_pct": [
+              99.55096215955689,
+              99.55096215955689
+            ],
+            "entries": [
+              7743,
+              7743
+            ],
+            "gross_usd": [
+              -494.6822949978738,
+              -494.6822949978738
+            ],
+            "net_usd": [
+              -9950.619829997864,
+              -9950.619829997864
+            ],
+            "return_pct": [
+              -99.50619829997864,
+              -99.50619829997864
+            ],
+            "weekly_sharpe": [
+              -3.379902497773381,
+              -3.379902497773381
+            ]
+          },
+          "monitor": {
+            "annual_pp": [
+              -39.11294594523963,
+              -39.11294594523963
+            ],
+            "dd_pct": [
+              39.30491721595484,
+              39.30491721595484
+            ],
+            "entries": [
+              646,
+              646
+            ],
+            "gross_usd": [
+              -620.7798999993505,
+              -620.7798999993505
+            ],
+            "net_usd": [
+              -3901.0092399993655,
+              -3901.0092399993655
+            ],
+            "return_pct": [
+              -39.01009239999365,
+              -39.01009239999365
+            ],
+            "weekly_sharpe": [
+              -3.4863430203938215,
+              -3.4863430203938215
+            ]
+          }
+        },
+        "exact_book_hashes": {
+          "fit": {
+            "actions_sha256": true,
+            "equity_sha256": true,
+            "ledger_sha256": true
+          },
+          "monitor": {
+            "actions_sha256": true,
+            "equity_sha256": true,
+            "ledger_sha256": true
+          }
+        },
+        "monitor_logit_deltas": {
+          "CLOSE_BUY": {
+            "changed_ticks": 5881,
+            "max_abs": 5.950033664703369e-05,
+            "mean_abs": 1.4853897285811593e-07,
+            "ticks": 5881
+          },
+          "CLOSE_SELL": {
+            "changed_ticks": 5881,
+            "max_abs": 9.989738464355469e-05,
+            "mean_abs": 3.1702106716730496e-07,
+            "ticks": 5881
+          },
+          "OPEN_BUY": {
+            "changed_ticks": 5788,
+            "max_abs": 5.035102367401123e-05,
+            "mean_abs": 2.1403537905757433e-07,
+            "ticks": 5881
+          },
+          "OPEN_SELL": {
+            "changed_ticks": 5846,
+            "max_abs": 5.0887465476989746e-05,
+            "mean_abs": 2.411036833562052e-07,
+            "ticks": 5881
+          }
+        }
+      },
+      "1": {
+        "comparison": {
+          "fit": {
+            "annual_pp": [
+              -17.709276083373517,
+              -17.69176861293442
+            ],
+            "dd_pct": [
+              79.50118429237807,
+              79.46626959890581
+            ],
+            "entries": [
+              3588,
+              3590
+            ],
+            "gross_usd": [
+              848.3056850015852,
+              858.3397050015855
+            ],
+            "net_usd": [
+              -7897.223294998416,
+              -7893.641604998387
+            ],
+            "return_pct": [
+              -78.97223294998416,
+              -78.93641604998388
+            ],
+            "weekly_sharpe": [
+              -2.5863361876550752,
+              -2.5833839727773227
+            ]
+          },
+          "monitor": {
+            "annual_pp": [
+              -45.16103554504378,
+              -45.16103554504378
+            ],
+            "dd_pct": [
+              45.66411419999453,
+              45.66411419999453
+            ],
+            "entries": [
+              898,
+              898
+            ],
+            "gross_usd": [
+              -1123.608824999424,
+              -1123.608824999424
+            ],
+            "net_usd": [
+              -4504.8845099994505,
+              -4504.8845099994505
+            ],
+            "return_pct": [
+              -45.04884509999451,
+              -45.04884509999451
+            ],
+            "weekly_sharpe": [
+              -7.15575542173677,
+              -7.15575542173677
+            ]
+          }
+        },
+        "exact_book_hashes": {
+          "fit": {
+            "actions_sha256": false,
+            "equity_sha256": false,
+            "ledger_sha256": false
+          },
+          "monitor": {
+            "actions_sha256": true,
+            "equity_sha256": true,
+            "ledger_sha256": true
+          }
+        },
+        "monitor_logit_deltas": {
+          "CLOSE_BUY": {
+            "changed_ticks": 5881,
+            "max_abs": 0.017780542373657227,
+            "mean_abs": 0.00038430296204934464,
+            "ticks": 5881
+          },
+          "CLOSE_SELL": {
+            "changed_ticks": 5881,
+            "max_abs": 0.007669687271118164,
+            "mean_abs": 0.0002703433068322841,
+            "ticks": 5881
+          },
+          "OPEN_BUY": {
+            "changed_ticks": 5881,
+            "max_abs": 0.0015633106231689453,
+            "mean_abs": 1.1584040077136825e-05,
+            "ticks": 5881
+          },
+          "OPEN_SELL": {
+            "changed_ticks": 5881,
+            "max_abs": 0.00046557188034057617,
+            "mean_abs": 5.957498687847275e-06,
+            "ticks": 5881
+          }
+        }
+      }
+    }
+  },
+  "retrained_control_receipts": [
+    {
+      "checkpoint": "97de8fd96bf2dfb6a889744a4bc0d7cbacaa167e9b18518a044792a6b0b1d148",
+      "full_state_identical": true,
+      "role": "OPEN_BUY",
+      "score_hash": "a2f129e5594f0e52ff9298db4ff1a2b863400ec0c955ac833a6a0c87041c434c",
+      "steps": 137,
+      "visits": 69716,
+      "years": 4
+    },
+    {
+      "checkpoint": "acf9f0d01ef3925e463ee03d86456d8830067e7cd87c2908d500f2aaabba8f72",
+      "full_state_identical": true,
+      "role": "OPEN_SELL",
+      "score_hash": "3ad4e4cd8e0f8d29dd107ee807abe50deec30ab01cb7b4faba45536057931be0",
+      "steps": 137,
+      "visits": 69716,
+      "years": 4
+    },
+    {
+      "checkpoint": "96b1ea34c0937b4e1968b1dbead0b495ad83634aef970794d9241284224a6dba",
+      "full_state_identical": true,
+      "role": "CLOSE_BUY",
+      "score_hash": "d9a94db4c4a499830299621bc7e65b73714f1eed12e60ebb5ffc36704d7aa994",
+      "steps": 893,
+      "visits": 457177,
+      "years": 4
+    },
+    {
+      "checkpoint": "b0c868c3ea86856d650c3be70f281045d7362470577cb1507eff12be79b4b3ca",
+      "full_state_identical": true,
+      "role": "CLOSE_SELL",
+      "score_hash": "4007bfbb21a12f5e969e23e86cac27dcc1e0f983c7d80813134a7399dbdbbf79",
+      "steps": 852,
+      "visits": 436205,
+      "years": 4
+    },
+    {
+      "checkpoint": "8c81de6aaf5c802eae7263e244cf536a067b68a9c956a87afa994b140f3ad7c1",
+      "full_state_identical": true,
+      "role": "OPEN_BUY",
+      "score_hash": "057d6dcd6d20a8a94f06c0186525050c260c570905c84453a68488ed1415cfbb",
+      "steps": 286,
+      "visits": 145988,
+      "years": 8
+    },
+    {
+      "checkpoint": "376693ee0aec41ee4ef52b69e1e3bde7592b5ed49fb4dcfc268d5ee1df99b340",
+      "full_state_identical": true,
+      "role": "OPEN_SELL",
+      "score_hash": "b3f5a1242c1fcc567ad48786ddc2abe2b672798e0e962c191df2112f0a65ab86",
+      "steps": 286,
+      "visits": 145988,
+      "years": 8
+    },
+    {
+      "checkpoint": "1a066f2ba285e2c4a3ac66c077e8dde3b54278e63c4021f751ddd98eb5b91999",
+      "full_state_identical": true,
+      "role": "CLOSE_BUY",
+      "score_hash": "5d7ad5f3b686444a58e2e679f3a53ee2ff548230a2dcfcb155136794c64f7eaf",
+      "steps": 1931,
+      "visits": 988172,
+      "years": 8
+    },
+    {
+      "checkpoint": "95f62939f7ba57662b44b5960732d6dc36535ad9f5b2bd424ba465299335bbfd",
+      "full_state_identical": true,
+      "role": "CLOSE_SELL",
+      "score_hash": "82937935ff67866650a4a64500a8b03434d87c3d3d0b7231037ad179ad685009",
+      "steps": 1935,
+      "visits": 990528,
+      "years": 8
+    }
+  ],
+  "seed": 7,
+  "source": "45606c2f16d6c69ddd3ba3e8e55b0d3e94b6ac9e7b64f680ef5e77aac76be160"
+}
