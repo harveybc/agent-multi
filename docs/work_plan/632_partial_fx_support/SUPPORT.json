@@ -1,0 +1,46 @@
+{
+  "stats": {
+    "prefix": {
+      "total": 24040,
+      "direct": 1,
+      "warmup_only": 0,
+      "strict_kept": 24039,
+      "all_affected": 1,
+      "from_631": 1,
+      "extra_only": 0,
+      "retained_tensor_sha256": "67dc88426891582e9517032f7b4d01251cee2958d8878058f653104842bbae4f",
+      "retained_clock_sha256": "4956b081b8204cbcc7c413cc4e940c961cb690ed9366698e5d02d54985581d4e"
+    },
+    "common": {
+      "total": 24026,
+      "direct": 104,
+      "warmup_only": 1918,
+      "strict_kept": 22004,
+      "all_affected": 2022,
+      "from_631": 2022,
+      "extra_only": 0,
+      "retained_tensor_sha256": "825a970629d7212b31292b9a936f7ff2cdf994cf5cb99a097e2053425fa38f29",
+      "retained_clock_sha256": "6928856b8774621db71078267db72ee40452fa72fdfd7e0886d900be9f594d46"
+    },
+    "monitor": {
+      "total": 6162,
+      "direct": 13,
+      "warmup_only": 268,
+      "strict_kept": 5881,
+      "all_affected": 281,
+      "from_631": 281,
+      "extra_only": 0,
+      "retained_tensor_sha256": "23827ebc78bf835a796e9d8e428abc17627f029e203b6746705894776516ac03",
+      "retained_clock_sha256": "473bf8e6445ead12fb8174178a1335d9acbd312b475ecd91f9c3e04273aea1d2"
+    }
+  },
+  "new_upstream_hours": {
+    "audusd": [],
+    "gbpusd": [],
+    "usdchf": [],
+    "usdjpy": []
+  },
+  "full_tensor_exact": true,
+  "original_h8_sha256": "a3bd18f10894618e7ecba0bba15d593dedf7755d78f84fad762c8239434f54b2",
+  "rule": "both finite M30 and OHLC parity in every one of the 257 bars for all 13 slots and all 4 crosses"
+}

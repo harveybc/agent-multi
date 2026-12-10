@@ -28,7 +28,8 @@
     "../628_h8_admission/README.md",
     "../629_pre2016_risk/README.md",
     "../630_paired_wiring/README.md",
-    "../631_paired_books/README.md"
+    "../631_paired_books/README.md",
+    "../632_partial_fx_support/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",

@@ -1,0 +1,679 @@
+{
+  "scope": "frozen paired clock sensitivity; not training",
+  "projection": [
+    {
+      "role": "OPEN_BUY",
+      "years": 4,
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "full_scores_bit_exact": true,
+      "compact_max_abs": 3.5762786865234375e-07,
+      "compact_changed_scalars": 631,
+      "score_sha256": "8a9ff32b29fb9401250c43e021e9c3c1f975756870fb184ff9817151283b8885"
+    },
+    {
+      "role": "OPEN_BUY",
+      "years": 8,
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "full_scores_bit_exact": true,
+      "compact_max_abs": 3.5762786865234375e-07,
+      "compact_changed_scalars": 513,
+      "score_sha256": "19c1753dea58cb24d905f8b1e1e435d946e18818669ba1dee769cdbc42b2f54a"
+    },
+    {
+      "role": "OPEN_SELL",
+      "years": 4,
+      "device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "full_scores_bit_exact": true,
+      "compact_max_abs": 3.5762786865234375e-07,
+      "compact_changed_scalars": 1378,
+      "score_sha256": "5ad7eb12276ad4c738b643c82067f82aef9e1a7d203d549933320bca4ae2a23f"
+    },
+    {
+      "role": "OPEN_SELL",
+      "years": 8,
+      "device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "full_scores_bit_exact": true,
+      "compact_max_abs": 3.5762786865234375e-07,
+      "compact_changed_scalars": 529,
+      "score_sha256": "89cdc78bb3c992d4e41169dc7900afa1e12e5e43f894e9b42d605e3fcd78b9b7"
+    },
+    {
+      "role": "CLOSE_BUY",
+      "years": 4,
+      "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "full_scores_bit_exact": true,
+      "compact_max_abs": 2.86102294921875e-06,
+      "compact_changed_scalars": 5427,
+      "score_sha256": "dabc72f3f128717880d8c61c6c6ef5569bfe77d9e99698c7c6292673eff96e3c"
+    },
+    {
+      "role": "CLOSE_BUY",
+      "years": 8,
+      "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "full_scores_bit_exact": true,
+      "compact_max_abs": 3.814697265625e-06,
+      "compact_changed_scalars": 5809,
+      "score_sha256": "e6a8d758080c12fd846abfbff10b6c89636fbe2def6248b8f752d71880c5b4e3"
+    },
+    {
+      "role": "CLOSE_SELL",
+      "years": 4,
+      "device": "NVIDIA GeForce RTX 5090",
+      "full_scores_bit_exact": true,
+      "compact_max_abs": 2.86102294921875e-06,
+      "compact_changed_scalars": 5904,
+      "score_sha256": "d385f94a696b991c1904713af2e49e9577eb6c6fc412c1143efafe922579879d"
+    },
+    {
+      "role": "CLOSE_SELL",
+      "years": 8,
+      "device": "NVIDIA GeForce RTX 5090",
+      "full_scores_bit_exact": true,
+      "compact_max_abs": 2.86102294921875e-06,
+      "compact_changed_scalars": 6337,
+      "score_sha256": "a9aa250130314de40f1e8d67f51f3a70df49dbda9a2b3a724ed02e7fad05d8fc"
+    }
+  ],
+  "compact_ledger_exact": {
+    "4": true,
+    "8": true
+  },
+  "books": {
+    "4": {
+      "original": {
+        "fit": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 560,
+          "net_usd": -1428.171364999609,
+          "dd_pct": 17.836506799722194,
+          "equity_sha256": "7460356ef7e1b0775529143455e662829688dd1c78b14e41ab7ebb3dd2e6c3f4",
+          "actions_sha256": "81261219531b43109473a896d0441d0ff956bf8ce08663c6ebbfea764c3a5a3b",
+          "ledger_sha256": "109cb3af55316af5975231af5a36b9a091612c565be634a915f736f470f8df60",
+          "reasons": {
+            "AGENT_CLOSE": 429,
+            "SL": 45,
+            "TP": 22,
+            "FORCED_FLAT": 64
+          },
+          "spread_usd": 847.814145,
+          "commission_usd": 1010.82303,
+          "slippage_usd": 601.6645100000001,
+          "financing_usd": 14.933924999999999,
+          "gross_usd": 1047.0642450003975,
+          "sides": {
+            "buy": {
+              "entries": 410,
+              "wins": 139,
+              "net_usd": -1371.2672299997485
+            },
+            "sell": {
+              "entries": 150,
+              "wins": 61,
+              "net_usd": -56.90413499985416
+            }
+          }
+        },
+        "monitor": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 206,
+          "net_usd": -545.4041449998804,
+          "dd_pct": 6.46382206235362,
+          "equity_sha256": "609f3f9895f6d0e7b768bbb1ee73dcecdfa503af824123aa1090978030255e98",
+          "actions_sha256": "2d4dc56f510de5efe8d78cdfa1b863988137b888829a5430e6c6a482c9902718",
+          "ledger_sha256": "50632d9fc5eab6506fd951edf25ceb9a02a3b7550ddb9ddce47af554f54935ed",
+          "reasons": {
+            "AGENT_CLOSE": 167,
+            "FORCED_FLAT": 24,
+            "TP": 4,
+            "SL": 11
+          },
+          "spread_usd": 331.0199,
+          "commission_usd": 409.98559,
+          "slippage_usd": 241.01993000000002,
+          "financing_usd": -14.924425,
+          "gross_usd": 421.6968500001324,
+          "sides": {
+            "buy": {
+              "entries": 64,
+              "wins": 19,
+              "net_usd": -462.7245399999228
+            },
+            "sell": {
+              "entries": 142,
+              "wins": 53,
+              "net_usd": -82.67960499994483
+            }
+          }
+        }
+      },
+      "direct": {
+        "fit": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 557,
+          "net_usd": -1473.5322599996289,
+          "dd_pct": 18.27131367198228,
+          "equity_sha256": "2aa91858d688ed209b553889c5d55d620ebc5a6db42b60ff26e82a1adb7f609a",
+          "actions_sha256": "6dde7953e75bf5e299dc4be76bf6e740ac98a50bf7b501c491051ffe8cfa962a",
+          "ledger_sha256": "fffccba37726c6f1fe578fa9e1bdee48429b7f462a3ac3b04a444fe195d009fd",
+          "reasons": {
+            "AGENT_CLOSE": 426,
+            "SL": 45,
+            "TP": 22,
+            "FORCED_FLAT": 64
+          },
+          "spread_usd": 844.00183,
+          "commission_usd": 1003.99439,
+          "slippage_usd": 597.6762,
+          "financing_usd": 14.87866,
+          "gross_usd": 987.0188200003884,
+          "sides": {
+            "buy": {
+              "entries": 408,
+              "wins": 137,
+              "net_usd": -1394.9880399997521
+            },
+            "sell": {
+              "entries": 149,
+              "wins": 60,
+              "net_usd": -78.54421999985956
+            }
+          }
+        },
+        "monitor": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 206,
+          "net_usd": -545.4041449998804,
+          "dd_pct": 6.46382206235362,
+          "equity_sha256": "609f3f9895f6d0e7b768bbb1ee73dcecdfa503af824123aa1090978030255e98",
+          "actions_sha256": "2d4dc56f510de5efe8d78cdfa1b863988137b888829a5430e6c6a482c9902718",
+          "ledger_sha256": "50632d9fc5eab6506fd951edf25ceb9a02a3b7550ddb9ddce47af554f54935ed",
+          "reasons": {
+            "AGENT_CLOSE": 167,
+            "FORCED_FLAT": 24,
+            "TP": 4,
+            "SL": 11
+          },
+          "spread_usd": 331.0199,
+          "commission_usd": 409.98559,
+          "slippage_usd": 241.01993000000002,
+          "financing_usd": -14.924425,
+          "gross_usd": 421.6968500001324,
+          "sides": {
+            "buy": {
+              "entries": 64,
+              "wins": 19,
+              "net_usd": -462.7245399999228
+            },
+            "sell": {
+              "entries": 142,
+              "wins": 53,
+              "net_usd": -82.67960499994483
+            }
+          }
+        }
+      },
+      "strict": {
+        "fit": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 506,
+          "net_usd": -1254.5705899996792,
+          "dd_pct": 16.16883229039603,
+          "equity_sha256": "081e51414e4ddbba6b7068288e10645524bb67668911dd76253133e4978d18ff",
+          "actions_sha256": "4c2aab209757ce833c1bb77f3400210cd6233c32d454ce13ddaafd8ce3e7be3d",
+          "ledger_sha256": "e487c9b8f16564b8974b2036477fed81bd8fe3c0933348e916edbbf81178a399",
+          "reasons": {
+            "AGENT_CLOSE": 386,
+            "SL": 40,
+            "TP": 22,
+            "FORCED_FLAT": 58
+          },
+          "spread_usd": 779.702245,
+          "commission_usd": 918.08444,
+          "slippage_usd": 544.7771,
+          "financing_usd": 15.948149999999998,
+          "gross_usd": 1003.941345000336,
+          "sides": {
+            "buy": {
+              "entries": 379,
+              "wins": 124,
+              "net_usd": -1255.8728499997735
+            },
+            "sell": {
+              "entries": 127,
+              "wins": 52,
+              "net_usd": 1.302260000109586
+            }
+          }
+        },
+        "monitor": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 201,
+          "net_usd": -541.8076549998787,
+          "dd_pct": 6.4282412788119085,
+          "equity_sha256": "ff03f7f385f309e719fbbe8c08a4aaff21f3eda370a5ae99cf1f268d62135758",
+          "actions_sha256": "f22b03eac7abc4387963c78c7600a8b9add44188c6fd828edbaf011ea4495977",
+          "ledger_sha256": "31caf88970da9eb5e11c7286f160a06f246f9c189a39d9467eeb7cc2dda4af19",
+          "reasons": {
+            "AGENT_CLOSE": 162,
+            "FORCED_FLAT": 24,
+            "TP": 4,
+            "SL": 11
+          },
+          "spread_usd": 325.281495,
+          "commission_usd": 402.05263,
+          "slippage_usd": 236.48771000000002,
+          "financing_usd": -16.474854999999998,
+          "gross_usd": 405.53932500013394,
+          "sides": {
+            "buy": {
+              "entries": 59,
+              "wins": 17,
+              "net_usd": -459.1280499999212
+            },
+            "sell": {
+              "entries": 142,
+              "wins": 53,
+              "net_usd": -82.67960499994483
+            }
+          }
+        }
+      },
+      "rerun": {
+        "fit": {
+          "interval": [
+            "2020-01-01",
+            "2024-01-01"
+          ],
+          "bars": 24894,
+          "entries": 506,
+          "net_usd": -1254.5705899996792,
+          "dd_pct": 16.16883229039603,
+          "equity_sha256": "081e51414e4ddbba6b7068288e10645524bb67668911dd76253133e4978d18ff",
+          "actions_sha256": "4c2aab209757ce833c1bb77f3400210cd6233c32d454ce13ddaafd8ce3e7be3d",
+          "ledger_sha256": "e487c9b8f16564b8974b2036477fed81bd8fe3c0933348e916edbbf81178a399",
+          "reasons": {
+            "AGENT_CLOSE": 386,
+            "SL": 40,
+            "TP": 22,
+            "FORCED_FLAT": 58
+          },
+          "spread_usd": 779.702245,
+          "commission_usd": 918.08444,
+          "slippage_usd": 544.7771,
+          "financing_usd": 15.948149999999998,
+          "gross_usd": 1003.941345000336,
+          "sides": {
+            "buy": {
+              "entries": 379,
+              "wins": 124,
+              "net_usd": -1255.8728499997735
+            },
+            "sell": {
+              "entries": 127,
+              "wins": 52,
+              "net_usd": 1.302260000109586
+            }
+          }
+        },
+        "monitor": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 201,
+          "net_usd": -541.8076549998787,
+          "dd_pct": 6.4282412788119085,
+          "equity_sha256": "ff03f7f385f309e719fbbe8c08a4aaff21f3eda370a5ae99cf1f268d62135758",
+          "actions_sha256": "f22b03eac7abc4387963c78c7600a8b9add44188c6fd828edbaf011ea4495977",
+          "ledger_sha256": "31caf88970da9eb5e11c7286f160a06f246f9c189a39d9467eeb7cc2dda4af19",
+          "reasons": {
+            "AGENT_CLOSE": 162,
+            "FORCED_FLAT": 24,
+            "TP": 4,
+            "SL": 11
+          },
+          "spread_usd": 325.281495,
+          "commission_usd": 402.05263,
+          "slippage_usd": 236.48771000000002,
+          "financing_usd": -16.474854999999998,
+          "gross_usd": 405.53932500013394,
+          "sides": {
+            "buy": {
+              "entries": 59,
+              "wins": 17,
+              "net_usd": -459.1280499999212
+            },
+            "sell": {
+              "entries": 142,
+              "wins": 53,
+              "net_usd": -82.67960499994483
+            }
+          }
+        }
+      }
+    },
+    "8": {
+      "original": {
+        "fit": {
+          "interval": [
+            "2016-01-01",
+            "2024-01-01"
+          ],
+          "bars": 49548,
+          "entries": 5242,
+          "net_usd": -8958.267414998587,
+          "dd_pct": 89.87194504347559,
+          "equity_sha256": "f55600e0c856074a06702b2415fc2e24589180c60365dc2fa21a8c6eb05dfe1a",
+          "actions_sha256": "b81c537f8e99c3b0109b0c1dc6eb8c101c857d2ece73925130a00f68a043d805",
+          "ledger_sha256": "fbc3ed7b285b1eb3320ea63783c0ac2fd5ad4a9c2efbf895952354f170120606",
+          "reasons": {
+            "AGENT_CLOSE": 3894,
+            "SL": 811,
+            "TP": 294,
+            "FORCED_FLAT": 243
+          },
+          "spread_usd": 3244.028,
+          "commission_usd": 3801.82915,
+          "slippage_usd": 2402.5619300000003,
+          "financing_usd": 151.407845,
+          "gross_usd": 641.5595100014164,
+          "sides": {
+            "buy": {
+              "entries": 2607,
+              "wins": 887,
+              "net_usd": -5648.876159999088
+            },
+            "sell": {
+              "entries": 2635,
+              "wins": 920,
+              "net_usd": -3309.3912549994966
+            }
+          }
+        },
+        "monitor": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 1265,
+          "net_usd": -5088.632824999211,
+          "dd_pct": 51.32648713444171,
+          "equity_sha256": "a5a62cecd39594de8d4cef3f8d8bcbbe00cc38368d6eed97c00b1ca807c11352",
+          "actions_sha256": "b3e53badb98746df34e1211b2fffc0d45654397032e19e5004012d66fc3cedc5",
+          "ledger_sha256": "6aec6490917a813dc9d33c45e69f9a8b8816732f3fa00d4b9366b23fbff39a98",
+          "reasons": {
+            "AGENT_CLOSE": 1102,
+            "SL": 103,
+            "TP": 25,
+            "FORCED_FLAT": 35
+          },
+          "spread_usd": 1655.23418,
+          "commission_usd": 1995.46221,
+          "slippage_usd": 1200.00357,
+          "financing_usd": -36.235835,
+          "gross_usd": -274.16869999922596,
+          "sides": {
+            "buy": {
+              "entries": 237,
+              "wins": 79,
+              "net_usd": -996.2747399998366
+            },
+            "sell": {
+              "entries": 1028,
+              "wins": 345,
+              "net_usd": -4092.3580849993896
+            }
+          }
+        }
+      },
+      "direct": {
+        "fit": {
+          "interval": [
+            "2016-01-01",
+            "2024-01-01"
+          ],
+          "bars": 49548,
+          "entries": 5237,
+          "net_usd": -8952.442089998589,
+          "dd_pct": 89.81531550544781,
+          "equity_sha256": "4bec4648240470b403f07feb111813389d49abbfb32a2da03b22dfd6cc358c6a",
+          "actions_sha256": "b58ad9fbbf8624fce0b7f76b3a3bbf57d87bd330c42ec46a3535f7d45db65a3b",
+          "ledger_sha256": "e4c0df15c5ef33d28c3034d80291e236d92558d9cbbd27db10f5f5d96c31dc0a",
+          "reasons": {
+            "AGENT_CLOSE": 3889,
+            "SL": 811,
+            "TP": 294,
+            "FORCED_FLAT": 243
+          },
+          "spread_usd": 3244.93411,
+          "commission_usd": 3802.42331,
+          "slippage_usd": 2403.0972100000004,
+          "financing_usd": 151.49339,
+          "gross_usd": 649.5059300014144,
+          "sides": {
+            "buy": {
+              "entries": 2603,
+              "wins": 887,
+              "net_usd": -5639.790539999088
+            },
+            "sell": {
+              "entries": 2634,
+              "wins": 919,
+              "net_usd": -3312.6515499994985
+            }
+          }
+        },
+        "monitor": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 1262,
+          "net_usd": -5092.932884999209,
+          "dd_pct": 51.36910236117489,
+          "equity_sha256": "d770ebea95e47d5e6b414653c939e35b9858416c8e1a7a431ced31ecbf641f63",
+          "actions_sha256": "44f72d6ca92cbcfeb8070e611abe15392094a96fc77b27aaa04baaecaaab09a3",
+          "ledger_sha256": "171a42fb0f37e0489e1411af970421d684eb309588bb7d82fc92aa8f097a6c41",
+          "reasons": {
+            "AGENT_CLOSE": 1099,
+            "SL": 103,
+            "TP": 25,
+            "FORCED_FLAT": 35
+          },
+          "spread_usd": 1654.32005,
+          "commission_usd": 1991.7485,
+          "slippage_usd": 1197.8738700000001,
+          "financing_usd": -36.235325,
+          "gross_usd": -285.2257899992308,
+          "sides": {
+            "buy": {
+              "entries": 237,
+              "wins": 79,
+              "net_usd": -995.8899999998366
+            },
+            "sell": {
+              "entries": 1025,
+              "wins": 343,
+              "net_usd": -4097.042884999394
+            }
+          }
+        }
+      },
+      "strict": {
+        "fit": {
+          "interval": [
+            "2016-01-01",
+            "2024-01-01"
+          ],
+          "bars": 49548,
+          "entries": 5077,
+          "net_usd": -8849.438219998592,
+          "dd_pct": 88.81387172155073,
+          "equity_sha256": "cf0201ad88e1d108e33c5e45793dc855556aa651c27ee4ee77c01f5697c9f174",
+          "actions_sha256": "a1a24b1bdf6c0e64338a8daf22cd6bc676a8fb4f797b0af17ca428fb10d6afa6",
+          "ledger_sha256": "4e29031f04c6c4bcb6f572a68a56813fef77d19f5e3157cd1bb8fdbb4d9a84fb",
+          "reasons": {
+            "AGENT_CLOSE": 3770,
+            "SL": 783,
+            "TP": 287,
+            "FORCED_FLAT": 237
+          },
+          "spread_usd": 3206.729325,
+          "commission_usd": 3758.45246,
+          "slippage_usd": 2375.5961700000003,
+          "financing_usd": 150.01614,
+          "gross_usd": 641.3558750014116,
+          "sides": {
+            "buy": {
+              "entries": 2493,
+              "wins": 853,
+              "net_usd": -5510.505549999094
+            },
+            "sell": {
+              "entries": 2584,
+              "wins": 905,
+              "net_usd": -3338.9326699994945
+            }
+          }
+        },
+        "monitor": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 1180,
+          "net_usd": -5009.922969999233,
+          "dd_pct": 50.54644259623488,
+          "equity_sha256": "4459b844451dfd1eabf58aaee943a653107170813366b575a7ef4cbdfd8ab148",
+          "actions_sha256": "ea6ccb569bda2f69eb1d290e08a5f101740648f9476c8241fcbb3dded9f6757c",
+          "ledger_sha256": "73247b72277bc2998f111b49a2cacceb9d77c1569a861bc26c57ac44192e81ae",
+          "reasons": {
+            "AGENT_CLOSE": 1024,
+            "SL": 99,
+            "TP": 23,
+            "FORCED_FLAT": 34
+          },
+          "spread_usd": 1574.38594,
+          "commission_usd": 1896.79259,
+          "slippage_usd": 1142.39931,
+          "financing_usd": -31.1643,
+          "gross_usd": -427.50942999925036,
+          "sides": {
+            "buy": {
+              "entries": 229,
+              "wins": 75,
+              "net_usd": -986.5402899998397
+            },
+            "sell": {
+              "entries": 951,
+              "wins": 312,
+              "net_usd": -4023.382679999411
+            }
+          }
+        }
+      },
+      "rerun": {
+        "fit": {
+          "interval": [
+            "2016-01-01",
+            "2024-01-01"
+          ],
+          "bars": 49548,
+          "entries": 5077,
+          "net_usd": -8849.438219998592,
+          "dd_pct": 88.81387172155073,
+          "equity_sha256": "cf0201ad88e1d108e33c5e45793dc855556aa651c27ee4ee77c01f5697c9f174",
+          "actions_sha256": "a1a24b1bdf6c0e64338a8daf22cd6bc676a8fb4f797b0af17ca428fb10d6afa6",
+          "ledger_sha256": "4e29031f04c6c4bcb6f572a68a56813fef77d19f5e3157cd1bb8fdbb4d9a84fb",
+          "reasons": {
+            "AGENT_CLOSE": 3770,
+            "SL": 783,
+            "TP": 287,
+            "FORCED_FLAT": 237
+          },
+          "spread_usd": 3206.729325,
+          "commission_usd": 3758.45246,
+          "slippage_usd": 2375.5961700000003,
+          "financing_usd": 150.01614,
+          "gross_usd": 641.3558750014116,
+          "sides": {
+            "buy": {
+              "entries": 2493,
+              "wins": 853,
+              "net_usd": -5510.505549999094
+            },
+            "sell": {
+              "entries": 2584,
+              "wins": 905,
+              "net_usd": -3338.9326699994945
+            }
+          }
+        },
+        "monitor": {
+          "interval": [
+            "2024-01-01",
+            "2024-12-30"
+          ],
+          "bars": 6174,
+          "entries": 1180,
+          "net_usd": -5009.922969999233,
+          "dd_pct": 50.54644259623488,
+          "equity_sha256": "4459b844451dfd1eabf58aaee943a653107170813366b575a7ef4cbdfd8ab148",
+          "actions_sha256": "ea6ccb569bda2f69eb1d290e08a5f101740648f9476c8241fcbb3dded9f6757c",
+          "ledger_sha256": "73247b72277bc2998f111b49a2cacceb9d77c1569a861bc26c57ac44192e81ae",
+          "reasons": {
+            "AGENT_CLOSE": 1024,
+            "SL": 99,
+            "TP": 23,
+            "FORCED_FLAT": 34
+          },
+          "spread_usd": 1574.38594,
+          "commission_usd": 1896.79259,
+          "slippage_usd": 1142.39931,
+          "financing_usd": -31.1643,
+          "gross_usd": -427.50942999925036,
+          "sides": {
+            "buy": {
+              "entries": 229,
+              "wins": 75,
+              "net_usd": -986.5402899998397
+            },
+            "sell": {
+              "entries": 951,
+              "wins": 312,
+              "net_usd": -4023.382679999411
+            }
+          }
+        }
+      }
+    }
+  }
+}
