@@ -32,7 +32,8 @@
     "../632_partial_fx_support/README.md",
     "../633_strict_contract/README.md",
     "../634_strict_account_selector/README.md",
-    "../635_two_fold_parity/README.md"
+    "../635_two_fold_parity/README.md",
+    "../636_epoch_evidence/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
@@ -53,6 +54,10 @@
     "Promotion, DEAP or new floating selection"
   ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "event": "636: D5 E0/E1 strict historical evidence, two identical evaluations on H4/H8. Full-split role metrics and weekly Sharpe, scheduler state, hashes, plots and explicit fixture stop. No convergence claim, B0 or weekly dispatch. Next D1 availability decision and multi-epoch D5 restoration/stop integration."
+    },
     {
       "date": "2026-12-10",
       "event": "635: two-cut D3 publication fixture passed. Exact first-policy and carried-package parity across F/W/C, H4/H8; no fallback without champion. Real pre-cutoff parity tape only, no operational publication or fitting. Next D5 epoch evidence and remaining D1 checks before B0."

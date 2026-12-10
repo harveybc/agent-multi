@@ -1,0 +1,316 @@
+{
+  "account_sha256": "6415b20a1fdf58c66e2382345aa5c6c68183b57735c5714da33a4f432d88286d",
+  "learning": {
+    "batch": 512,
+    "lr": 0.0003,
+    "optimizer": "AdamW",
+    "weight_decay": 0.001
+  },
+  "logger_sha256": "f95cfb845736fa58d64b941bd1945ffde5157e85b694d76c8056c7d00ecc77e6",
+  "model": {
+    "alpha": 1.0,
+    "architecture": {
+      "branch_blocks": 2,
+      "branch_width": 8,
+      "core_blocks": 2,
+      "core_width": 16,
+      "fixed_fusion_offset": true,
+      "head_width": 8,
+      "temporal_attention": {
+        "embedding": 8,
+        "feedforward": 16,
+        "gate_init": 0.1,
+        "heads": 2,
+        "kind": "causal_patch",
+        "patch_len": 3
+      }
+    },
+    "batch_norm": false,
+    "critic_regularization": {
+      "kind": "core_dropout",
+      "p": 0.1
+    },
+    "dropout": 0.1,
+    "entropy_fraction": 0.6,
+    "gamma": 0.99,
+    "learning_rate": 2.9999999999999997e-05,
+    "mode_contract": "online_q_train_target_and_actor_q_eval_v1",
+    "regularization_scope": "online_critics_only; actor unchanged",
+    "target_bn_statistics": "hard_copy_each_update",
+    "tau": 0.005,
+    "weight_decay": 0.01
+  },
+  "risk": {
+    "account_currency": "USD",
+    "axes": {
+      "a_sl": [
+        0.75,
+        1.25
+      ],
+      "a_tp": [
+        0.75,
+        1.25
+      ],
+      "buffer_pips": [
+        0.5,
+        2
+      ],
+      "reference": [
+        "median",
+        "p75"
+      ],
+      "rho": [
+        0.001,
+        0.005,
+        0.01
+      ],
+      "sigma_pips": [
+        5,
+        15,
+        30
+      ],
+      "spread_pips": [
+        0.5,
+        2,
+        5
+      ]
+    },
+    "baseline": {
+      "a_sl": 1.0,
+      "a_tp": 1.0,
+      "b_sl": 0.0,
+      "b_tp": 0.0,
+      "buffer_pips": 1.0,
+      "rho": 0.005
+    },
+    "baseline_reference": "median",
+    "baseline_rho_status": "simulation control only, not a selected risk budget",
+    "future_deap": {
+      "generations": 300,
+      "population": 20,
+      "status": "after full mechanism qualification"
+    },
+    "instrument": "EURUSD",
+    "leverage": 50,
+    "probe_fixed": {
+      "b_sl": 0.25,
+      "b_tp": 0.1,
+      "quality": 1.0
+    },
+    "proposed_search_bounds": {
+      "a_sl": [
+        0.5,
+        2
+      ],
+      "a_tp": [
+        0.5,
+        2
+      ],
+      "b_sl": [
+        0,
+        1
+      ],
+      "b_tp": [
+        0,
+        1
+      ],
+      "buffer_pips": [
+        0,
+        5
+      ],
+      "rho": [
+        0.001,
+        0.01
+      ]
+    },
+    "quality": 1.0,
+    "rel_volume": 0.1,
+    "rows": [
+      {
+        "direction": "buy",
+        "horizon": 3,
+        "n": 14406,
+        "reference": {
+          "median": {
+            "mae_pips": 9.099999999999664,
+            "tp_pips": 24.100000000000232
+          },
+          "p75": {
+            "mae_pips": 18.400000000000638,
+            "tp_pips": 43.69999999999985
+          }
+        },
+        "zigzag": {
+          "backstep": 1,
+          "depth": 3,
+          "deviation_pips": 5.0
+        }
+      },
+      {
+        "direction": "sell",
+        "horizon": 3,
+        "n": 14571,
+        "reference": {
+          "median": {
+            "mae_pips": 9.399999999999409,
+            "tp_pips": 22.800000000000598
+          },
+          "p75": {
+            "mae_pips": 18.800000000001038,
+            "tp_pips": 43.10000000000036
+          }
+        },
+        "zigzag": {
+          "backstep": 1,
+          "depth": 3,
+          "deviation_pips": 5.0
+        }
+      },
+      {
+        "direction": "buy",
+        "horizon": 6,
+        "n": 14227,
+        "reference": {
+          "median": {
+            "mae_pips": 11.099999999999444,
+            "tp_pips": 30.89999999999815
+          },
+          "p75": {
+            "mae_pips": 22.34999999999987,
+            "tp_pips": 54.00000000000071
+          }
+        },
+        "zigzag": {
+          "backstep": 3,
+          "depth": 4,
+          "deviation_pips": 5.0
+        }
+      },
+      {
+        "direction": "sell",
+        "horizon": 6,
+        "n": 14258,
+        "reference": {
+          "median": {
+            "mae_pips": 10.900000000000354,
+            "tp_pips": 29.200000000000337
+          },
+          "p75": {
+            "mae_pips": 22.599999999999287,
+            "tp_pips": 53.099999999999255
+          }
+        },
+        "zigzag": {
+          "backstep": 3,
+          "depth": 4,
+          "deviation_pips": 5.0
+        }
+      },
+      {
+        "direction": "buy",
+        "horizon": 12,
+        "n": 12732,
+        "reference": {
+          "median": {
+            "mae_pips": 13.900000000000023,
+            "tp_pips": 40.99999999999992
+          },
+          "p75": {
+            "mae_pips": 29.300000000000992,
+            "tp_pips": 69.09999999999971
+          }
+        },
+        "zigzag": {
+          "backstep": 4,
+          "depth": 8,
+          "deviation_pips": 29.2
+        }
+      },
+      {
+        "direction": "sell",
+        "horizon": 12,
+        "n": 13076,
+        "reference": {
+          "median": {
+            "mae_pips": 14.199999999999768,
+            "tp_pips": 40.09999999999847
+          },
+          "p75": {
+            "mae_pips": 30.699999999999616,
+            "tp_pips": 72.42500000000096
+          }
+        },
+        "zigzag": {
+          "backstep": 4,
+          "depth": 8,
+          "deviation_pips": 29.2
+        }
+      },
+      {
+        "direction": "buy",
+        "horizon": 24,
+        "n": 9981,
+        "reference": {
+          "median": {
+            "mae_pips": 19.000000000000128,
+            "tp_pips": 51.40000000000144
+          },
+          "p75": {
+            "mae_pips": 38.40000000000065,
+            "tp_pips": 83.80000000000054
+          }
+        },
+        "zigzag": {
+          "backstep": 11,
+          "depth": 12,
+          "deviation_pips": 25.0
+        }
+      },
+      {
+        "direction": "sell",
+        "horizon": 24,
+        "n": 10492,
+        "reference": {
+          "median": {
+            "mae_pips": 18.100000000000893,
+            "tp_pips": 51.999999999998714
+          },
+          "p75": {
+            "mae_pips": 38.89999999999949,
+            "tp_pips": 93.10000000000151
+          }
+        },
+        "zigzag": {
+          "backstep": 11,
+          "depth": 12,
+          "deviation_pips": 25.0
+        }
+      }
+    ],
+    "schema": "shared_horizon_risk_controls.v1",
+    "source_profile_sha256": "bd7b9a4154ac9e60d3ee4189237d7c1cdf0e24b089cd26b5ce4b5450a08b7d3a",
+    "source_run_identity": "1a5ea86bc66d250af8e42220791b6c16853232a744b7e94be375a81f1a3f1c9a",
+    "status": "ENGINEERING_CONTROLS_NOT_OPTIMIZED",
+    "synthetic_execution": {
+      "balance": 10000.0,
+      "commission_per_lot_side": 3.5,
+      "funding_reserve_per_unit": 0.0,
+      "lot_units": 100000.0,
+      "min_distance": 5e-05,
+      "slippage_market": 2e-05,
+      "slippage_stop": 5e-05,
+      "status": "ASSUMED_SYNTHETIC_NOT_BROKER_VERIFIED",
+      "tick": 1e-05
+    }
+  },
+  "source_hashes": {
+    "MODEL_CONFIG.json": "ec4220fd36ccac2b5cc127ebb4b121dfa0043d7d019b5485c4b0cdc87f166e9c",
+    "RECIPE.json": "96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021",
+    "SUPPORT.json": "bb37cf44101613c822066af9e39d76757b3d1deef29f041dd09ba01e72bb288d",
+    "common-closures.json": "71078e8f9a95c4438405a9fa3dafdffdc0f44183bbf27ba828168c18065e8350",
+    "folds.csv": "a54ecd592b61800df2f1963b46108915964835d2c7d852c9ef18baaef1fa81e6",
+    "prefix-closures.json": "86aa56a14ef19b47857e04a790b65884efa00c6f175c9ed1b48411018fee14ba",
+    "scaler-manifest.json": "1bc565ecfc055d9dfdfcfa459250528c242706c36d4fcb0f6914307c47bd744a",
+    "strict-labels/LABELS.json": "898887351a6255996792a2e250f37567f1815fd23a600811a5227a93531f917b"
+  }
+}

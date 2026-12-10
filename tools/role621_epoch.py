@@ -134,7 +134,7 @@ def train_role(i):
                              total_worker_s=time.monotonic()-begin)
 
 
-def account(market,risk,interval,values,means,trade_summary=None,ledger=None,observed=None):
+def account(market,risk,interval,values,means,trade_summary=None,ledger=None,observed=None,equity_trace=None):
     from tools.specialist_exposure403 import environment,HOUR
     envs=[environment(market,risk,h,interval,.99) for h in (3,6,12,24)]
     e=envs[0].engine
@@ -182,6 +182,8 @@ def account(market,risk,interval,values,means,trade_summary=None,ledger=None,obs
         raise ValueError("settlement")
     if ledger is not None:
         ledger.extend(e.trades)
+    if equity_trace is not None:
+        equity_trace(np.asarray(e.v[e.first:e.last+1],dtype=np.int64),np.asarray(eq))
     if trade_summary is not None:
         for name,side in (("buy",1),("sell",-1)):
             trades=[t for t in e.trades if t["direction"]==side]
