@@ -25,3 +25,9 @@ El [comparador de curvas](../../../tools/role639_seed_preflight.py) verifica for
 **Bloqueo concreto de despacho:** 638 es un testigo E0/E1 con semilla fija. La continuación técnica 622 limita épocas y admite anclas para casos de prueba concretos. Ninguno es el ejecutor B0. El siguiente entregable es el ejecutor persistente H4 que conecte entrenamiento, barrera de cuenta, selector, recuperación y finalización bajo un solo contrato; cotejar su trayectoria de semilla 7 con E0/E1 de 638 y probar interrupción antes de desplegar procesos largos. No quitar los límites a los testigos ni volver a medir una E1 aislada como resultado científico. H8, refit semanal, DEAP y promoción siguen separados.
 
 Reproducción CPU: `PYTHONPATH=.:tools OPENBLAS_NUM_THREADS=1 CUDA_VISIBLE_DEVICES='' python -m tools.role639_seed_preflight <datos-633> <candidato-638> <json-nuevo>`. Tres procesos independientes; el script no sobrescribe el recibo.
+
+## Diagnóstico lateral de codificación
+
+[CSV de las 61 columnas](H4_ENCODING_AUDIT.csv). Sin entrenar, sin consultar retornos ni cambiar B0. Para cada columna se ajustaron 15 cortes por cuantiles a los últimos slots de los 22.004 orígenes de FIT. En cada ventana se compararon los dos últimos slots (stride de dos barras observadas), no dos cuantiles adyacentes por construcción ni dos decisiones necesariamente consecutivas. Se conservaron los empates: los niveles vacíos también son evidencia. La columna final cuenta cambios de dos o más bits en Gray reflejado. Un salto de varios niveles aún puede cambiar sólo un bit. Estos porcentajes no son estimaciones de SNR, retraso de fase ni rentabilidad, y cuantizar por separado un seno y un coseno no es una propuesta para representar una fase. El catálogo anterior de fase 1 incluye más columnas y no comparte este denominador.
+
+Reproducción: `PYTHONPATH=.:tools CUDA_VISIBLE_DEVICES='' python -m tools.role640_encoding_audit <candidato-638> <datos-633> <csv-nuevo>`.
