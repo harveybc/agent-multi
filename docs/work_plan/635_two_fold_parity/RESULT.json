@@ -1,0 +1,370 @@
+{
+  "histories": {
+    "4": {
+      "cold": [
+        {
+          "active": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "cutoff": "2024-12-30",
+          "events": {
+            "C": "unavailable",
+            "F": "unavailable",
+            "W": "unavailable"
+          },
+          "parents": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "predecessor": null,
+          "scope": "NON_GOVERNING_D3_FIXTURE_ONLY"
+        },
+        {
+          "active": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "cutoff": "2025-01-06",
+          "events": {
+            "C": "unavailable",
+            "F": "unavailable",
+            "W": "unavailable"
+          },
+          "parents": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "predecessor": "c7049f9fb7b67b1a5720a3bbd2dd6e56fdc747de0a5ab05f4b660c2cad6ec80f",
+          "scope": "NON_GOVERNING_D3_FIXTURE_ONLY"
+        }
+      ],
+      "cuts": [
+        {
+          "active": {
+            "C": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5",
+            "F": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5",
+            "W": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5"
+          },
+          "cutoff": "2024-12-30",
+          "events": {
+            "C": "published_in_fixture",
+            "F": "published_in_fixture",
+            "W": "published_in_fixture"
+          },
+          "parents": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "predecessor": null,
+          "scope": "NON_GOVERNING_D3_FIXTURE_ONLY"
+        },
+        {
+          "active": {
+            "C": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5",
+            "F": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5",
+            "W": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5"
+          },
+          "cutoff": "2025-01-06",
+          "events": {
+            "C": "retain",
+            "F": "fixed",
+            "W": "retain"
+          },
+          "parents": {
+            "C": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5",
+            "F": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5",
+            "W": "c84a12098092b15903f851ee955bab94b6d3574b04aa4741f0de20ed8239e1a5"
+          },
+          "predecessor": "b1aa3f0337beb680e20297ab4ab485b8d19dbc6cb340eba8414ee1f4eef08deb",
+          "scope": "NON_GOVERNING_D3_FIXTURE_ONLY"
+        }
+      ],
+      "identical_arms": [
+        "F",
+        "W",
+        "C"
+      ],
+      "package": {
+        "calendar": "a54ecd592b61800df2f1963b46108915964835d2c7d852c9ef18baaef1fa81e6",
+        "champion": 1,
+        "config": "ec4220fd36ccac2b5cc127ebb4b121dfa0043d7d019b5485c4b0cdc87f166e9c",
+        "controller": {
+          "app/horizon_risk_rules.py": "89afca8dd1ba12842449989ff2ca940cb461522a816ef779350b597e2062ae31",
+          "app/three_signal_learning.py": "0c0f53addffd1260a8572592b1c83a86514bd08f0c81a49bb8c21827ed549fe6",
+          "tools/role404_account.py": "30e1a9569a57df70c62a43892946846a6c4fb2a77d54c3cc1f751e7cec9d884c",
+          "tools/role404_fit.py": "b394d05070f43a36a1b45d1017723b474d605d0b1aaf2ab475bd68788d006169",
+          "tools/role621_epoch.py": "79ad3e81dff275cf97c8f7ddb2f39d6f04069cd3c72262c73b66de005739a2be"
+        },
+        "cutoff": "2024-12-30",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "roles": {
+          "CLOSE_BUY": {
+            "checkpoint": "96b1ea34c0937b4e1968b1dbead0b495ad83634aef970794d9241284224a6dba",
+            "contract": "886c770a7dda6292ba7c2c5a6f0e4d907200cbe11a62932314c53482c5eb5e93",
+            "means": "1079363b0e965595a9ed631f0a0639a8edd2f355a9777df3656ff7d05d416f6f",
+            "projection": "7d9d6012f21443f6e262bc9efc96f71eea08536e75af0661fb24392c6514c043"
+          },
+          "CLOSE_SELL": {
+            "checkpoint": "b0c868c3ea86856d650c3be70f281045d7362470577cb1507eff12be79b4b3ca",
+            "contract": "f676595157ea4964d7bba44ca0947b090cfd70445cf7b9bf2859d515973327ad",
+            "means": "553ba78270394af9e1e21492f05d85e972ed9756c91c4832e9cd371758d8202e",
+            "projection": "d85eb0f642256bc184a58e9a118087b5acb52575f7f8259badb6dccec933cdce"
+          },
+          "OPEN_BUY": {
+            "checkpoint": "97de8fd96bf2dfb6a889744a4bc0d7cbacaa167e9b18518a044792a6b0b1d148",
+            "contract": "4ff9f04f7feb217c841a5adb150be0394da59809f8053ae58a9b6a4e0bf8d365",
+            "means": "8ad5749675439b3483d6dcf50a4d365a4d77db56e11b9e4866e0b9e5599b9593",
+            "projection": "d5d01dad6ca58ee98ad9236fed89be9e1bf2a2bc44ce3ca6b248700d9bf51545"
+          },
+          "OPEN_SELL": {
+            "checkpoint": "acf9f0d01ef3925e463ee03d86456d8830067e7cd87c2908d500f2aaabba8f72",
+            "contract": "2cefb21c34831b137e26a0be1e9b99b70102067e40510872f22cdeca48d4eda8",
+            "means": "e9f37a00de3e309b2cd0bf7057ea08a9e19ffe67337a78d0d9a745883f8bf3ac",
+            "projection": "be92c7caf8115381fa1926ff8f00cec626821471169a3f7d8b4e7c7f4886507b"
+          }
+        },
+        "scaler": "1bc565ecfc055d9dfdfcfa459250528c242706c36d4fcb0f6914307c47bd744a",
+        "scope": "NON_GOVERNING_D3_FIXTURE_ONLY",
+        "seed": 7,
+        "selector_seal": "b81243aceddf841704398ca175a80ba676f187d6125acae078b9f237a4632f53",
+        "source_recipe": "96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021",
+        "support": "bb37cf44101613c822066af9e39d76757b3d1deef29f041dd09ba01e72bb288d",
+        "years": 4
+      },
+      "parity": {
+        "book": {
+          "actions_sha256": "738850e7a4b6145f87325eb8ed2b631d9cbad1f0aae47c9f71ddec42cadc39f6",
+          "bars": 239,
+          "dd_pct": 6.968466699700859,
+          "entries": 63,
+          "equity_sha256": "a28f93620b17fc06ac2573c85a69ddb66fa9643e0abfcce08ce25b241541f934",
+          "interval": [
+            "2024-12-02",
+            "2024-12-16"
+          ],
+          "net_usd": -393.56885499997225
+        },
+        "closed_trades": [
+          34,
+          29
+        ],
+        "consulted": [
+          120,
+          119
+        ],
+        "ending_cash": [
+          9582.996585000032,
+          9606.431145000028
+        ],
+        "ledger": "87d36201522836a1c5b181c51bc0b8bf6f3892cda570bfaa1a457de050a87774",
+        "projections": {
+          "CLOSE_BUY-0": "5506aaa496009ad820f9fa4c98d4d2f4092ae5829e6a01aa58cd8e59e0da331e",
+          "CLOSE_BUY-1": "e1a9d4dc3ad6d5b8433d46fd8b21178443c7e67ff8af2917f033f757c70301d1",
+          "CLOSE_SELL-0": "b6d9c9f554ec6dfa3df6cad0829a822ffdafef7eba230ad91c1b8da44a382c45",
+          "CLOSE_SELL-1": "c8f1ce24450ac7c994fddac50b5990c0d7d9090aaf2ac3ddfee2fc815d163260",
+          "OPEN_BUY-0": "a6326c9d0ca6d30162ddf22da9c41849a2a34e2d8c5b3fd7728327a017243b14",
+          "OPEN_BUY-1": "69f8885a11daaf931cfe9fe91fdb392d87cddb0dc38397a6b47b7003d1ee710e",
+          "OPEN_SELL-0": "560e4527afc70dc8ca09a478c7b9706f174355b5c7699e2bcbaaf14c9fc3add2",
+          "OPEN_SELL-1": "89e1f62db2d03886109d1490c54b9812f466aa5878216f17b0be4c8704335c5c"
+        },
+        "ticks": [
+          120,
+          120
+        ]
+      }
+    },
+    "8": {
+      "cold": [
+        {
+          "active": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "cutoff": "2024-12-30",
+          "events": {
+            "C": "unavailable",
+            "F": "unavailable",
+            "W": "unavailable"
+          },
+          "parents": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "predecessor": null,
+          "scope": "NON_GOVERNING_D3_FIXTURE_ONLY"
+        },
+        {
+          "active": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "cutoff": "2025-01-06",
+          "events": {
+            "C": "unavailable",
+            "F": "unavailable",
+            "W": "unavailable"
+          },
+          "parents": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "predecessor": "c7049f9fb7b67b1a5720a3bbd2dd6e56fdc747de0a5ab05f4b660c2cad6ec80f",
+          "scope": "NON_GOVERNING_D3_FIXTURE_ONLY"
+        }
+      ],
+      "cuts": [
+        {
+          "active": {
+            "C": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04",
+            "F": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04",
+            "W": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04"
+          },
+          "cutoff": "2024-12-30",
+          "events": {
+            "C": "published_in_fixture",
+            "F": "published_in_fixture",
+            "W": "published_in_fixture"
+          },
+          "parents": {
+            "C": null,
+            "F": null,
+            "W": null
+          },
+          "predecessor": null,
+          "scope": "NON_GOVERNING_D3_FIXTURE_ONLY"
+        },
+        {
+          "active": {
+            "C": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04",
+            "F": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04",
+            "W": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04"
+          },
+          "cutoff": "2025-01-06",
+          "events": {
+            "C": "retain",
+            "F": "fixed",
+            "W": "retain"
+          },
+          "parents": {
+            "C": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04",
+            "F": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04",
+            "W": "aa445cdee7c9f936b5f9ed8ff623783667e302810c4bc1e43100389491450b04"
+          },
+          "predecessor": "70d685f4fbfabfeec6a4d122982c990112b81afdf11faa55e54f40cff1a18539",
+          "scope": "NON_GOVERNING_D3_FIXTURE_ONLY"
+        }
+      ],
+      "identical_arms": [
+        "F",
+        "W",
+        "C"
+      ],
+      "package": {
+        "calendar": "a54ecd592b61800df2f1963b46108915964835d2c7d852c9ef18baaef1fa81e6",
+        "champion": 1,
+        "config": "ec4220fd36ccac2b5cc127ebb4b121dfa0043d7d019b5485c4b0cdc87f166e9c",
+        "controller": {
+          "app/horizon_risk_rules.py": "89afca8dd1ba12842449989ff2ca940cb461522a816ef779350b597e2062ae31",
+          "app/three_signal_learning.py": "0c0f53addffd1260a8572592b1c83a86514bd08f0c81a49bb8c21827ed549fe6",
+          "tools/role404_account.py": "30e1a9569a57df70c62a43892946846a6c4fb2a77d54c3cc1f751e7cec9d884c",
+          "tools/role404_fit.py": "b394d05070f43a36a1b45d1017723b474d605d0b1aaf2ab475bd68788d006169",
+          "tools/role621_epoch.py": "79ad3e81dff275cf97c8f7ddb2f39d6f04069cd3c72262c73b66de005739a2be"
+        },
+        "cutoff": "2024-12-30",
+        "risk": "c015a576f53bd199dc4449f97e38f06b0b9020dbdaa412f7d4e2acf26e1849f5",
+        "roles": {
+          "CLOSE_BUY": {
+            "checkpoint": "1a066f2ba285e2c4a3ac66c077e8dde3b54278e63c4021f751ddd98eb5b91999",
+            "contract": "58b644634e70bffda5be87c592fa59720ec7780d7165dc5d33756e119b088114",
+            "means": "02f04cc735cecc70dc217114c3c109724d37f8ecf36cebd7a975ce75b11517c7",
+            "projection": "e8cf0b2838d5edf56290383bb15a7d2dc2b07524b69ff48e53601d732bd8c9ec"
+          },
+          "CLOSE_SELL": {
+            "checkpoint": "95f62939f7ba57662b44b5960732d6dc36535ad9f5b2bd424ba465299335bbfd",
+            "contract": "a037ca6d5de6e44c2c4c99a4b19cc1f5bfb52b6687d7dcaf35396794f060885f",
+            "means": "1a8b12123dc34d9996d87c5ac33722cf50099feeca966eed67f95f27d3fbec35",
+            "projection": "0ede6c2779039cde60fff7ca2fdf222e8564ff4854c291bfeda338433a5da4cd"
+          },
+          "OPEN_BUY": {
+            "checkpoint": "8c81de6aaf5c802eae7263e244cf536a067b68a9c956a87afa994b140f3ad7c1",
+            "contract": "31edbd48330a613ac42bfd91e11d09d1029224836c3d4de81849d02dc151021b",
+            "means": "66c569ad64674ae9b249feae8e20c3d26dd00fd899234dec6eb8e826739c8fda",
+            "projection": "cbf1034598f18c63384bc9c26a788668d9425755913e15b70661d2002f653acc"
+          },
+          "OPEN_SELL": {
+            "checkpoint": "376693ee0aec41ee4ef52b69e1e3bde7592b5ed49fb4dcfc268d5ee1df99b340",
+            "contract": "04bdd7b7aa14fcdc9d70d6dd11edd6a62d69da83abdc90f2264f71ea24dde37f",
+            "means": "0d59fd3a6efd66e9804e73fef83f2c1da4d6a48397e121e8f41d7d6f0b171702",
+            "projection": "6e923623934bb5c74e5b2b85fd7a69e4654dcf77a4a38426bd6bacda7e9a8d98"
+          }
+        },
+        "scaler": "1bc565ecfc055d9dfdfcfa459250528c242706c36d4fcb0f6914307c47bd744a",
+        "scope": "NON_GOVERNING_D3_FIXTURE_ONLY",
+        "seed": 7,
+        "selector_seal": "8c790c9fd919e2a75ad6fed37e90a0dfa7c84f941e89b158f6d5fb5e59023d02",
+        "source_recipe": "96a5fb87d843d49f80274aff90e68de9de955101d99823e8f2b5b227f01d3021",
+        "support": "bb37cf44101613c822066af9e39d76757b3d1deef29f041dd09ba01e72bb288d",
+        "years": 8
+      },
+      "parity": {
+        "book": {
+          "actions_sha256": "566cb85bb847e3ac6b6cbac2a4fd6f2ffe4da64efa822f2e72b9f59e11d4a576",
+          "bars": 239,
+          "dd_pct": 1.2571902698384707,
+          "entries": 11,
+          "equity_sha256": "878c556595a313a81538edd3e5d64d04d55bfc14af0fdfd4471af5c0f2910a4a",
+          "interval": [
+            "2024-12-02",
+            "2024-12-16"
+          ],
+          "net_usd": -97.13561999998274
+        },
+        "closed_trades": [
+          8,
+          3
+        ],
+        "consulted": [
+          120,
+          119
+        ],
+        "ending_cash": [
+          9979.184360000016,
+          9902.864380000017
+        ],
+        "ledger": "d370fca921b83f6a946b1b6d2c33b7a8da0a6c004e3b8ddfcf0199d8cf5f9da2",
+        "projections": {
+          "CLOSE_BUY-0": "70bf93de84e98648537d206a0d309595ab9ed1f5c83e3a3be9acf9d4791bd2c7",
+          "CLOSE_BUY-1": "3f002946672d3fdf535ebaa9a6982ba35ae37793acd0b2b47eb6ea830194253c",
+          "CLOSE_SELL-0": "6728b0cb40c45ab50b386a27fd6d356c7cd107b0c2fecc595538e1f4ce87fe74",
+          "CLOSE_SELL-1": "1580d7b609d2e6743f404be9e36b3eb2e50b8e6fd7b2f39a928d2b95d637eec8",
+          "OPEN_BUY-0": "49941d0e0ca7d5f0bb0cf7aedf020780af95041c99ac66b5524330bca306d4ff",
+          "OPEN_BUY-1": "615b367cafbda84c47a319ea4aa979b482c1fb2ab68994ade0328b2b313d037a",
+          "OPEN_SELL-0": "ffde894e31fd733b791f41035470e8792c3c345cff5adc4ee511d52373630909",
+          "OPEN_SELL-1": "7344a3f407bf0a027ab92d29201a1e3e2bdaa204623904862b13efb79885c60c"
+        },
+        "ticks": [
+          120,
+          120
+        ]
+      }
+    }
+  },
+  "operational_publications": 0,
+  "parity_intervals": [
+    "2024-12-02",
+    "2024-12-09",
+    "2024-12-16"
+  ],
+  "scope": "NON_GOVERNING_D3_FIXTURE_ONLY",
+  "training_steps": 0
+}
