@@ -1,0 +1,20 @@
+# H4 retrospectivo: entrenador conectado, no operacion semanal
+
+Alcance: solo la receta de reloj corregido 638, fuentes al cierre bajo la salvedad de 637. No usar el panel de reingreso de 120, datos 2025 ni al campeon transitorio. Los controles D2-D4 de 633-638 siguen siendo controles tecnicos. Usar la infraestructura siguiente para terminar D5 antes de calificar una curva. No despachar operacion, DEAP ni poda.
+
+| Nivel | Contrato y prueba de rechazo |
+|---|---|
+| S3 aceptacion | E0 reproduce el estado inicial por rol; E1 debe consumir todos los ejemplos y cambiar todos los grupos previstos. En la primera semilla repetir E1 desde E0 en procesos distintos sobre los mismos dispositivos. Comparar proyecciones, gradientes, orden y estado completo. Sin paridad no avanzar. |
+| S4 arquitectura | Un coordinador CPU conserva los libros y el selector; dos trabajadores CUDA con el mismo reparto por rol para todas las semillas. Cada trabajador recibe la epoca y las huellas autorizadas del reloj y del campeon. Ni los trabajadores ni el usuario tienen que elegir el siguiente LR. |
+| S5 sistema | Cuatro anos FIT, el monitor sellado de 638, E0 sin Adam, misma inicializacion y orden de 639. Cuentas con costes y relojes de 638. Las tres semillas se intercalan; si una termina antes no se repite. No truncar el calendario para acelerar. |
+| S6 componentes | Usar el extractor y el readout de 622, supervisiones por rol de 633 y correccion 638. Conservar pesos y Adam del padre autorizado, pero RNG y orden de la epoca cronologica. Guardar cobertura, gradientes, BCE, Brier, dos libros, huellas y contadores. |
+| S7 integracion | El diario 642 valida los cuatro paquetes y ambos relojes. El commit es posterior al guardado de los pesos; un intento incompleto se repite desde el ultimo commit. Al recuperar, reconstruir el selector a partir de los libros y verificar su cadena. Solo borrar artefactos propios regenerables tras el commit, nunca los pesos necesarios para restaurar el campeon o el bloque final. |
+| S8 unidad | Rechazar LR arbitrario, padre mezclado, salto de epoca, semilla desconocida, contrato ajeno y parada sin meseta activa. Reusar controles de 637, 639 y 642. |
+
+El limite es 2000 epocas por semilla. La parada por paciencia usa monitor, meseta activa en los dos splits y el contador de 618/642. No aprobar por haber iniciado el proceso ni por haber llegado al limite. Resultados privados; no entrenar sobre el monitor. Se compara el nivel de estabilidad entre semillas, no el mejor retorno entre ellas.
+
+Ejecutor: `bash tools/run_role643.sh <alias-SSH-secundario>`. Conserva las dos aperturas y los dos cierres, distribuidos por lado entre dispositivos, no por semilla. El reinicio con el mismo comando verifica la identidad de los dispositivos, el contrato, los libros y las epocas confirmadas. Los estados y las curvas estan bajo `~/.local/state/agent-multi/643-h4`. El simulador corre en CPU. Los directorios temporales de trabajo remoto son propios de cada intento.
+
+Productor independiente: `python tools/role643_activity.py <directorio-nuevo>`. La nueva salida tiene otro nombre: excluye DAX y SPX cuya publicacion historica no esta acreditada. Reajuste trimestral dentro de FIT con embargo y madurez efectiva; en el monitor se conserva el ultimo ajuste con solo TRAIN. No hay fallback de un modelo entrenado con futuro para cubrir el calentamiento. No es prueba de disponibilidad de COT, de las series diarias ni de recepcion contemporanea.
+
+Panel de reingreso: `python -m tools.role643_reentry <archivo-641> <corrida-642> <directorio-nuevo>`. Usa el panel 61 corregido, las columnas reproducibles al cierre y las dos correcciones de reloj civil; verifica los slots de cada ventana y guarda el soporte comun sin rellenar ni sustituir observaciones. El manifiesto nombra cada exclusion. No incluye la nueva actividad, no certifica recepcion en vivo ni confiere equivalencia al pool historico. La admision de COT requiere publicaciones y vintages historicos; no se arreglo sumando un retardo fijo.

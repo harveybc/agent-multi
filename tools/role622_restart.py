@@ -116,7 +116,11 @@ def run(args, *, load_arrays=arrays, witness=None, binding=None):
         raise ValueError("invalid initialization witness")
     if not zero and (epoch!=1 or getattr(args,"timeline",None) is not None):
         late=getattr(args,"late_witness",False)
-        if not real_cuda or args.mode!="reference" or not (1<=epoch<=(101 if late else 3)):
+        connected=getattr(args,"connected_h4",False)
+        if connected and (not binding or binding.get("schema")!="strict-638-dst-v1" or
+                          binding.get("years")!=4 or binding.get("seed") not in (7,19,43)):
+            raise ValueError("unbound H4 continuation")
+        if not real_cuda or args.mode!="reference" or not (1<=epoch<=(2000 if connected else 101 if late else 3)):
             raise ValueError("invalid continuation witness")
         def prior(folder,want):
             st=torch.load(folder/"reference.pt",weights_only=True,map_location="cpu")["state"]
@@ -127,7 +131,7 @@ def run(args, *, load_arrays=arrays, witness=None, binding=None):
         timeline=prior(args.timeline,epoch-1)
         anchor_epoch=getattr(args,"anchor_epoch",1)
         weights=prior(args.anchor,anchor_epoch) if args.anchor else timeline
-        if args.anchor and not ((late and 1<=anchor_epoch<epoch-1) or (not late and epoch==3 and anchor_epoch==1)):
+        if args.anchor and not (((late or connected) and 1<=anchor_epoch<epoch-1) or (not late and epoch==3 and anchor_epoch==1)):
             raise ValueError("wrong rollback boundary")
         net.load_state_dict(weights["net"])
         opt.load_state_dict(weights["adam"])
