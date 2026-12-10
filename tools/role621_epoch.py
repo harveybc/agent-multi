@@ -134,7 +134,7 @@ def train_role(i):
                              total_worker_s=time.monotonic()-begin)
 
 
-def account(market,risk,interval,values,means,trade_summary=None,ledger=None):
+def account(market,risk,interval,values,means,trade_summary=None,ledger=None,observed=None):
     from tools.specialist_exposure403 import environment,HOUR
     envs=[environment(market,risk,h,interval,.99) for h in (3,6,12,24)]
     e=envs[0].engine
@@ -153,6 +153,8 @@ def account(market,risk,interval,values,means,trade_summary=None,ledger=None):
         plan=None
         if envs[0].valid[b]:
             now=int(e.v[b])+HOUR
+            if observed is not None:
+                observed.append(now)
             i=TS.searchsorted(now)
             if i==len(TS) or TS[i]!=now:
                 raise ValueError("unaligned decision")

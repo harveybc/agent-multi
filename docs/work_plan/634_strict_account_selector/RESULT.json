@@ -1,0 +1,375 @@
+{
+  "scope": "technical first epoch plus labelled selector fixtures; no B0",
+  "books": {
+    "4": {
+      "strict": {
+        "epoch": 1,
+        "quartet": {
+          "OPEN_BUY": {
+            "contract": "4ff9f04f7feb217c841a5adb150be0394da59809f8053ae58a9b6a4e0bf8d365",
+            "checkpoint": "97de8fd96bf2dfb6a889744a4bc0d7cbacaa167e9b18518a044792a6b0b1d148",
+            "projection": "d5d01dad6ca58ee98ad9236fed89be9e1bf2a2bc44ce3ca6b248700d9bf51545"
+          },
+          "OPEN_SELL": {
+            "contract": "2cefb21c34831b137e26a0be1e9b99b70102067e40510872f22cdeca48d4eda8",
+            "checkpoint": "acf9f0d01ef3925e463ee03d86456d8830067e7cd87c2908d500f2aaabba8f72",
+            "projection": "be92c7caf8115381fa1926ff8f00cec626821471169a3f7d8b4e7c7f4886507b"
+          },
+          "CLOSE_BUY": {
+            "contract": "886c770a7dda6292ba7c2c5a6f0e4d907200cbe11a62932314c53482c5eb5e93",
+            "checkpoint": "96b1ea34c0937b4e1968b1dbead0b495ad83634aef970794d9241284224a6dba",
+            "projection": "7d9d6012f21443f6e262bc9efc96f71eea08536e75af0661fb24392c6514c043"
+          },
+          "CLOSE_SELL": {
+            "contract": "f676595157ea4964d7bba44ca0947b090cfd70445cf7b9bf2859d515973327ad",
+            "checkpoint": "b0c868c3ea86856d650c3be70f281045d7362470577cb1507eff12be79b4b3ca",
+            "projection": "d85eb0f642256bc184a58e9a118087b5acb52575f7f8259badb6dccec933cdce"
+          }
+        },
+        "splits": {
+          "fit": {
+            "interval": [
+              "2020-01-01",
+              "2024-01-01"
+            ],
+            "bars": 24894,
+            "entries": 6561,
+            "net_usd": -9433.846704998987,
+            "dd_pct": 94.64710981682572,
+            "equity_sha256": "aa98ffd6127a46197db3a023a238d164e0ca1f032266810f1b7ebfceeea51b92",
+            "actions_sha256": "4358455d5761ad4cc12fa616d315f39502ca377085862a180130c88820cb8b60",
+            "ledger_sha256": "41d29910626caa0e1e3a01acc27abd46b63372338bb4db8a847008a0afa245c0",
+            "reasons": {
+              "AGENT_CLOSE": 5373,
+              "SL": 751,
+              "FORCED_FLAT": 160,
+              "TP": 277
+            },
+            "spread_usd": 2810.75129,
+            "commission_usd": 3263.70282,
+            "slippage_usd": 2009.69376,
+            "financing_usd": -119.550775,
+            "gross_usd": -1469.2496099989924,
+            "input_clock": "6928856b8774621db71078267db72ee40452fa72fdfd7e0886d900be9f594d46",
+            "consulted_clock": "e3d9185e344d667c64bf8a65cabef1e6086fed7021fa331edd5606e8e62e5c4e"
+          },
+          "monitor": {
+            "interval": [
+              "2024-01-01",
+              "2024-12-30"
+            ],
+            "bars": 6174,
+            "entries": 1683,
+            "net_usd": -4966.446579999272,
+            "dd_pct": 50.16283346012882,
+            "equity_sha256": "abb1a1b9cad0b892a18d7e72fccda508a4ea5c2edfc1fd381175a3999743f15b",
+            "actions_sha256": "5f2549d49ed431c36ac700e0896e19508c8d5c235e6f5f03e1f12d8f3118def2",
+            "ledger_sha256": "7e87698c5ff847889a7fee67f9d78417b3ef8f8d9e283892b83a05d537158c1a",
+            "reasons": {
+              "AGENT_CLOSE": 1504,
+              "TP": 47,
+              "SL": 88,
+              "FORCED_FLAT": 44
+            },
+            "spread_usd": 1854.378775,
+            "commission_usd": 2131.65673,
+            "slippage_usd": 1245.2088700000002,
+            "financing_usd": -72.2049,
+            "gross_usd": 192.5928950007249,
+            "input_clock": "473bf8e6445ead12fb8174178a1335d9acbd312b475ecd91f9c3e04273aea1d2",
+            "consulted_clock": "9a10a3a873a6845dda7f0e6152311ca93cb752408d0e2c1e260398748ba9ba97"
+          }
+        }
+      },
+      "old": {
+        "epoch": 1,
+        "quartet": {
+          "OPEN_BUY": {
+            "contract": "4ff9f04f7feb217c841a5adb150be0394da59809f8053ae58a9b6a4e0bf8d365",
+            "checkpoint": "97de8fd96bf2dfb6a889744a4bc0d7cbacaa167e9b18518a044792a6b0b1d148",
+            "projection": "d5d01dad6ca58ee98ad9236fed89be9e1bf2a2bc44ce3ca6b248700d9bf51545"
+          },
+          "OPEN_SELL": {
+            "contract": "2cefb21c34831b137e26a0be1e9b99b70102067e40510872f22cdeca48d4eda8",
+            "checkpoint": "acf9f0d01ef3925e463ee03d86456d8830067e7cd87c2908d500f2aaabba8f72",
+            "projection": "be92c7caf8115381fa1926ff8f00cec626821471169a3f7d8b4e7c7f4886507b"
+          },
+          "CLOSE_BUY": {
+            "contract": "886c770a7dda6292ba7c2c5a6f0e4d907200cbe11a62932314c53482c5eb5e93",
+            "checkpoint": "96b1ea34c0937b4e1968b1dbead0b495ad83634aef970794d9241284224a6dba",
+            "projection": "7d9d6012f21443f6e262bc9efc96f71eea08536e75af0661fb24392c6514c043"
+          },
+          "CLOSE_SELL": {
+            "contract": "f676595157ea4964d7bba44ca0947b090cfd70445cf7b9bf2859d515973327ad",
+            "checkpoint": "b0c868c3ea86856d650c3be70f281045d7362470577cb1507eff12be79b4b3ca",
+            "projection": "d85eb0f642256bc184a58e9a118087b5acb52575f7f8259badb6dccec933cdce"
+          }
+        },
+        "splits": {
+          "fit": {
+            "interval": [
+              "2020-01-01",
+              "2024-01-01"
+            ],
+            "bars": 24894,
+            "entries": 7160,
+            "net_usd": -9563.95882999896,
+            "dd_pct": 95.87726811733653,
+            "equity_sha256": "d9e5edf2e65fecde4c6c761bb2977ff0e0fa64c133ddcf157b463a26c7d3dcb5",
+            "actions_sha256": "8dadeee4d003a8d5e3bf90bfbedfa016ad52cd0b25b7cec44afd85035dcd7a27",
+            "ledger_sha256": "3bcbd888ffe9e091bc50fe64a11d8f5670d813435a5e65b66d58cbf960e59d5e",
+            "reasons": {
+              "AGENT_CLOSE": 5849,
+              "SL": 830,
+              "FORCED_FLAT": 175,
+              "TP": 306
+            },
+            "spread_usd": 2848.452305,
+            "commission_usd": 3311.36106,
+            "slippage_usd": 2038.5040800000002,
+            "financing_usd": -121.64115,
+            "gross_usd": -1487.2825349989637,
+            "input_clock": "181b3d3ca54cb2cd1d6244f37ed9ff0028ba24cda0d8769e7329d3cdfb611943",
+            "consulted_clock": "df5b90dc39f448584e392972d97b056dc559db031dacb2a6b7d96f272f95873c"
+          },
+          "monitor": {
+            "interval": [
+              "2024-01-01",
+              "2024-12-30"
+            ],
+            "bars": 6174,
+            "entries": 1760,
+            "net_usd": -5160.956554999239,
+            "dd_pct": 52.0886767208185,
+            "equity_sha256": "af67cc222bc26babda3336a51b814525e6180e16eeea1a318497d3165ab923ee",
+            "actions_sha256": "e223801f1147364de06f713bae4fded5edf2e116fb1958e2750ad29a22bf704a",
+            "ledger_sha256": "de3822bc532c475ebf15b141e4ba44c5132a135a31abc23e6aa8d19833a48858",
+            "reasons": {
+              "AGENT_CLOSE": 1578,
+              "TP": 47,
+              "SL": 89,
+              "FORCED_FLAT": 46
+            },
+            "spread_usd": 1908.931025,
+            "commission_usd": 2194.3173,
+            "slippage_usd": 1280.91792,
+            "financing_usd": -73.447075,
+            "gross_usd": 149.7626150007555,
+            "input_clock": "07db182a141af4b83f723db1d35e7141321e9244c7da485b5e554769d5c9a86a",
+            "consulted_clock": "dca49e5cec1095637d8a0523e6d6561f88a31aa9c799ed470d4bd35febc1a633"
+          }
+        }
+      }
+    },
+    "8": {
+      "strict": {
+        "epoch": 1,
+        "quartet": {
+          "OPEN_BUY": {
+            "contract": "31edbd48330a613ac42bfd91e11d09d1029224836c3d4de81849d02dc151021b",
+            "checkpoint": "8c81de6aaf5c802eae7263e244cf536a067b68a9c956a87afa994b140f3ad7c1",
+            "projection": "cbf1034598f18c63384bc9c26a788668d9425755913e15b70661d2002f653acc"
+          },
+          "OPEN_SELL": {
+            "contract": "04bdd7b7aa14fcdc9d70d6dd11edd6a62d69da83abdc90f2264f71ea24dde37f",
+            "checkpoint": "376693ee0aec41ee4ef52b69e1e3bde7592b5ed49fb4dcfc268d5ee1df99b340",
+            "projection": "6e923623934bb5c74e5b2b85fd7a69e4654dcf77a4a38426bd6bacda7e9a8d98"
+          },
+          "CLOSE_BUY": {
+            "contract": "58b644634e70bffda5be87c592fa59720ec7780d7165dc5d33756e119b088114",
+            "checkpoint": "1a066f2ba285e2c4a3ac66c077e8dde3b54278e63c4021f751ddd98eb5b91999",
+            "projection": "e8cf0b2838d5edf56290383bb15a7d2dc2b07524b69ff48e53601d732bd8c9ec"
+          },
+          "CLOSE_SELL": {
+            "contract": "a037ca6d5de6e44c2c4c99a4b19cc1f5bfb52b6687d7dcaf35396794f060885f",
+            "checkpoint": "95f62939f7ba57662b44b5960732d6dc36535ad9f5b2bd424ba465299335bbfd",
+            "projection": "0ede6c2779039cde60fff7ca2fdf222e8564ff4854c291bfeda338433a5da4cd"
+          }
+        },
+        "splits": {
+          "fit": {
+            "interval": [
+              "2016-01-01",
+              "2024-01-01"
+            ],
+            "bars": 49548,
+            "entries": 3588,
+            "net_usd": -7897.223294998416,
+            "dd_pct": 79.50118429237807,
+            "equity_sha256": "979ef830d166f77876a3f8c6350688ed39b4762d7920437a83903e84da6595b9",
+            "actions_sha256": "f74b56ca536f626aeacb135a77272429ec98b43f3760267a27cb4b69fad82026",
+            "ledger_sha256": "e2231cf46644f6236f688ea10a8adddfd7be1ce603fae4b1a241d948311bbc78",
+            "reasons": {
+              "AGENT_CLOSE": 2836,
+              "TP": 149,
+              "FORCED_FLAT": 168,
+              "SL": 435
+            },
+            "spread_usd": 2857.905125,
+            "commission_usd": 3680.49843,
+            "slippage_usd": 2255.41773,
+            "financing_usd": -48.292305,
+            "gross_usd": 848.3056850015852,
+            "input_clock": "c39b304b804d6c0163248afd2c226deb0940e81800d0c71bc28b909b07c26f1d",
+            "consulted_clock": "ad605847bf47d5875c4afe0b1438ffb37dd76cf6cb69edb8fbb76ad697c33b99"
+          },
+          "monitor": {
+            "interval": [
+              "2024-01-01",
+              "2024-12-30"
+            ],
+            "bars": 6174,
+            "entries": 898,
+            "net_usd": -4504.8845099994505,
+            "dd_pct": 45.66411419999453,
+            "equity_sha256": "9eb224dedd3368ba1255e4077e3953378c77acb5c3fac76d121103421f05d168",
+            "actions_sha256": "32b131eb5bdf98209cebbc269e08baa0b1a7a5b9ded22201f95b8c86c662c5cf",
+            "ledger_sha256": "cf2e6c7ea41a727e0041eb347dadc794e32ca972ee27dfc8a283b43080d82360",
+            "reasons": {
+              "SL": 78,
+              "AGENT_CLOSE": 777,
+              "FORCED_FLAT": 22,
+              "TP": 21
+            },
+            "spread_usd": 1135.486605,
+            "commission_usd": 1427.64111,
+            "slippage_usd": 856.6427500000001,
+            "financing_usd": -38.49478,
+            "gross_usd": -1123.608824999424,
+            "input_clock": "473bf8e6445ead12fb8174178a1335d9acbd312b475ecd91f9c3e04273aea1d2",
+            "consulted_clock": "9a10a3a873a6845dda7f0e6152311ca93cb752408d0e2c1e260398748ba9ba97"
+          }
+        }
+      },
+      "old": {
+        "epoch": 1,
+        "quartet": {
+          "OPEN_BUY": {
+            "contract": "31edbd48330a613ac42bfd91e11d09d1029224836c3d4de81849d02dc151021b",
+            "checkpoint": "8c81de6aaf5c802eae7263e244cf536a067b68a9c956a87afa994b140f3ad7c1",
+            "projection": "cbf1034598f18c63384bc9c26a788668d9425755913e15b70661d2002f653acc"
+          },
+          "OPEN_SELL": {
+            "contract": "04bdd7b7aa14fcdc9d70d6dd11edd6a62d69da83abdc90f2264f71ea24dde37f",
+            "checkpoint": "376693ee0aec41ee4ef52b69e1e3bde7592b5ed49fb4dcfc268d5ee1df99b340",
+            "projection": "6e923623934bb5c74e5b2b85fd7a69e4654dcf77a4a38426bd6bacda7e9a8d98"
+          },
+          "CLOSE_BUY": {
+            "contract": "58b644634e70bffda5be87c592fa59720ec7780d7165dc5d33756e119b088114",
+            "checkpoint": "1a066f2ba285e2c4a3ac66c077e8dde3b54278e63c4021f751ddd98eb5b91999",
+            "projection": "e8cf0b2838d5edf56290383bb15a7d2dc2b07524b69ff48e53601d732bd8c9ec"
+          },
+          "CLOSE_SELL": {
+            "contract": "a037ca6d5de6e44c2c4c99a4b19cc1f5bfb52b6687d7dcaf35396794f060885f",
+            "checkpoint": "95f62939f7ba57662b44b5960732d6dc36535ad9f5b2bd424ba465299335bbfd",
+            "projection": "0ede6c2779039cde60fff7ca2fdf222e8564ff4854c291bfeda338433a5da4cd"
+          }
+        },
+        "splits": {
+          "fit": {
+            "interval": [
+              "2016-01-01",
+              "2024-01-01"
+            ],
+            "bars": 49548,
+            "entries": 3698,
+            "net_usd": -7967.694039998397,
+            "dd_pct": 80.18815988880223,
+            "equity_sha256": "3e5619d67f2399c50f8258ad79dae1583921707f5b9e3fdbb17941f79cbfedee",
+            "actions_sha256": "d9a01de19299cdc4630f7d9a75f59975806281d79eb79b31384331391532c145",
+            "ledger_sha256": "8af97baada4518a5ddf09537f22fee61e4b33e90d50f603bfed6793d6fded622",
+            "reasons": {
+              "AGENT_CLOSE": 2920,
+              "TP": 154,
+              "FORCED_FLAT": 174,
+              "SL": 450
+            },
+            "spread_usd": 2900.183495,
+            "commission_usd": 3736.71221,
+            "slippage_usd": 2289.1614600000003,
+            "financing_usd": -49.98855,
+            "gross_usd": 908.3745750016071,
+            "input_clock": "3e0f6a9a9a52667d4d40c611ef54fb5aa2e4d4baba57a895fc826eca678a617b",
+            "consulted_clock": "c15df23876befbd026fb502ff24810aa966d2367bd728ef751b353aac812b2d2"
+          },
+          "monitor": {
+            "interval": [
+              "2024-01-01",
+              "2024-12-30"
+            ],
+            "bars": 6174,
+            "entries": 975,
+            "net_usd": -4720.845559999398,
+            "dd_pct": 47.799530699993994,
+            "equity_sha256": "ac59d3fc3c9e0e7420fed917675e24c320e0ef84db699fe71d2a1ee2ea3f197c",
+            "actions_sha256": "90ae660bcb6e0143d483f1883af875b2e54b4d4123699966bbf65df82c9da7ca",
+            "ledger_sha256": "c7f099261f44e6b9049cd1af306d47855c01042d23d0e84a51b452a3e856900c",
+            "reasons": {
+              "SL": 80,
+              "AGENT_CLOSE": 847,
+              "FORCED_FLAT": 25,
+              "TP": 23
+            },
+            "spread_usd": 1209.353465,
+            "commission_usd": 1514.97997,
+            "slippage_usd": 906.7822000000001,
+            "financing_usd": -41.07498,
+            "gross_usd": -1130.8049049993747,
+            "input_clock": "07db182a141af4b83f723db1d35e7141321e9244c7da485b5e554769d5c9a86a",
+            "consulted_clock": "dca49e5cec1095637d8a0523e6d6561f88a31aa9c799ed470d4bd35febc1a633"
+          }
+        }
+      }
+    }
+  },
+  "checks": {
+    "4": {
+      "real_epoch_one": {
+        "event": "champion",
+        "champion": 1,
+        "best": -49.782274000900195
+      },
+      "strict_replay_seal": "b81243aceddf841704398ca175a80ba676f187d6125acae078b9f237a4632f53",
+      "refusals": [
+        "account clock",
+        "account clock",
+        "account clock",
+        "account clock",
+        "quartet",
+        "account contents"
+      ],
+      "injected_wrong_book_gain_over_champion_usd": 1500,
+      "fixture_state_after_rejections": {
+        "champion": 1,
+        "lr_wait": 4,
+        "es_wait": 3,
+        "lr": 0.0003
+      },
+      "valid_fixture_advanced_to": 2
+    },
+    "8": {
+      "real_epoch_one": {
+        "event": "champion",
+        "champion": 1,
+        "best": -45.16103554504378
+      },
+      "strict_replay_seal": "8c790c9fd919e2a75ad6fed37e90a0dfa7c84f941e89b158f6d5fb5e59023d02",
+      "refusals": [
+        "account clock",
+        "account clock",
+        "account clock",
+        "account clock",
+        "quartet",
+        "account contents"
+      ],
+      "injected_wrong_book_gain_over_champion_usd": 1500,
+      "fixture_state_after_rejections": {
+        "champion": 1,
+        "lr_wait": 4,
+        "es_wait": 3,
+        "lr": 0.0003
+      },
+      "valid_fixture_advanced_to": 2
+    }
+  }
+}
