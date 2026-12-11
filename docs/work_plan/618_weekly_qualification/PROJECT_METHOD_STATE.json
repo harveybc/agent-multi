@@ -40,9 +40,11 @@
     "../641_causal_components/README.md",
     "../642_parent_availability/README.md",
     "../643_connected_h4/README.md",
-    "../644_weight_snapshots/README.md"
+    "../644_weight_snapshots/README.md",
+    "../645_paired_scalar_precision/README.md"
   ],
   "next_allowed_actions": [
+    "645: retrospective matched A/B/C scalar quantization retraining on H4 only. FIT-only sensitivity ranking. Compare complete trajectories, not peaks; no feature removal or deployment.",
     "Build and audit D1 real point-in-time manifests",
     "Run connected H4 D5 integration (D1 limited to retrospective closed-bar proxy per 637); require independent first-seed E1 restart parity before any E2. Then continue the three H4 calibration curves to their predeclared terminal conditions. Not a weekly or expanded-input qualification."
   ],
