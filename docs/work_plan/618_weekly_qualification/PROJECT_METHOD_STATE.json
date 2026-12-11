@@ -39,7 +39,8 @@
     "../639_multiseed_preflight/README.md",
     "../641_causal_components/README.md",
     "../642_parent_availability/README.md",
-    "../643_connected_h4/README.md"
+    "../643_connected_h4/README.md",
+    "../644_weight_snapshots/README.md"
   ],
   "next_allowed_actions": [
     "Build and audit D1 real point-in-time manifests",
@@ -60,6 +61,10 @@
     "Promotion, DEAP or new floating selection"
   ],
   "history": [
+    {
+      "date": "2026-12-11",
+      "event": "644: non-governing within-lineage snapshots, component transplants, quantization, projection rank, full native recalibration and account parity. Read-only on 643. Economic removal and promotion remain blocked. Detailed performance evidence kept private."
+    },
     {
       "date": "2026-12-10",
       "event": "643: scoped S3-S8 design and unit controls for connected H4 only. Bind strict real training to native FIT and monitor accounts and recoverable selector; parity gate inside executor. Reconstruct a separate forward calendar-only activity candidate, never an in-place replacement. H8, weekly and new economic input selection remain unqualified."
