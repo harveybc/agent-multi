@@ -1,0 +1,123 @@
+--- a/tools/role622_restart.py
++++ b/tools/role622_restart.py
+@@ -106,8 +106,8 @@
+     torch.manual_seed(621+i if binding is None else binding["initial_seed"])
+     rec,arch,x,ix,h,g,v,means=load_arrays(args.source,args.role,args.fixture)
+     loaded=time.monotonic()
+-    enc=DoubleTCNExtractor(spaces.Dict({"features":spaces.Box(-np.inf,np.inf,(13,61),np.float32)}),rec,**arch)
+-    head=ClassHead(enc.features_dim,i>=2)
++    from tools.role646_model import build
++    enc,head=build(rec,arch,args.role,binding["readout"])
+     net=nn.ModuleList([enc,head]).to(device).train()
+     opt=torch.optim.AdamW(net.parameters(),lr=.0003,weight_decay=.001)
+     epoch=getattr(args,"technical_epoch",1)
+--- a/tools/role645_worker.py
++++ b/tools/role645_worker.py
+@@ -27,12 +27,12 @@
+     data=Path("/var/tmp/role633.strict-01/data"); clock=Path("/var/tmp/role638.dst-01")
+     panel=Path(sys.argv[4])
+     arm=job["arm"]
+-    if arm not in ("A","B","C"):raise ValueError("unknown arm")
++    if arm not in ("last","window"):raise ValueError("unknown arm")
+     manifest=read(panel/"manifest.json")
+     if key(manifest)!=job["panel_seal"]:raise ValueError("wrong encoding manifest")
+-    spec=manifest["arms"][arm]
+-    checked(panel/(arm+".npy"),spec["file"]);checked(panel/"time.npy",manifest["clock"])
+-    t=np.load(panel/"time.npy");x=np.load(panel/(arm+".npy"),mmap_mode="c")
++    spec=manifest["arms"]["A"]
++    checked(panel/"A.npy",spec["file"]);checked(panel/"time.npy",manifest["clock"])
++    t=np.load(panel/"time.npy");x=np.load(panel/"A.npy",mmap_mode="c")
+     rec=read(clock/"recipe.json")
+     if list(x.shape)!=[27885,13,61] or rec["list"]["columns"]!=manifest["config"]["columns"]:
+         raise ValueError("wrong tensor axes")
+@@ -41,7 +41,7 @@
+     ident=dict(parent,schema="strict-638-dst-v1",recipe=rec["identity"],correction=key(read(clock/"impact.json")),parent_contract=key(parent))
+     expected=job["expected"][role]
+     if key(ident)!=expected["base_contract"]:raise ValueError("different raw contract")
+-    if arm!="A":ident.update(encoding=arm,panel=spec["file"],panel_seal=job["panel_seal"])
++    ident.update(readout=arm,panel=spec["file"],panel_seal=job["panel_seal"])
+     if key(ident)!=expected["contract"] or key([digest(a) for a in (ix,h,g,v,means)])!=expected["targets"]:
+         raise ValueError("unpaired inputs or targets")
+     ts=t; xf=x[:np.searchsorted(t,MON)]
+@@ -73,8 +73,8 @@
+     work=out/"fit"; r,w=train(work)
+     state=lambda path:torch.load(path/"reference.pt",map_location="cpu",weights_only=True)["state"]
+     st=state(work)
+-    enc=DoubleTCNExtractor(spaces.Dict({"features":spaces.Box(-np.inf,np.inf,(13,61),np.float32)}),rec,**arch)
+-    head=ClassHead(enc.features_dim,role.startswith("CLOSE"))
++    from tools.role646_model import build
++    enc,head=build(rec,arch,role,arm)
+     net=nn.ModuleList([enc,head]).cuda().eval();net.load_state_dict(st["net"])
+     with torch.inference_mode(),np.load(work/"reference.npz") as z:
+         np.testing.assert_array_equal(z["means"],means)
+--- a/tools/role645_campaign.py
++++ b/tools/role645_campaign.py
+@@ -14,20 +14,22 @@
+ from tools.role643_campaign import (DOC, BUNDLE, BASE, PY, PARENT, ROOT, ROLES, SEEDS, Timeline,
+     checked, checkpoint, compare, key, market_for, native_books, publish, read, restore, run_remote, same, send)
+ from tools.role620_h4_manifest import file_sha
++from tools.role646_model import initial
++ARMS=("last","window")
+
+
+ def final_report(timelines):
+-    arms={a:compare([(s,timelines[a,s].rows,timelines[a,s].status) for s in SEEDS]) for a in "ABC"}
++    arms={a:compare([(s,timelines[a,s].rows,timelines[a,s].status) for s in SEEDS]) for a in ARMS}
+     pairs={}
+-    for a in "BC":
+-        if any(arms[b]["state"]!="repeatable_curve" for b in ("A",a)):
++    for a in ("window",):
++        if any(arms[b]["state"]!="repeatable_curve" for b in ("last",a)):
+             pairs[a]={"state":"inconclusive_nonrepeatable"}
+             continue
+         diffs={s:arms[a]["seeds"][s]["representative_monitor_pp"]-
+-                 arms["A"]["seeds"][s]["representative_monitor_pp"] for s in SEEDS}
++                 arms["last"]["seeds"][s]["representative_monitor_pp"] for s in SEEDS}
+         pairs[a]=dict(state="consistent_positive_difference" if min(diffs.values())>0 else "no_consistent_gain",
+                       paired_monitor_delta_pp=diffs)
+-    return dict(arms=arms,paired_vs_A=pairs,promotion=False)
++    return dict(arms=arms,paired_vs_last=pairs,promotion=False)
+
+
+ def main(dest,host,control):
+@@ -41,8 +43,8 @@
+     files=sorted(p for d in ("tools","app","agent_plugins","env_plugins") for p in (ROOT/d).rglob("*.py")
+                  if "__pycache__" not in p.parts)
+     inputs=key({str(p.relative_to(ROOT)):file_sha(p) for p in files})
+-    remote="/var/tmp/role645-"+inputs[:16]
+-    req=dict(panel=seal,sources=inputs,devices=devices,arms=list("ABC"),seeds=SEEDS,scope="retrospective")
++    remote="/var/tmp/role646-"+inputs[:16]
++    req=dict(panel=seal,sources=inputs,devices=devices,arms=list(ARMS),seeds=SEEDS,scope="retrospective")
+     if (dest/"effective.json").exists():
+         if key(read(dest/"effective.json"))!=key(req):raise ValueError("run signature changed")
+     else:publish(dest/"effective.json",req)
+@@ -57,7 +59,9 @@
+     checked(BASE/"data/RISK.json",archive["runs"]["4"]["1"]["roles"][ROLES[0]]["input_contract"]["risk"])
+     ts=np.load(dest/"panels/time.npy"); torch.set_num_threads(1)
+     timelines={}; logs={}
+-    for a in "ABC":
++    rec=read(Path("/var/tmp/role638.dst-01/recipe.json"))
++    arch=read(BASE/"data/MODEL_CONFIG.json")["architecture"].copy();arch.pop("head_width")
++    for a in ARMS:
+         pre=read(DOC/"639_multiseed_preflight/PREFLIGHT.json")
+         for run in pre["runs"]:
+             s=run["seed"];base=read(control/str(s)/"journal/0000.json")
+@@ -65,7 +69,8 @@
+                 ident=dict(base["roles"][r]["input_contract"])
+                 if key(ident)!=q["contract"]:raise ValueError("mismatched control")
+                 q["base_contract"]=q["contract"]
+-                if a!="A":ident.update(encoding=a,panel=manifest["arms"][a]["file"],panel_seal=seal)
++                ident.update(readout=a,panel=manifest["arms"]["A"]["file"],panel_seal=seal)
++                q["init"]=initial(rec,arch,r,a,ident["initial_seed"])
+                 q["contract"]=key(ident)
+             t=timelines[a,s]=Timeline(s,pre,clocks)
+             log=dest/a/str(s)/"journal";log.mkdir(parents=True,exist_ok=True)
+@@ -136,7 +141,7 @@
+         for r in ROLES:
+             (checkpoint(root,r,e).parent/"bank.npz").unlink()
+             for old in {e-21,entries[-2]["record"]["selector"]["champion"] if e else None}:
+-                if old and old>1 and old<e-20 and old!=t.gate.anchor_epoch:checkpoint(root,r,old).unlink(missing_ok=True)
++                if old and old>1 and old not in (5,10,20,50) and old<e-20 and old!=t.gate.anchor_epoch:checkpoint(root,r,old).unlink(missing_ok=True)
+         if t.status!="continue":
+             with (root/"curves.csv").open("w") as f:
+                 w=csv.DictWriter(f,fieldnames=list(t.rows[0]));w.writeheader();w.writerows(t.rows)
