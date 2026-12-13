@@ -42,7 +42,8 @@
     "../643_connected_h4/README.md",
     "../644_weight_snapshots/README.md",
     "../645_paired_scalar_precision/README.md",
-    "../646_core_readout/README.md"
+    "../646_core_readout/README.md",
+    "../647_encoder_probe/README.md"
   ],
   "next_allowed_actions": [
     "646: retrospective geometry-only reference, same-lineage transplants and minimal end-to-end readout contrast on H4. No weekly or feature-selection eligibility.",
