@@ -44,9 +44,11 @@
     "../645_paired_scalar_precision/README.md",
     "../646_core_readout/README.md",
     "../647_encoder_probe/README.md",
-    "../648_temporal_input/README.md"
+    "../648_temporal_input/README.md",
+    "../649_core_capacity/README.md"
   ],
   "next_allowed_actions": [
+    "649: retrospective post-fusion capacity contrast against 646 last. Three widths, same causal reach, input encoding and role devices; require initial parity and report late cross-seed outcomes.",
     "648: paired retrospective pointwise versus two extra causal taps for the eight inputs identified by 647. Keep original encoding and last-slot readout fixed.",
     "646: retrospective geometry-only reference, same-lineage transplants and minimal end-to-end readout contrast on H4. No weekly or feature-selection eligibility.",
     "645: retrospective matched A/B/C scalar quantization retraining on H4 only. FIT-only sensitivity ranking. Compare complete trajectories, not peaks; no feature removal or deployment.",
