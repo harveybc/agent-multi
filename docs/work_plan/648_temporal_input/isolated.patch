@@ -1,0 +1,138 @@
+--- a/tools/role645_campaign.py
++++ b/tools/role645_campaign.py
+@@ -14,22 +14,23 @@
+ from tools.role643_campaign import (DOC, BUNDLE, BASE, PY, PARENT, ROOT, ROLES, SEEDS, Timeline,
+     checked, checkpoint, compare, key, market_for, native_books, publish, read, restore, run_remote, same, send)
+ from tools.role620_h4_manifest import file_sha
+-from tools.role646_model import initial
+-ARMS=("last","window")
++from tools.role648_model import initial
++from tools.role648_device import Device
++ARMS=("point","causal")
+
+
+ def final_report(timelines):
+     arms={a:compare([(s,timelines[a,s].rows,timelines[a,s].status) for s in SEEDS]) for a in ARMS}
+     pairs={}
+-    for a in ("window",):
+-        if any(arms[b]["state"]!="repeatable_curve" for b in ("last",a)):
++    for a in ("causal",):
++        if any(arms[b]["state"]!="repeatable_curve" for b in ("point",a)):
+             pairs[a]={"state":"inconclusive_nonrepeatable"}
+             continue
+         diffs={s:arms[a]["seeds"][s]["representative_monitor_pp"]-
+-                 arms["last"]["seeds"][s]["representative_monitor_pp"] for s in SEEDS}
++                 arms["point"]["seeds"][s]["representative_monitor_pp"] for s in SEEDS}
+         pairs[a]=dict(state="consistent_positive_difference" if min(diffs.values())>0 else "no_consistent_gain",
+                       paired_monitor_delta_pp=diffs)
+-    return dict(arms=arms,paired_vs_last=pairs,promotion=False)
++    return dict(arms=arms,paired_vs_point=pairs,promotion=False)
+
+
+ def main(dest,host,control):
+@@ -37,21 +38,18 @@
+     os.umask(0o077);dest.mkdir(parents=True,exist_ok=True)
+     lock=(dest/"lock").open("a");fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+     manifest=read(dest/"panels/manifest.json");seal=key(manifest)
+-    devices=run_remote(host,"nvidia-smi","--query-gpu=name,uuid","--format=csv,noheader").splitlines()
+-    if len(devices)!=2:raise ValueError("two pinned GPU devices required")
+-    devices=[line.split(", ") for line in devices]
++    endpoints=[Device(),Device(host)]
++    devices=[ep.gpu() for ep in endpoints]
++    if devices[0][1]==devices[1][1]:raise ValueError("distinct GPU UUIDs required")
+     files=sorted(p for d in ("tools","app","agent_plugins","env_plugins") for p in (ROOT/d).rglob("*.py")
+                  if "__pycache__" not in p.parts)
+     inputs=key({str(p.relative_to(ROOT)):file_sha(p) for p in files})
+-    remote="/var/tmp/role646-"+inputs[:16]
++    remote="/var/tmp/role648-"+inputs[:16]
+     req=dict(panel=seal,sources=inputs,devices=devices,arms=list(ARMS),seeds=SEEDS,scope="retrospective")
+     if (dest/"effective.json").exists():
+         if key(read(dest/"effective.json"))!=key(req):raise ValueError("run signature changed")
+     else:publish(dest/"effective.json",req)
+-    run_remote(host,"mkdir","-m700","-p",remote+"/src",remote+"/panels")
+-    sp.run(["rsync","-a","--files-from=-",str(ROOT)+"/",host+":"+remote+"/src/"],
+-           input="\n".join(str(p.relative_to(ROOT)) for p in files)+"\n",text=True,check=True)
+-    send(str(dest/"panels")+"/",host+":"+remote+"/panels/")
++    for ep in endpoints:ep.stage(ROOT,files,remote,dest/"panels")
+     archive=read(DOC/"638_corrected_clock_pair/RESULT.json")
+     clocks=archive["runs"]["4"]["0"]["splits"]
+     real=market_for(PARENT,read(PARENT/"SPEC.json"),read(BUNDLE/"RECIPE.json"))
+@@ -96,18 +94,19 @@
+                     for n,label in [(e-1,"previous")]+([(parent,"anchor")] if parent!=e-1 else []):
+                         ck=checkpoint(root,r,n);checked(ck,hashes(n)[r])
+                         dst=src/r/label;dst.mkdir(parents=True);os.link(ck,dst/"reference.pt")
+-                work=run_remote(host,"mktemp","-d",remote+"/tmp.XXXXXXXX")
++                ep=endpoints[i]
++                work=ep.run("mktemp","-d",remote+"/tmp.XXXXXXXX")
+                 if not re.fullmatch(re.escape(remote)+r"/tmp\.[A-Za-z0-9]+",work):raise ValueError("unexpected workspace")
+                 try:
+-                    send(str(src),host+":"+work+"/")
++                    send(str(src),ep.path(work+"/"))
+                     for r in ROLES[i::2]:
+                         def invoke(name):
+-                            run_remote(host,"env","OPENBLAS_NUM_THREADS=1","OMP_NUM_THREADS=2","MKL_NUM_THREADS=1",
++                            ep.run("env","OPENBLAS_NUM_THREADS=1","OMP_NUM_THREADS=2","MKL_NUM_THREADS=1",
+                                 "CUBLAS_WORKSPACE_CONFIG=:4096:8","CUDA_VISIBLE_DEVICES="+devices[i][1],
+                                 f"PYTHONPATH={remote}/src:{remote}/src/tools",PY,remote+"/src/tools/role645_worker.py",
+                                 work+"/input",work+"/"+name,r,remote+"/panels")
+                             path=stage/name;path.mkdir()
+-                            for f in ("role.json","bank.npz","reference.pt"):send(host+":"+work+"/"+name+"/"+f,path)
++                            for f in ("role.json","bank.npz","reference.pt"):send(ep.path(work+"/"+name+"/"+f),path)
+                             return path
+                         path=invoke(r)
+                         if s==7 and e==1:
+@@ -125,7 +124,7 @@
+                         fd=os.open(target,os.O_DIRECTORY)
+                         try:os.fsync(fd)
+                         finally:os.close(fd)
+-                finally:run_remote(host,"rm","-rf","--",work)
++                finally:ep.run("rm","-rf","--",work)
+         with ThreadPoolExecutor(max_workers=2) as pool:list(pool.map(shard,(0,1)))
+         roles={};values=[];means=[]
+         for r in ROLES:
+@@ -135,6 +134,14 @@
+                 np.testing.assert_array_equal(z["time"],ts);values.append(z["scores"]);means.append(z["means"])
+         books=native_books(ts,values,means,clocks,real,real,risk,False)
+         row=dict(years=4,seed=s,epoch=e,roles=roles,splits=books,quartet=key({r:q["checkpoint"] for r,q in roles.items()}))
++        if e==0:
++            other="causal" if a=="point" else "point"
++            if logs[other,s]:
++                base=logs[other,s][0]
++                for r in ROLES:
++                    if any(roles[r][k]!=base["roles"][r][k] for k in ("fit_scores","stats","order","visits")):
++                        raise ValueError("E0 projection mismatch: "+r)
++                if books!=base["books"]:raise ValueError("E0 accounts differ")
+         entry=dict(record=t.accept(row,root/"artifacts"),books=books,roles=roles,role_seal=key(roles))
+         publish(root/"journal"/f"{e:04}.json",entry);entries.append(entry)
+         print(f"committed arm={a} seed={s} epoch={e} status={t.status}",flush=True)
+--- a/tools/role645_worker.py
++++ b/tools/role645_worker.py
+@@ -27,7 +27,7 @@
+     data=Path("/var/tmp/role633.strict-01/data"); clock=Path("/var/tmp/role638.dst-01")
+     panel=Path(sys.argv[4])
+     arm=job["arm"]
+-    if arm not in ("last","window"):raise ValueError("unknown arm")
++    if arm not in ("point","causal"):raise ValueError("unknown arm")
+     manifest=read(panel/"manifest.json")
+     if key(manifest)!=job["panel_seal"]:raise ValueError("wrong encoding manifest")
+     spec=manifest["arms"]["A"]
+@@ -73,7 +73,7 @@
+     work=out/"fit"; r,w=train(work)
+     state=lambda path:torch.load(path/"reference.pt",map_location="cpu",weights_only=True)["state"]
+     st=state(work)
+-    from tools.role646_model import build
++    from tools.role648_model import build
+     enc,head=build(rec,arch,role,arm)
+     net=nn.ModuleList([enc,head]).cuda().eval();net.load_state_dict(st["net"])
+     with torch.inference_mode(),np.load(work/"reference.npz") as z:
+--- a/tools/role622_restart.py
++++ b/tools/role622_restart.py
+@@ -106,7 +106,7 @@
+     torch.manual_seed(621+i if binding is None else binding["initial_seed"])
+     rec,arch,x,ix,h,g,v,means=load_arrays(args.source,args.role,args.fixture)
+     loaded=time.monotonic()
+-    from tools.role646_model import build
++    from tools.role648_model import build
+     enc,head=build(rec,arch,args.role,binding["readout"])
+     net=nn.ModuleList([enc,head]).to(device).train()
+     opt=torch.optim.AdamW(net.parameters(),lr=.0003,weight_decay=.001)
